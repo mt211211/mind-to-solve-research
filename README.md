@@ -23,4 +23,3 @@ The first 12 questions start open. No research results or live agents are claime
 ## Review and governance
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the evidence packet and verification requirements. This is a research coordination project, not medical advice or a venue for personal experiments.
-
