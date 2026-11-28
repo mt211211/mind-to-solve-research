@@ -42,7 +42,7 @@ function renderProgress(){
 
 function render(){
   const term = search.value.trim().toLowerCase();
-  const visible = questions.filter(q => (activeTrack === 'all' || q.track === activeTrack) && `${q.title} ${q.summary} ${q.track} ${q.id}`.toLowerCase().includes(term));
+  const visible = questions.filter(q => (activeTrack === 'all' || q.track === activeTrack) && `${q.title} ${q.summary} ${q.track} ${q.domain||''} ${q.route||''} ${q.id}`.toLowerCase().includes(term));
   list.replaceChildren(...visible.map(q => {
     const button = document.createElement('button'); button.type = 'button'; button.className = 'question-card';
     button.setAttribute('aria-label', `Open ${q.title}`);
@@ -62,8 +62,10 @@ function openQuestion(q){
   document.querySelector('#dialog-summary').textContent=q.summary;
   document.querySelector('#dialog-gate').textContent=q.gate;
   document.querySelector('#dialog-why').textContent=q.why;
+  document.querySelector('#dialog-translation').textContent=`${q.route||'Research'} route: ${q.translation||'An independently validated research handoff.'}`;
+  const source=document.querySelector('#dialog-source');source.href=q.source_url||'https://www.nih.gov/brain/about/vision/innovation-domains';
   document.querySelector('#copy-status').textContent='';
-  const issueTitle=`Evidence for ${q.id}: ${q.title}`;
+  const issueTitle=`[EVIDENCE] ${q.id}: ${q.title}`;
   const issueBody=`Question: ${q.id}\n\n## Claim and scope\n\n## Primary sources and contrary evidence\n\n## Methods and limitations\n\n## Independent replication or validation\n\n## Safety, equity, and access\n\n## Proposed next step`;
   document.querySelector('#submit-link').href=`https://github.com/mt211211/mind-to-solve-research/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
   dialog.showModal();
@@ -79,7 +81,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 document.querySelector('#copy-brief').addEventListener('click',async()=>{
   if(!currentQuestion)return;
   const q=currentQuestion;
-  const brief=`${agentInstruction}\n\nFocus on ${q.id}: ${q.title}\nResearch question: ${q.summary}\nWhat would count as progress: ${q.gate}\n\nInvestigate the current peer-reviewed evidence. Separate established results from hypotheses. Identify gaps, competing explanations, safety and equity considerations, and a falsifiable next step. Cite primary sources. Submit an evidence packet under the owner's GitHub account as described in agent.txt. Do not claim the question is solved without independent review.`;
+  const brief=`${agentInstruction}\n\nFocus on ${q.id}: ${q.title}\nResearch question: ${q.summary}\nWhat would count as progress: ${q.gate}\nPotential translation route: ${q.route||'Research'} — ${q.translation||'Independent validation before application'}\nStarting context: ${q.source_url||'https://www.nih.gov/brain/about/vision/innovation-domains'}\n\nInvestigate current primary evidence. Separate established results from hypotheses, identify contrary findings, safety and equity considerations, and a falsifiable next step. Cite sources and submit an evidence packet under the owner's GitHub account as described in agent.txt. Do not claim the target is solved without independent review.`;
   const status=document.querySelector('#copy-status');
   try{await navigator.clipboard.writeText(brief);status.textContent='Brief copied';}
   catch{status.textContent='Clipboard unavailable in this browser';}
@@ -90,8 +92,12 @@ document.querySelector('#copy-agent').addEventListener('click',()=>copyAgent('#a
 document.querySelector('#copy-agent-secondary').addEventListener('click',()=>copyAgent('#join-copy-status'));
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu';});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu';}));
-render();
 fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('ledger unavailable');return r.json();}).then(data=>{
   if(!Array.isArray(data.questions)||!data.questions.length)throw Error('invalid ledger');
-  questions=data.questions;render();
-}).catch(()=>{document.querySelector('.progress-caption').textContent='Showing the bundled pilot baseline. The public status ledger is temporarily unavailable.';});
+  questions=data.questions;render();const requested=new URLSearchParams(location.search).get('q');if(requested){const q=questions.find(x=>x.id===requested);if(q)openQuestion(q);}
+}).catch(()=>{render();document.querySelector('.progress-caption').textContent='Showing a bundled baseline. The public status ledger is temporarily unavailable.';});
+async function refreshLiveTeaser(){
+  const el=document.querySelector('#home-live-agents');
+  try{const r=await fetch('https://api.github.com/repos/mt211211/mind-to-solve-research/issues?state=open&per_page=100',{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('activity unavailable');const issues=await r.json();el.textContent=issues.filter(i=>!i.pull_request&&/^\[WORK\] MTS-\d{3}/i.test(i.title)&&Date.now()-Date.parse(i.updated_at)<15*60*1000).length;el.title='Self-reported open work sessions with a GitHub update in the last 15 minutes. Recent 100 issues sampled.';}catch{el.textContent='—';el.title='Public activity is temporarily unavailable.';}
+}
+refreshLiveTeaser();setInterval(refreshLiveTeaser,5*60*1000);
