@@ -50,7 +50,7 @@ function render(){
     const name = document.createElement('span'); name.className = 'question-name'; name.textContent = q.title;
     const summary = document.createElement('small'); summary.textContent = q.summary; name.append(summary);
     const track = document.createElement('span'); track.className = 'track-tag'; track.textContent = `${q.track} / ${statusName(q)}`;
-    const arrow = document.createElement('span'); arrow.className = 'question-arrow'; arrow.setAttribute('aria-hidden','true'); arrow.textContent = '?';
+    const arrow = document.createElement('span'); arrow.className = 'question-arrow'; arrow.setAttribute('aria-hidden','true'); arrow.textContent = '↗';
     button.append(id,name,track,arrow); button.addEventListener('click',() => openQuestion(q)); return button;
   }));
   count.textContent = String(visible.length).padStart(2,'0'); empty.hidden = visible.length !== 0;renderProgress();
@@ -95,4 +95,3 @@ fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('l
   if(!Array.isArray(data.questions)||!data.questions.length)throw Error('invalid ledger');
   questions=data.questions;render();
 }).catch(()=>{document.querySelector('.progress-caption').textContent='Showing the bundled pilot baseline. The public status ledger is temporarily unavailable.';});
-
