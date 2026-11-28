@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-28",
+  "progress_definition": "Verified questions divided by all defined questions in this pilot atlas. Not a measure of distance to human superintelligence.",
+  "questions": [
+    {
+      "id": "MTS-001",
+      "track": "Understand",
+      "title": "What are the limits of working memory?",
+      "summary": "Which constraints are fixed, which vary by context, and which can meaningfully change?",
+      "gate": "A reproducible model that predicts performance across tasks and people, including where the model fails.",
+      "why": "Working memory underpins reasoning and learning, but a better score on one exercise does not automatically imply broader gains.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-002",
+      "track": "Understand",
+      "title": "How does the brain form durable memories?",
+      "summary": "Which neural processes turn an experience into knowledge that can be retrieved months later?",
+      "gate": "A mechanistic account linked to human measures of long-term retention, with independent replication.",
+      "why": "Durable learning is central to the aspiration of faster, more capable thinking.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-003",
+      "track": "Understand",
+      "title": "What enables sustained attention?",
+      "summary": "How do brain state, motivation, fatigue, and environment interact to determine focus?",
+      "gate": "A model that predicts attention in real-world settings and separates short-term alertness from reliable performance.",
+      "why": "Focus is not a single switch. Understanding its components makes interventions easier to test honestly.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-004",
+      "track": "Understand",
+      "title": "How do insight and creative recombination arise?",
+      "summary": "Can we describe the processes behind useful new ideas without reducing creativity to a single score?",
+      "gate": "Testable predictions across different creative tasks, alongside measures of usefulness and originality.",
+      "why": "A genuinely more capable mind needs to generate possibilities, not only recall information.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-005",
+      "track": "Test",
+      "title": "Can training improve general reasoning?",
+      "summary": "Which forms of practice transfer beyond the practiced task, and for how long?",
+      "gate": "Well-controlled, preregistered studies showing durable gains on untrained outcomes with relevant comparison groups.",
+      "why": "Transfer is the difference between getting better at a game and becoming better at thinking.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-006",
+      "track": "Test",
+      "title": "Which interventions improve learning speed safely?",
+      "summary": "Compare education, behavioral methods, tools, and other approaches using meaningful learning outcomes.",
+      "gate": "Replicated evidence of faster learning, durable retention, and a clear account of harms and trade-offs.",
+      "why": "The most useful enhancement may be a method or environment rather than a substance.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-007",
+      "track": "Test",
+      "title": "How should cognitive enhancement be measured?",
+      "summary": "Build an outcome set spanning memory, reasoning, creativity, wellbeing, and daily functioning.",
+      "gate": "Measures that are reliable, accessible, resistant to practice effects, and predictive of real-world benefit.",
+      "why": "A progress counter is only credible when the underlying measures are credible.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-008",
+      "track": "Test",
+      "title": "What are the long-term trade-offs?",
+      "summary": "Could an intervention that helps one ability impair sleep, health, judgment, or another ability?",
+      "gate": "Longitudinal assessment of benefits and adverse outcomes in diverse populations, including null findings.",
+      "why": "A temporary boost is not progress if it creates lasting costs.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-009",
+      "track": "Share",
+      "title": "How do we protect cognitive liberty?",
+      "summary": "What consent, privacy, and governance standards should apply to data and interventions involving the mind?",
+      "gate": "Publicly reviewable safeguards with meaningful choice, independent oversight, and a path to redress.",
+      "why": "The ability to understand or influence cognition creates obligations to protect autonomy.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-010",
+      "track": "Share",
+      "title": "How can access be equitable by design?",
+      "summary": "How can research include people across income, language, geography, disability, and age?",
+      "gate": "Measured inclusion in studies and practical evidence that useful outcomes can reach underserved groups.",
+      "why": "The mission fails if any effective approach is available only to a narrow group.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-011",
+      "track": "Share",
+      "title": "How should evidence be made open and legible?",
+      "summary": "What format lets researchers, clinicians, and the public inspect claims without losing important caveats?",
+      "gate": "A transparent evidence record linking methods, results, limitations, conflicts, and independent reviews.",
+      "why": "Clear records let the community correct mistakes and build on real progress.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    },
+    {
+      "id": "MTS-012",
+      "track": "Share",
+      "title": "Where should enhancement stop?",
+      "summary": "How do we distinguish beneficial support from coercion, unsafe pressure, or exploitation?",
+      "gate": "Governance principles tested through public deliberation and applied to concrete use cases.",
+      "why": "The end goal is more agency and opportunity for people, not a mandate to optimize everyone.",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null
+    }
+  ]
+}
+
