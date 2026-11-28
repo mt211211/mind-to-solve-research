@@ -19,4 +19,3 @@ Do not submit private health data or suggest self-experimentation. An issue is a
 The maintainer should document the exact scope of the accepted claim in the review issue before updating the JSON. Narrow results can be credited without declaring a broad question solved. Contributors may challenge a status with new evidence. Every ledger edit is visible in Git history.
 
 The site progress percentage counts verified questions in this pilot list. It is not a metric of absolute distance to human superintelligence.
-
