@@ -1,0 +1,24 @@
+{
+  "version": "0.1-draft",
+  "purpose": "A federated evidence graph contract for joining open human brain resources across scales without claiming a complete connectome.",
+  "principles": ["Link to original data and obey its access terms", "Keep species, donor/sample, spatial scale and uncertainty attached to every claim", "Never infer a human synapse from an MRI connection", "Record transformations and independent validation", "Represent missing coverage explicitly"],
+  "source_record": {
+    "required": ["source_id", "project", "dataset_url", "version", "license_or_access_terms", "species", "modality", "spatial_scale", "coordinate_frame", "provenance_url"],
+    "optional": ["sample_id", "donor_group", "brain_region", "quality_metrics", "consent_constraints", "release_date"]
+  },
+  "mapped_claim": {
+    "required": ["claim_id", "subject_ref", "predicate", "object_ref", "source_id", "method", "evidence_url", "confidence", "review_status"],
+    "predicates": ["located_in", "assigned_cell_type", "registered_to", "connects_to", "recorded_during", "associated_with", "predicts"],
+    "caution": "An associated_with or connects_to claim does not by itself establish causality or an intervention target."
+  },
+  "alignment_record": {
+    "required": ["from_frame", "to_frame", "transform_uri", "method", "validation_dataset", "error_metric", "uncertainty", "limitations"],
+    "failure_condition": "Do not merge locations across atlases when registration quality or frame identity is unknown."
+  },
+  "coverage_record": {
+    "axes": ["brain_region", "spatial_resolution", "cell_class", "modality", "population", "age", "function", "behavior"],
+    "values": ["observed", "inferred", "missing", "conflicting"],
+    "requirement": "Every integrated release publishes its coverage and missingness matrix."
+  },
+  "release_gate": ["Versioned source manifest", "Reproducible transforms and queries", "Held-out validation where possible", "Documented coverage and uncertainty", "Independent review of claimed links"]
+}
