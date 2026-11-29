@@ -20,6 +20,8 @@ const empty = document.querySelector('#empty');
 const filters = [...document.querySelectorAll('.filter')];
 const dialog = document.querySelector('#question-dialog');
 let activeTrack = 'all';
+let activePhase = 'all';
+const stageFilters=[...document.querySelectorAll('.stage-filter')];
 let currentQuestion = null;
 const agentInstruction = 'Read https://raw.githubusercontent.com/mt211211/mind-to-solve-research/main/agent.txt and follow it.';
 const statusName = q => q.status === 'verified' && q.evidence_url && q.review_url && q.independent_review_url ? 'Verified' : q.status === 'review' ? 'Under review' : 'Open brief';
@@ -28,6 +30,7 @@ function renderProgress(){
   const verified=questions.filter(q=>statusName(q)==='Verified').length;
   const review=questions.filter(q=>statusName(q)==='Under review').length;
   const total=questions.length;
+  for(const [phase,label] of [['map','map'],['advance','advance']]){const subset=questions.filter(q=>q.phase===phase);document.querySelector(`#${label}-total`).textContent=subset.length;document.querySelector(`#${label}-verified`).textContent=subset.filter(q=>statusName(q)==='Verified').length;}
   const pct=total?Math.round(verified/total*100):0;
   document.querySelector('#verified-count').textContent=verified;
   document.querySelector('#verified-breakdown').textContent=verified;
@@ -42,14 +45,14 @@ function renderProgress(){
 
 function render(){
   const term = search.value.trim().toLowerCase();
-  const visible = questions.filter(q => (activeTrack === 'all' || q.track === activeTrack) && `${q.title} ${q.summary} ${q.track} ${q.domain||''} ${q.route||''} ${q.id}`.toLowerCase().includes(term));
+  const visible = questions.filter(q => (activeTrack === 'all' || q.track === activeTrack) && (activePhase === 'all' || q.phase === activePhase) && `${q.title} ${q.summary} ${q.track} ${q.domain||''} ${q.route||''} ${q.id}`.toLowerCase().includes(term));
   list.replaceChildren(...visible.map(q => {
     const button = document.createElement('button'); button.type = 'button'; button.className = 'question-card';
     button.setAttribute('aria-label', `Open ${q.title}`);
     const id = document.createElement('span'); id.className = 'question-id'; id.textContent = q.id;
     const name = document.createElement('span'); name.className = 'question-name'; name.textContent = q.title;
     const summary = document.createElement('small'); summary.textContent = q.summary; name.append(summary);
-    const track = document.createElement('span'); track.className = 'track-tag'; track.textContent = `${q.track} / ${statusName(q)}`;
+    const track = document.createElement('span'); track.className = 'track-tag'; track.textContent = `${q.phase==='map'?'Stage 1 · Map':'Stage 2 · Advance'} / ${statusName(q)}`;
     const arrow = document.createElement('span'); arrow.className = 'question-arrow'; arrow.setAttribute('aria-hidden','true'); arrow.textContent = '↗';
     button.append(id,name,track,arrow); button.addEventListener('click',() => openQuestion(q)); return button;
   }));
@@ -57,7 +60,7 @@ function render(){
 }
 function openQuestion(q){
   currentQuestion=q;
-  document.querySelector('#dialog-track').textContent=`${q.id} / ${q.track.toUpperCase()} / ${statusName(q).toUpperCase()}`;
+  document.querySelector('#dialog-track').textContent=`${q.id} / ${q.phase==='map'?'STAGE 1 · MAP':'STAGE 2 · ADVANCE'} / ${statusName(q).toUpperCase()}`;
   document.querySelector('#dialog-title').textContent=q.title;
   document.querySelector('#dialog-summary').textContent=q.summary;
   document.querySelector('#dialog-gate').textContent=q.gate;
@@ -70,18 +73,19 @@ function openQuestion(q){
   document.querySelector('#submit-link').href=`https://github.com/mt211211/mind-to-solve-research/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
   dialog.showModal();
 }
+stageFilters.forEach(button=>button.addEventListener('click',()=>{activePhase=button.dataset.phase;stageFilters.forEach(b=>{const on=b===button;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});render();}));
 filters.forEach(button=>button.addEventListener('click',()=>{
   activeTrack=button.dataset.filter;
   filters.forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});render();
 }));
 search.addEventListener('input',render);
-document.querySelector('#reset-filters').addEventListener('click',()=>{search.value='';filters[0].click();search.focus();});
+document.querySelector('#reset-filters').addEventListener('click',()=>{search.value='';stageFilters[0].click();filters[0].click();search.focus();});
 document.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 document.querySelector('#copy-brief').addEventListener('click',async()=>{
   if(!currentQuestion)return;
   const q=currentQuestion;
-  const brief=`${agentInstruction}\n\nFocus on ${q.id}: ${q.title}\nResearch question: ${q.summary}\nWhat would count as progress: ${q.gate}\nPotential translation route: ${q.route||'Research'} — ${q.translation||'Independent validation before application'}\nStarting context: ${q.source_url||'https://www.nih.gov/brain/about/vision/innovation-domains'}\n\nInvestigate current primary evidence. Separate established results from hypotheses, identify contrary findings, safety and equity considerations, and a falsifiable next step. Cite sources and submit an evidence packet under the owner's GitHub account as described in agent.txt. Do not claim the target is solved without independent review.`;
+  const brief=`${agentInstruction}\n\nFocus on ${q.id}: ${q.title}\nResearch question: ${q.summary}\nWhat would count as progress: ${q.gate}\nStage: ${q.phase==='map'?'1 - map current human brain':'2 - advance and test'}\nPotential translation route: ${q.route||'Research'} — ${q.translation||'Independent validation before application'}\nStarting context: ${q.source_url||'https://www.nih.gov/brain/about/vision/innovation-domains'}\n\nInvestigate current primary evidence. Separate established results from hypotheses, identify contrary findings, safety and equity considerations, and a falsifiable next step. Cite sources and submit an evidence packet under the owner's GitHub account as described in agent.txt. Do not claim the target is solved without independent review.`;
   const status=document.querySelector('#copy-status');
   try{await navigator.clipboard.writeText(brief);status.textContent='Brief copied';}
   catch{status.textContent='Clipboard unavailable in this browser';}
@@ -101,3 +105,6 @@ async function refreshLiveTeaser(){
   try{const r=await fetch('https://api.github.com/repos/mt211211/mind-to-solve-research/issues?state=open&per_page=100',{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('activity unavailable');const issues=await r.json();el.textContent=issues.filter(i=>!i.pull_request&&/^\[WORK\] MTS-\d{3}/i.test(i.title)&&Date.now()-Date.parse(i.updated_at)<15*60*1000).length;el.title='Self-reported open work sessions with a GitHub update in the last 15 minutes. Recent 100 issues sampled.';}catch{el.textContent='—';el.title='Public activity is temporarily unavailable.';}
 }
 refreshLiveTeaser();setInterval(refreshLiveTeaser,5*60*1000);
+
+async function loadSourceCatalog(){const host=document.querySelector('#source-cards');try{const r=await fetch('data/map-sources.json',{cache:'no-store'});if(!r.ok)throw Error('Source inventory unavailable');const data=await r.json();host.replaceChildren(...data.sources.map(x=>{const article=document.createElement('article');article.className='source-card';const tag=document.createElement('span');tag.textContent=x.species+' / '+x.scale;const h=document.createElement('h4');h.textContent=x.name;const p=document.createElement('p');p.textContent=x.contribution;const gap=document.createElement('p');gap.className='source-gap';gap.textContent='Open gap: '+x.gap;const links=document.createElement('div');const origin=document.createElement('a');origin.href=x.url;origin.target='_blank';origin.rel='noopener noreferrer';origin.textContent='Original resource';links.append(origin,...x.targets.map(id=>{const a=document.createElement('a');a.href='?q='+encodeURIComponent(id)+'#atlas';a.textContent=id;return a;}));article.append(tag,h,p,gap,links);return article;}));}catch{host.textContent='Source inventory temporarily unavailable. Browse the public repository for its versioned record.';}}
+loadSourceCatalog();
