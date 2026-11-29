@@ -1,0 +1,1515 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-29",
+  "scope": "28 bilateral navigational region groups, not a complete anatomical parcellation. A release must subdivide each group into specified parcels and report tissue and population coverage.",
+  "snapshot_rule": "A digital map is a versioned snapshot or ensemble of human brains; synapses and function change over time and differ between people.",
+  "layer_definitions": [
+    {
+      "id": "macro",
+      "name": "Anatomy and large-scale connections",
+      "gate": "Co-registered region boundaries and structural connections across independent human specimens, with uncertainty."
+    },
+    {
+      "id": "cell",
+      "name": "Cell types and spatial identity",
+      "gate": "Region-wide spatial cell taxonomy across representative specimens with independent validation and unmatched classes recorded."
+    },
+    {
+      "id": "synapse",
+      "name": "Synaptic wiring",
+      "gate": "Dense, proofread neuron and synapse graph for the defined regional volume, with boundaries and missing processes explicitly quantified."
+    },
+    {
+      "id": "function",
+      "name": "Function and behavior",
+      "gate": "Validated links from cells and circuits to human recordings, task or behavior outcomes, including failures and between-person variation."
+    }
+  ],
+  "unlock_gate": "A region and hemisphere is unlocked only if all four layers are verified with evidence, review, independent validation and coverage manifests, and the parcellation, population, edge-coverage and independent region-review records are public. The site derives status; a manual status field alone cannot unlock it.",
+  "regions": [
+    {
+      "id": "LH-PREFRONTAL",
+      "hemisphere": "Left",
+      "slug": "prefrontal",
+      "name": "Prefrontal cortex",
+      "role": "Executive control, working memory and planning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-016",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-MOTOR",
+      "hemisphere": "Left",
+      "slug": "motor",
+      "name": "Motor cortex",
+      "role": "Voluntary movement and action planning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-SOMATOSENSORY",
+      "hemisphere": "Left",
+      "slug": "somatosensory",
+      "name": "Somatosensory cortex",
+      "role": "Touch and body sensation",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-PARIETAL",
+      "hemisphere": "Left",
+      "slug": "parietal",
+      "name": "Parietal association cortex",
+      "role": "Spatial attention and multisensory integration",
+      "source_ids": [
+        "hcp",
+        "bigbrain",
+        "bican"
+      ],
+      "target_id": "MTS-015",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-TEMPORAL",
+      "hemisphere": "Left",
+      "slug": "temporal",
+      "name": "Temporal cortex",
+      "role": "Audition, language and association memory",
+      "source_ids": [
+        "h01",
+        "hcp",
+        "bican"
+      ],
+      "target_id": "MTS-060",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-OCCIPITAL",
+      "hemisphere": "Left",
+      "slug": "occipital",
+      "name": "Occipital cortex",
+      "role": "Visual processing",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-052",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-CEREBELLUM",
+      "hemisphere": "Left",
+      "slug": "cerebellum",
+      "name": "Cerebellum",
+      "role": "Motor coordination and learning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-053",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-BRAINSTEM",
+      "hemisphere": "Left",
+      "slug": "brainstem",
+      "name": "Brainstem",
+      "role": "Arousal and vital regulatory circuits",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-INSULA",
+      "hemisphere": "Left",
+      "slug": "insula",
+      "name": "Insula",
+      "role": "Interoception and salience",
+      "source_ids": [
+        "julich",
+        "hcp",
+        "bican"
+      ],
+      "target_id": "MTS-057",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-HIPPOCAMPUS",
+      "hemisphere": "Left",
+      "slug": "hippocampus",
+      "name": "Hippocampal formation",
+      "role": "Episodic memory and spatial coding",
+      "source_ids": [
+        "hcp",
+        "bigbrain",
+        "bican"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-THALAMUS",
+      "hemisphere": "Left",
+      "slug": "thalamus",
+      "name": "Thalamus",
+      "role": "Relay and coordination of distributed circuits",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-BASAL-GANGLIA",
+      "hemisphere": "Left",
+      "slug": "basal-ganglia",
+      "name": "Basal ganglia",
+      "role": "Action selection and learning",
+      "source_ids": [
+        "bican",
+        "hcp",
+        "julich"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-AMYGDALA",
+      "hemisphere": "Left",
+      "slug": "amygdala",
+      "name": "Amygdala",
+      "role": "Salience and affective learning",
+      "source_ids": [
+        "hcp",
+        "bican",
+        "julich"
+      ],
+      "target_id": "MTS-053",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "LH-HYPOTHALAMUS",
+      "hemisphere": "Left",
+      "slug": "hypothalamus",
+      "name": "Hypothalamus",
+      "role": "Homeostasis and motivated behavior",
+      "source_ids": [
+        "bican",
+        "julich",
+        "hcp"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-PREFRONTAL",
+      "hemisphere": "Right",
+      "slug": "prefrontal",
+      "name": "Prefrontal cortex",
+      "role": "Executive control, working memory and planning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-016",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-MOTOR",
+      "hemisphere": "Right",
+      "slug": "motor",
+      "name": "Motor cortex",
+      "role": "Voluntary movement and action planning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-SOMATOSENSORY",
+      "hemisphere": "Right",
+      "slug": "somatosensory",
+      "name": "Somatosensory cortex",
+      "role": "Touch and body sensation",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-PARIETAL",
+      "hemisphere": "Right",
+      "slug": "parietal",
+      "name": "Parietal association cortex",
+      "role": "Spatial attention and multisensory integration",
+      "source_ids": [
+        "hcp",
+        "bigbrain",
+        "bican"
+      ],
+      "target_id": "MTS-015",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-TEMPORAL",
+      "hemisphere": "Right",
+      "slug": "temporal",
+      "name": "Temporal cortex",
+      "role": "Audition, language and association memory",
+      "source_ids": [
+        "h01",
+        "hcp",
+        "bican"
+      ],
+      "target_id": "MTS-060",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-OCCIPITAL",
+      "hemisphere": "Right",
+      "slug": "occipital",
+      "name": "Occipital cortex",
+      "role": "Visual processing",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-052",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-CEREBELLUM",
+      "hemisphere": "Right",
+      "slug": "cerebellum",
+      "name": "Cerebellum",
+      "role": "Motor coordination and learning",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-053",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-BRAINSTEM",
+      "hemisphere": "Right",
+      "slug": "brainstem",
+      "name": "Brainstem",
+      "role": "Arousal and vital regulatory circuits",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-INSULA",
+      "hemisphere": "Right",
+      "slug": "insula",
+      "name": "Insula",
+      "role": "Interoception and salience",
+      "source_ids": [
+        "julich",
+        "hcp",
+        "bican"
+      ],
+      "target_id": "MTS-057",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-HIPPOCAMPUS",
+      "hemisphere": "Right",
+      "slug": "hippocampus",
+      "name": "Hippocampal formation",
+      "role": "Episodic memory and spatial coding",
+      "source_ids": [
+        "hcp",
+        "bigbrain",
+        "bican"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-THALAMUS",
+      "hemisphere": "Right",
+      "slug": "thalamus",
+      "name": "Thalamus",
+      "role": "Relay and coordination of distributed circuits",
+      "source_ids": [
+        "hcp",
+        "julich",
+        "bican"
+      ],
+      "target_id": "MTS-051",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-BASAL-GANGLIA",
+      "hemisphere": "Right",
+      "slug": "basal-ganglia",
+      "name": "Basal ganglia",
+      "role": "Action selection and learning",
+      "source_ids": [
+        "bican",
+        "hcp",
+        "julich"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-AMYGDALA",
+      "hemisphere": "Right",
+      "slug": "amygdala",
+      "name": "Amygdala",
+      "role": "Salience and affective learning",
+      "source_ids": [
+        "hcp",
+        "bican",
+        "julich"
+      ],
+      "target_id": "MTS-053",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "RH-HYPOTHALAMUS",
+      "hemisphere": "Right",
+      "slug": "hypothalamus",
+      "name": "Hypothalamus",
+      "role": "Homeostasis and motivated behavior",
+      "source_ids": [
+        "bican",
+        "julich",
+        "hcp"
+      ],
+      "target_id": "MTS-054",
+      "status": "locked",
+      "layers": [
+        {
+          "id": "macro",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "cell",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "synapse",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        },
+        {
+          "id": "function",
+          "status": "locked",
+          "evidence_url": null,
+          "review_url": null,
+          "independent_review_url": null,
+          "coverage_manifest_url": null
+        }
+      ],
+      "parcellation_manifest_url": null,
+      "population_coverage_url": null,
+      "edge_coverage_url": null,
+      "independent_region_review_url": null,
+      "contributors": []
+    }
+  ]
+}
