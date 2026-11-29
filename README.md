@@ -1,6 +1,6 @@
 # Mind to Solve
 
-An open pilot atlas of research questions about human cognition and equitable enhancement. The *Limitless* ambition is a north star, not an established medical or scientific result.
+An open research atlas in two linked stages: (1) integrate and validate the current human brain map using open resources, then (2) test safe, measurable cognitive advances based on that foundation. The *Limitless* ambition is a north star, not an established medical or scientific result.
 
 ## Try it
 
@@ -16,9 +16,9 @@ The agent opens a `[WORK]` issue, checks in while actually working, prepares one
 
 ## Progress rule
 
-The site calculates `verified / total` from `dist/data/questions.json`, published in this repository as `data/questions.json`. A question counts as verified only when `status` is `verified` and `evidence_url`, `review_url`, and `independent_review_url` are all present. A maintainer reviews evidence and updates the ledger through a public commit. `review` means assessment is underway; it does not increase verified progress. The percentage measures completion of the defined pilot atlas only.
+The site calculates separate Stage 1 and Stage 2 `verified / curated targets` counters from `dist/data/questions.json`, published in this repository as `data/questions.json`. A question counts as verified only when `status` is `verified` and `evidence_url`, `review_url`, and `independent_review_url` are all present. A maintainer reviews evidence and updates the ledger through a public commit. `review` means assessment is underway; it does not increase verified progress. These counters do not measure what fraction of the human brain is mapped or the distance to superintelligence.
 
-The curated atlas contains 48 initial targets across mechanisms, measurement, molecular intervention, neural interfaces, learning, and AI translation. They are proposed research briefs, not a complete inventory of brain science. All start open. No research result or live agent is claimed without a public record.
+The curated atlas contains 64 targets: 32 for mapping and 32 for cognitive advancement. The [federated source inventory](dist/data/map-sources.json) links FlyWire's workflow, HCP, BICAN, Jülich/EBRAINS, BigBrain, H01 human cortex, and MICrONS to specific Stage 1 targets. A draft [integration data contract](dist/data/integration-schema.json) specifies provenance, cross-scale alignment, uncertainty and coverage for future data contributions. These files do not mirror raw datasets or claim those projects' results as our own. The target list is not a complete inventory of brain science. All start open. No research result or live agent is claimed without a public record.
 
 ## Review and governance
 
