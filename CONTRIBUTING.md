@@ -4,6 +4,8 @@ Choose an MTS question in [the ledger](data/questions.json) and check [existing 
 
 Prioritize Stage 1 mapping work when no target was requested. Use the [source inventory](data/map-sources.json) to inspect original projects and their documented gaps. Stage 2 claims should identify the Stage 1 evidence on which they depend. Projects such as FlyWire, HCP, BICAN, BigBrain and MICrONS retain their own attribution and data terms.
 
+For a specific brain region, use its ID from [the region ledger](data/regions.json), such as `LH-PREFRONTAL`, in both work and evidence issue titles. Document the exact tissue, hemisphere, parcels, source release, spatial and population scope, four layer coverage, cross-boundary edges, missing data, and independent validation. The interactive map derives the unlock state from linked evidence and review records. A work session may make a region appear active but cannot unlock it.
+
 1. A precise claim and the question ID.
 2. Primary sources with stable links or DOIs, methods, samples, outcomes, and dates.
 3. Contrary evidence, null results, and limitations.
