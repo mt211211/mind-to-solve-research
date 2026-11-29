@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
-  "progress_definition": "Independently verified targets divided by all curated targets. This is atlas completion, not a percentage of the distance to superintelligence.",
+  "updated_at": "2026-11-29",
+  "progress_definition": "Two independent counters: verified mapping targets / curated mapping targets; verified advancement targets / curated advancement targets. Neither measures completeness of the human brain or distance to superintelligence.",
   "questions": [
     {
       "id": "MTS-001",
@@ -18,7 +18,9 @@
       "route": "Research infrastructure",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Open standard or dataset → independent reuse → validated research tool",
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-002",
@@ -35,7 +37,9 @@
       "route": "Research infrastructure",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Open standard or dataset → independent reuse → validated research tool",
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-003",
@@ -52,7 +56,9 @@
       "route": "Research infrastructure",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Open standard or dataset → independent reuse → validated research tool",
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-004",
@@ -69,7 +75,9 @@
       "route": "Research infrastructure",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Open standard or dataset → independent reuse → validated research tool",
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-005",
@@ -86,7 +94,9 @@
       "route": "Learning",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Transfer benchmark → controlled training study → durable real-world evaluation",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-006",
@@ -103,7 +113,9 @@
       "route": "Learning",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Transfer benchmark → controlled training study → durable real-world evaluation",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-007",
@@ -120,7 +132,9 @@
       "route": "Learning",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Transfer benchmark → controlled training study → durable real-world evaluation",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-008",
@@ -137,7 +151,9 @@
       "route": "Learning",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
       "translation": "Transfer benchmark → controlled training study → durable real-world evaluation",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-009",
@@ -154,7 +170,9 @@
       "route": "Governance",
       "source_url": "https://www.who.int/publications/i/item/9789240124073",
       "translation": "Public framework → independent review → adoption and ongoing audit",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-010",
@@ -171,7 +189,9 @@
       "route": "Governance",
       "source_url": "https://www.who.int/publications/i/item/9789240124073",
       "translation": "Public framework → independent review → adoption and ongoing audit",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-011",
@@ -188,7 +208,9 @@
       "route": "Governance",
       "source_url": "https://www.who.int/publications/i/item/9789240124073",
       "translation": "Public framework → independent review → adoption and ongoing audit",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-012",
@@ -205,7 +227,9 @@
       "route": "Governance",
       "source_url": "https://www.who.int/publications/i/item/9789240124073",
       "translation": "Public framework → independent review → adoption and ongoing audit",
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-013",
@@ -222,7 +246,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-014",
@@ -239,7 +265,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-015",
@@ -256,7 +284,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-016",
@@ -273,7 +303,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-017",
@@ -290,7 +322,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-018",
@@ -307,7 +341,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-019",
@@ -324,7 +360,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-020",
@@ -341,7 +379,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-021",
@@ -358,7 +398,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-022",
@@ -375,7 +417,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-023",
@@ -392,7 +436,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-024",
@@ -409,7 +455,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "map",
+      "source_project": null
     },
     {
       "id": "MTS-025",
@@ -426,7 +474,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-026",
@@ -443,7 +493,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-027",
@@ -460,7 +512,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-028",
@@ -477,7 +531,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-029",
@@ -494,7 +550,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-030",
@@ -511,7 +569,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-031",
@@ -528,7 +588,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-032",
@@ -545,7 +607,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-033",
@@ -562,7 +626,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-034",
@@ -579,7 +645,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-035",
@@ -596,7 +664,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-036",
@@ -613,7 +683,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-037",
@@ -630,7 +702,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-038",
@@ -647,7 +721,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-039",
@@ -664,7 +740,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-040",
@@ -681,7 +759,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-041",
@@ -698,7 +778,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-042",
@@ -715,7 +797,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-043",
@@ -732,7 +816,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-044",
@@ -749,7 +835,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-045",
@@ -766,7 +854,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-046",
@@ -783,7 +873,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-047",
@@ -800,7 +892,9 @@
       "evidence_url": null,
       "review_url": null,
       "independent_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
     },
     {
       "id": "MTS-048",
@@ -813,6 +907,312 @@
       "why": "This target could connect ai and translation evidence to a ai tool route if the stated gate is met.",
       "translation": "An equity requirement for any successful intervention.",
       "source_url": "https://www.nih.gov/brain/about/vision/innovation-domains",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": [],
+      "phase": "advance",
+      "source_project": null
+    },
+    {
+      "id": "MTS-049",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Data infrastructure",
+      "route": "Research infrastructure",
+      "title": "What can the FlyWire proofreading workflow teach human mapping?",
+      "summary": "FlyWire methodology, not fly anatomy, is reusable for human fragments.",
+      "gate": "A reproducible annotation and adjudication workflow with versioned confidence and provenance.",
+      "why": "FlyWire methodology, not fly anatomy, is reusable for human fragments.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "flywire",
+      "source_url": "https://flywire.ai/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-050",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Data infrastructure",
+      "route": "Research infrastructure",
+      "title": "How should a human map represent uncertainty and disagreement?",
+      "summary": "A trusted atlas needs more than a single definitive-looking image.",
+      "gate": "Publish confidence, conflicting labels, version history and independent checks for each mapped claim.",
+      "why": "A trusted atlas needs more than a single definitive-looking image.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "flywire",
+      "source_url": "https://flywire.ai/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-051",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Multiscale alignment",
+      "route": "Research infrastructure",
+      "title": "How can MRI-scale human connectivity link to cellular regions?",
+      "summary": "A macro edge is not a synapse and requires explicit uncertainty.",
+      "gate": "Validate a common coordinate bridge between HCP connections and histological/cell atlases across independent samples.",
+      "why": "A macro edge is not a synapse and requires explicit uncertainty.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "hcp",
+      "source_url": "https://www.humanconnectome.org/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-052",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Function",
+      "route": "Research infrastructure",
+      "title": "Which whole-brain functional networks are reliable across people?",
+      "summary": "A reference map must not mistake scanner or analysis artifacts for biology.",
+      "gate": "Replicate network boundaries and task relationships in independent cohorts and scanning conditions.",
+      "why": "A reference map must not mistake scanner or analysis artifacts for biology.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "hcp",
+      "source_url": "https://www.humanconnectome.org/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-053",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Variation",
+      "route": "Research infrastructure",
+      "title": "How does brain connectivity vary over the lifespan?",
+      "summary": "A single adult brain cannot represent development and aging.",
+      "gate": "Compare age-stratified maps with harmonized methods and documented population coverage.",
+      "why": "A single adult brain cannot represent development and aging.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "hcp",
+      "source_url": "https://www.humanconnectome.org/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-054",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Cell types",
+      "route": "Research infrastructure",
+      "title": "Can human brain cell taxonomies be reconciled across projects?",
+      "summary": "A shared parts list is necessary before connecting datasets.",
+      "gate": "Crosswalk BICAN cell labels with external datasets and expose unmatched types and confidence.",
+      "why": "A shared parts list is necessary before connecting datasets.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "bican",
+      "source_url": "https://brain-bican.org/rapid-release",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-055",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Cell types",
+      "route": "Research infrastructure",
+      "title": "Where are molecular cell types located across the human brain?",
+      "summary": "The location of a cell type matters for interpreting circuit findings.",
+      "gate": "Co-register spatial expression and cell identities across regions with held-out validation.",
+      "why": "The location of a cell type matters for interpreting circuit findings.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "bican",
+      "source_url": "https://brain-bican.org/rapid-release",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-056",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Cross-species",
+      "route": "Research infrastructure",
+      "title": "How do human cell types differ from model organisms?",
+      "summary": "Mouse and fly findings cannot be silently transferred to people.",
+      "gate": "Validate cross-species matches and list human-specific or poorly matched classes.",
+      "why": "Mouse and fly findings cannot be silently transferred to people.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "bican",
+      "source_url": "https://brain-bican.org/rapid-release",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-057",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Multiscale alignment",
+      "route": "Research infrastructure",
+      "title": "Can histological region boundaries align across reference atlases?",
+      "summary": "Cross-atlas alignment is needed to combine anatomical claims.",
+      "gate": "Register Jülich and BigBrain maps with per-region uncertainty and external review.",
+      "why": "Cross-atlas alignment is needed to combine anatomical claims.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "julich",
+      "source_url": "https://julich-brain-atlas.de/atlas",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-058",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Data infrastructure",
+      "route": "Research infrastructure",
+      "title": "How should probabilistic boundaries be retained in downstream analyses?",
+      "summary": "Hard region borders can conceal real individual variation.",
+      "gate": "Demonstrate that uncertainty in region assignment propagates into connectivity and function results.",
+      "why": "Hard region borders can conceal real individual variation.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "julich",
+      "source_url": "https://julich-brain-atlas.de/atlas",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-059",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Variation",
+      "route": "Research infrastructure",
+      "title": "How much does a single reference brain misrepresent population anatomy?",
+      "summary": "A reference is a coordinate system, not the average person.",
+      "gate": "Compare BigBrain coordinates with multiple independent brains and report where alignment fails.",
+      "why": "A reference is a coordinate system, not the average person.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "bigbrain",
+      "source_url": "https://bigbrainproject.org/maps-and-models.html",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-060",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Synapses",
+      "route": "Research infrastructure",
+      "title": "Can human nanoscale circuit fragments be reproduced and extended?",
+      "summary": "The H01 fragment is a starting point, not a whole-brain connectome.",
+      "gate": "Reconstruct independent human tissue fragments with comparable quality and published provenance.",
+      "why": "The H01 fragment is a starting point, not a whole-brain connectome.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "h01",
+      "source_url": "https://sites.research.google/gr/neural-mapping/datasets/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-061",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Multiscale alignment",
+      "route": "Research infrastructure",
+      "title": "How can ultrastructure link to cell identity and physiology?",
+      "summary": "Wiring alone does not reveal what a connection does.",
+      "gate": "Join EM synapses to molecular types or matched functional measures in human tissue and validate ambiguous matches.",
+      "why": "Wiring alone does not reveal what a connection does.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "h01",
+      "source_url": "https://sites.research.google/gr/neural-mapping/datasets/",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-062",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Cross-species",
+      "route": "Research infrastructure",
+      "title": "Which structure-to-function findings in MICrONS transfer to humans?",
+      "summary": "Cross-species comparison must be predictive rather than analogical.",
+      "gate": "Test a specific mouse-derived prediction in independent human data and quantify failures.",
+      "why": "Cross-species comparison must be predictive rather than analogical.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "microns",
+      "source_url": "https://www.microns-explorer.org/cortical-mm3",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-063",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Function",
+      "route": "Research infrastructure",
+      "title": "Can mapped circuits predict behavior rather than describe anatomy?",
+      "summary": "The useful map explains and predicts function.",
+      "gate": "Pre-register and validate predictions of recorded responses or behavior from circuit structure.",
+      "why": "The useful map explains and predicts function.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "microns",
+      "source_url": "https://www.microns-explorer.org/cortical-mm3",
+      "status": "open",
+      "evidence_url": null,
+      "review_url": null,
+      "independent_review_url": null,
+      "contributors": []
+    },
+    {
+      "id": "MTS-064",
+      "phase": "map",
+      "track": "Understand",
+      "domain": "Data infrastructure",
+      "route": "Research infrastructure",
+      "title": "What is the minimum viable integrated human brain map?",
+      "summary": "A federated knowledge graph can build on existing resources without pretending the whole brain is mapped.",
+      "gate": "Publish a versioned cross-scale schema linking regions, cell classes, fragments, circuits, function, behavior and uncertainty, with reproducible queries.",
+      "why": "A federated knowledge graph can build on existing resources without pretending the whole brain is mapped.",
+      "translation": "A reusable, versioned input to the integrated human brain map.",
+      "source_project": "bican",
+      "source_url": "https://brain-bican.org/rapid-release",
       "status": "open",
       "evidence_url": null,
       "review_url": null,
