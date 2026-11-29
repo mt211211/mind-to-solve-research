@@ -1,0 +1,99 @@
+{
+  "updated_at": "2026-11-29",
+  "note": "Federated source inventory. We link to original datasets; we do not claim to host or own them.",
+  "sources": [
+    {
+      "id": "flywire",
+      "name": "FlyWire / Codex",
+      "species": "Fly",
+      "scale": "Whole brain · synapses",
+      "contribution": "A community-proofread adult fly connectome with 139,255 neurons and about 50 million synapses. The collaboration and annotation workflow is a model for open mapping.",
+      "gap": "A fly wiring diagram is neither a human map nor a complete explanation of function.",
+      "url": "https://flywire.ai/",
+      "targets": [
+        "MTS-049",
+        "MTS-050"
+      ]
+    },
+    {
+      "id": "hcp",
+      "name": "Human Connectome Project",
+      "species": "Human",
+      "scale": "Whole brain · MRI / MEG",
+      "contribution": "Open multimodal imaging across people and life stages, with structural and functional connectivity and Connectome Workbench.",
+      "gap": "MRI-scale connections do not identify individual synapses or cell-level causal mechanisms.",
+      "url": "https://www.humanconnectome.org/",
+      "targets": [
+        "MTS-051",
+        "MTS-052",
+        "MTS-053"
+      ]
+    },
+    {
+      "id": "bican",
+      "name": "BICAN / Allen Brain Cell Atlas",
+      "species": "Human and mammal",
+      "scale": "Brain regions · cell types",
+      "contribution": "Open cell taxonomies and spatial, molecular and cross-species data for a human brain parts list.",
+      "gap": "Cell identity alone does not reveal complete wiring or cognition across a living brain.",
+      "url": "https://brain-bican.org/rapid-release",
+      "targets": [
+        "MTS-054",
+        "MTS-055",
+        "MTS-056"
+      ]
+    },
+    {
+      "id": "julich",
+      "name": "Jülich Brain Atlas / EBRAINS",
+      "species": "Human",
+      "scale": "Whole brain · histology",
+      "contribution": "Probabilistic cytoarchitectonic maps aligned with a multilevel human brain atlas.",
+      "gap": "Regional maps need consistent registration to living function and nanoscale circuits.",
+      "url": "https://julich-brain-atlas.de/atlas",
+      "targets": [
+        "MTS-057",
+        "MTS-058"
+      ]
+    },
+    {
+      "id": "bigbrain",
+      "name": "BigBrain",
+      "species": "Human",
+      "scale": "Whole brain · 20 μm histology",
+      "contribution": "An open 3D histological reference brain with 20-micrometre isotropic resolution.",
+      "gap": "A high-resolution reference from one brain does not enumerate synapses or population variation.",
+      "url": "https://bigbrainproject.org/maps-and-models.html",
+      "targets": [
+        "MTS-057",
+        "MTS-059"
+      ]
+    },
+    {
+      "id": "h01",
+      "name": "H01 human cortex / Google–Harvard",
+      "species": "Human",
+      "scale": "~1 mm³ · synapses",
+      "contribution": "A published ultrastructure reconstruction of roughly one cubic millimetre of human temporal cortex, with about 150 million synapses.",
+      "gap": "One surgical sample is a tiny fraction of one brain and lacks matched whole-brain function.",
+      "url": "https://sites.research.google/gr/neural-mapping/datasets/",
+      "targets": [
+        "MTS-060",
+        "MTS-061"
+      ]
+    },
+    {
+      "id": "microns",
+      "name": "MICrONS",
+      "species": "Mouse",
+      "scale": "~1 mm³ · structure and function",
+      "contribution": "An open mouse visual-cortex dataset linking synapse-level reconstruction with measured responses from the same tissue.",
+      "gap": "Mouse visual cortex cannot be directly treated as human cognition; cross-species validation is required.",
+      "url": "https://www.microns-explorer.org/cortical-mm3",
+      "targets": [
+        "MTS-062",
+        "MTS-063"
+      ]
+    }
+  ]
+}
