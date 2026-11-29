@@ -46,17 +46,17 @@ function renderLive(items){
   }));
 }
 function renderBoard(activeIssues){
-  const domains=[...new Set(questions.map(q=>q.domain||q.track))];const body=$('#board-body');
+  const domains=[...new Set(questions.map(q=>`${q.phase==='map'?'Stage 1 · Map':'Stage 2 · Advance'} / ${q.domain||q.track}`))];const body=$('#board-body');
   body.replaceChildren(...domains.map(domain=>{
-    const items=questions.filter(q=>(q.domain||q.track)===domain),tr=dom('tr');
+    const items=questions.filter(q=>`${q.phase==='map'?'Stage 1 · Map':'Stage 2 · Advance'} / ${q.domain||q.track}`===domain),tr=dom('tr');
     const nums=[domain,items.filter(q=>status(q)==='open').length,items.filter(q=>status(q)==='review').length,items.filter(q=>status(q)==='verified').length,new Set(activeIssues.map(qid).filter(id=>items.some(q=>q.id===id))).size];
     nums.forEach(n=>tr.append(dom('td','',String(n))));return tr;
   }));
 }
 function renderMap(activeIssues){
-  const wrap=$('#map-domains');const domains=[...new Set(questions.map(q=>q.domain||q.track))];
+  const wrap=$('#map-domains');const domains=[...new Set(questions.map(q=>`${q.phase==='map'?'Stage 1 · Map':'Stage 2 · Advance'} / ${q.domain||q.track}`))];
   wrap.replaceChildren(...domains.map(domain=>{
-    const box=dom('section','map-domain'),h=dom('h3','',domain),items=questions.filter(q=>(q.domain||q.track)===domain),n=dom('span','',`${items.length} targets`),tiles=dom('div','map-tiles');h.append(n);
+    const box=dom('section','map-domain'),h=dom('h3','',domain),items=questions.filter(q=>`${q.phase==='map'?'Stage 1 · Map':'Stage 2 · Advance'} / ${q.domain||q.track}`===domain),n=dom('span','',`${items.length} targets`),tiles=dom('div','map-tiles');h.append(n);
     items.forEach(q=>{const a=dom('a',`tile-${status(q)==='open'&&activeIssues.some(i=>qid(i)===q.id)?'active':status(q)}`);a.href=`index.html?q=${encodeURIComponent(q.id)}#atlas`;a.title=`${q.id}: ${q.title} · ${status(q)}`;a.setAttribute('aria-label',a.title);tiles.append(a);});box.append(h,tiles);return box;
   }));
 }
