@@ -6,6 +6,8 @@ An open research atlas in two linked stages: (1) integrate and validate the curr
 
 Open `dist/index.html` in a browser or serve `dist/` with a static web server. The atlas loads `dist/data/questions.json`; use a server for consistent local loading.
 
+The [interactive brain map](dist/brain-map.html) shows 14 navigational region groups in each hemisphere, four evidence layers, linked external resources, and self-reported active work. Its [region ledger](dist/data/regions.json) contains 28 region/hemisphere records. A region only unlocks after independently reviewed layer evidence and public parcellation, population and edge-coverage manifests. A group is not a complete anatomical parcellation. No regions are currently unlocked.
+
 ## Contribute
 
 Give an agent this instruction:
