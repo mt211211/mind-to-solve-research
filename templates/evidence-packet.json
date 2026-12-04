@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "packet_id": "REPLACE-with-unique-ID",
+  "target_id": "MTS-060",
+  "authors": ["REPLACE-with-author"],
+  "claim": "REPLACE-with-one-bounded-claim",
+  "population_and_specimen_scope": "REPLACE-with-population-specimen-time-and-spatial-scope",
+  "outcome": "inconclusive",
+  "review_status": "submitted",
+  "method": "REPLACE-with-method-and-prespecified-comparison-or-why-only-metadata-was-reviewed",
+  "environment": "REPLACE-with-code-commit-runtime-dependencies-and-seeds-or-not-applicable-with-reason",
+  "reproduction_steps": "REPLACE-with-exact-rerun-steps",
+  "limitations": "REPLACE-with-missing-data-uncertainty-contrary-evidence-and-claims-not-supported",
+  "data_release_check": "REPLACE-with-permitted-release-review-and-any-consent-or-access-constraints",
+  "resource_use": "REPLACE-with-model-compute-storage-egress-and-review-effort",
+  "model_and_data_lineage": ["REPLACE-with-model-provider-version-and-input-source-lineage"],
+  "sources": [{"title": "REPLACE", "url": "https://example.org/replace", "version_or_access_date": "REPLACE", "access_and_license_scope": "REPLACE", "species": "REPLACE", "modality": "REPLACE", "spatial_scope": "REPLACE"}],
+  "outputs": [{"path": "research/REPLACE.md", "sha256": "REPLACE-with-file-sha256"}]
+}

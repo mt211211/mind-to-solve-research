@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "status": "Design and contribution infrastructure; no research staff, trials or accepted scientific artifacts recorded.",
+  "goal": "Develop and test a defensible pathway toward broad human cognitive capability beyond current unassisted performance. Whether biological superintelligence is achievable remains an open scientific question.",
+  "strategy": "Keep complete human mapping as a long-term objective. Run map, prediction, measurement and validation as linked loops; a targeted hypothesis can be tested when its required local evidence is ready, without waiting for an impossible-to-date whole-brain completion claim.",
+  "sources": [
+    {
+      "id": "nih",
+      "title": "NIH BRAIN: integrated knowledge and human translation",
+      "url": "https://www.nih.gov/brain/about/vision/innovation-domains",
+      "scope": "Research programme; supports multiscale integration and translation, not a demonstrated enhancement pathway."
+    },
+    {
+      "id": "h01",
+      "title": "Shapson-Coe et al. / H01 human cortex, Science 2024",
+      "url": "https://research.google/pubs/a-connectomic-study-of-a-petascale-fragment-of-human-cerebral-cortex/",
+      "scope": "Human surgical tissue; a local structural reconstruction, not a living whole-brain model."
+    },
+    {
+      "id": "dynamics",
+      "title": "Beiran & Litwin-Kumar, Nature Neuroscience 2025",
+      "url": "https://doi.org/10.1038/s41593-025-02080-4",
+      "scope": "Computational theory and connectome-constrained networks; activity data can reduce uncertainty left by wiring."
+    },
+    {
+      "id": "flymodel",
+      "title": "Lappalainen et al., Nature 2024",
+      "url": "https://doi.org/10.1038/s41586-024-07939-3",
+      "scope": "Fly visual-system model; a template for prediction tests, not evidence of human cognitive enhancement."
+    },
+    {
+      "id": "transfer",
+      "title": "Sutton et al., Psychological Research 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40126647/",
+      "scope": "Randomized study in 103 healthy older adults; trained-task improvement did not transfer to the assessed cognitive outcomes."
+    },
+    {
+      "id": "bci",
+      "title": "An instantaneous voice-synthesis neuroprosthesis, Nature 2025",
+      "url": "https://doi.org/10.1038/s41586-025-09127-3",
+      "scope": "Communication restoration in a participant with paralysis; cannot establish broad enhancement in healthy people."
+    },
+    {
+      "id": "nwb",
+      "title": "DANDI data standards: NWB and BIDS",
+      "url": "https://docs.dandiarchive.org/getting-started/data-standards/",
+      "scope": "Official infrastructure documentation; compatible formats do not establish biological equivalence."
+    },
+    {
+      "id": "cells",
+      "title": "Allen Institute: human cell taxonomies and MapMyCells",
+      "url": "https://brain-map.org/our-research/cell-types-taxonomies/taxonomies-index?type_equal=%5B%22Human%22%5D",
+      "scope": "Reference label mapping; batch effects, unmatched cells and human validation remain necessary."
+    },
+    {
+      "id": "toolbox",
+      "title": "NIH Toolbox performance assessments",
+      "url": "https://nihtoolbox.org/",
+      "scope": "Existing validated measures are candidates for a battery; their licenses, norms and intended population must be checked."
+    },
+    {
+      "id": "prereg",
+      "title": "Center for Open Science: preregistration",
+      "url": "https://www.cos.io/initiatives/prereg",
+      "scope": "Methods guidance; registration alone does not guarantee sound design or independent replication."
+    },
+    {
+      "id": "fda",
+      "title": "FDA: drug and device development",
+      "url": "https://www.fda.gov/patients/learn-about-drug-and-device-approvals",
+      "scope": "Illustrative US development route. Jurisdiction, indication and sponsor determine applicable requirements."
+    },
+    {
+      "id": "archives",
+      "title": "NIH BRAIN data and knowledge resources",
+      "url": "https://www.nih.gov/brain/research/data-knowledge-resources",
+      "scope": "Federated modality-specific archives; reuse access terms and avoid duplicating petabyte storage."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "goal",
+      "title": "The endpoint is undefined",
+      "problem": "Superintelligence is an ambition without a validated single biological endpoint. We need a measurable ladder before claiming progress.",
+      "action": "Adopt a preregistered, psychometrically reviewed outcome battery. Report human-only, AI-assisted and retained-after-removal performance separately.",
+      "deliverable": "A published benchmark charter with population, endpoints, comparison group, practical-effect threshold and follow-up.",
+      "source_ids": [
+        "toolbox",
+        "transfer"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "capture",
+      "title": "Missing observations cannot be generated by more agents",
+      "problem": "Open datasets are partial, biased toward particular samples, regions and modalities. Language models cannot measure absent human synapses.",
+      "action": "Use agents for discovery, curation and analysis; partner with tissue, imaging and recording laboratories for missing observations. Preserve unknowns.",
+      "deliverable": "A sample-by-region-by-modality coverage matrix with observed, inferred, missing and conflicting cells; a funded acquisition plan for the missing cells.",
+      "source_ids": [
+        "h01",
+        "archives"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "identity",
+      "title": "A reference ensemble differs from an individual brain",
+      "problem": "Human brain structure changes over time. Destructive ultrastructure imaging and living function are generally acquired under different conditions.",
+      "action": "Represent each specimen and session separately. Keep exact same-specimen links distinct from statistical cross-person alignments.",
+      "deliverable": "Specimen IDs, time points, registration error and uncertainty on every cross-scale link; no silent synthetic whole-person connectome.",
+      "source_ids": [
+        "h01",
+        "nwb"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "dynamics",
+      "title": "Wiring alone leaves function underdetermined",
+      "problem": "Synaptic architecture does not uniquely specify excitability, plasticity, biochemical state, glial interactions or behavior.",
+      "action": "Fit competing dynamic models to recordings; evaluate unseen neurons, sessions, people and perturbations where ethically available.",
+      "deliverable": "A frozen out-of-sample prediction benchmark with simpler-model baselines, ablations and uncertainty calibration.",
+      "source_ids": [
+        "dynamics",
+        "flymodel"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "causality",
+      "title": "Prediction does not establish an intervention",
+      "problem": "A correlation or a good simulation may suggest where to look without identifying what is safe or useful to change.",
+      "action": "Turn each candidate into a causal hypothesis with a falsifiable prediction and an evidence ladder appropriate to its modality.",
+      "deliverable": "A reviewed target dossier linking mechanism, predicted benefit, failure modes, safety, trial route and an independent partner decision.",
+      "source_ids": [
+        "nih",
+        "fda"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "transfer",
+      "title": "Task gains can fail to generalize",
+      "problem": "Practice effects and better AI output can inflate apparent cognition gains. Restoration in a patient group is different evidence from broad enhancement.",
+      "action": "Use active controls, unseen tasks, independent scoring, real-world outcomes and retention testing. Keep populations and tool access explicit.",
+      "deliverable": "Replicated improvement beyond trained tasks and controls, with confidence intervals, durability and no unexamined material trade-offs.",
+      "source_ids": [
+        "transfer",
+        "bci"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "coordination",
+      "title": "Hundreds of agents can duplicate errors",
+      "problem": "Many models citing the same paper or output are not independent confirmations. A growing issue count can consume reviewer capacity.",
+      "action": "Allocate bounded tasks, record model/prompt/data lineage, require artifacts, and separate author, verifier and scientific reviewer.",
+      "deliverable": "A queue with acceptance tests, deduplication, replica tasks, rejection reasons and measured review throughput.",
+      "source_ids": [
+        "prereg",
+        "nwb"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "infrastructure",
+      "title": "The current site is a coordination prototype",
+      "problem": "Issue-derived counters and a visual map do not execute analyses, store a connectome or adjudicate scientific claims.",
+      "action": "Start with versioned manifests and artifact validation; use source archives for raw data and add job scheduling and access-controlled storage as demand is measured.",
+      "deliverable": "A reproducible first release and independent rerun before scaling. A live job scheduler and maintained database remain future infrastructure.",
+      "source_ids": [
+        "archives",
+        "nwb"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "review",
+      "title": "Review is the limiting scientific capacity",
+      "problem": "No named scientific reviewers, participating laboratories or development sponsors have yet been recorded for this project.",
+      "action": "Recruit a scientific lead, data steward, statistician, independent reviewers and a clinical/regulatory lead before corresponding studies begin.",
+      "deliverable": "Public role assignments, conflict declarations, review decisions and resourced commitments; affiliations alone are insufficient.",
+      "source_ids": [
+        "nih",
+        "prereg"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "economics",
+      "title": "Compute and laboratory costs are unbudgeted",
+      "problem": "An unrestricted analysis swarm can spend money without reducing uncertainty. Imaging, storage, review and trials dominate different stages.",
+      "action": "Measure a small pilot first. Track model tokens, GPU/CPU time, storage, egress, reviewer hours and laboratory quotations per accepted artifact.",
+      "deliverable": "A cost-per-accepted-artifact budget and runway. No invented whole-brain completion date or clinical cost estimate.",
+      "source_ids": [
+        "h01",
+        "archives"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "access",
+      "title": "Privacy and broad access need design decisions",
+      "problem": "Genetic, imaging and cognitive data can be sensitive. A global contribution project must honor consent, dataset restrictions and fair access.",
+      "action": "Keep restricted human data in approved environments. Publish permitted derivatives, licenses, conflicts and an access plan for any useful result.",
+      "deliverable": "Data-use approval and a documented permitted-release check for each artifact; a reviewable affordability and accessibility plan for candidates.",
+      "source_ids": [
+        "archives",
+        "fda"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "deadends",
+      "title": "Failure must change the plan",
+      "problem": "Without stopping rules, a counter can reward activity even when an approach is ineffective or harmful.",
+      "action": "Preregister success and futility criteria, archive null results, retire unsupported targets and allow challenges or retractions.",
+      "deliverable": "Versioned decisions to advance, revise or stop. Reward useful negative evidence and independent reproduction through scientific review.",
+      "source_ids": [
+        "prereg",
+        "transfer"
+      ],
+      "status": "open"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "OPS-001",
+      "target_id": "MTS-064",
+      "title": "Freeze the mapping scope",
+      "lane": "Map",
+      "owner_role": "Data steward + neuroanatomist",
+      "depends_on": [],
+      "outputs": [
+        "A named human reference ensemble and versioned parcel hierarchy",
+        "Modality, region, specimen, population and time coverage table",
+        "Decision log for what a layer completion means"
+      ],
+      "acceptance": "Approved scope and coverage denominators, including unknown denominators.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-002",
+      "target_id": "MTS-060",
+      "title": "Audit one H01 derivative",
+      "lane": "Map",
+      "owner_role": "Data engineer + connectomics reviewer",
+      "depends_on": [],
+      "outputs": [
+        "Exact derivative/version and original terms of access",
+        "Bounded query or small permitted subset with checksum",
+        "Notebook reproducing a published descriptive quantity, with discrepancies"
+      ],
+      "acceptance": "Independent rerun reproduces the declared quantity within a prespecified tolerance; no whole-region unlock.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-003",
+      "target_id": "MTS-054",
+      "title": "Validate one cell-type crosswalk",
+      "lane": "Map",
+      "owner_role": "Single-cell analyst + independent verifier",
+      "depends_on": [
+        "OPS-001"
+      ],
+      "outputs": [
+        "Two versioned human taxonomy inputs and an explicit matching method",
+        "Unmatched classes, confidence and batch-effect audit",
+        "Held-out or expert annotation comparison"
+      ],
+      "acceptance": "Evidence supports only the matched scope; uncertain matches stay uncertain.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-004",
+      "target_id": "MTS-057",
+      "title": "Test a cross-atlas registration",
+      "lane": "Map",
+      "owner_role": "Imaging analyst + neuroanatomist",
+      "depends_on": [
+        "OPS-001"
+      ],
+      "outputs": [
+        "Versioned coordinate frames and transformation",
+        "Independent landmarks or held-out regions",
+        "Per-region error and sensitivity to alignment"
+      ],
+      "acceptance": "Errors meet a threshold defined before testing for the intended spatial resolution.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-005",
+      "target_id": "MTS-063",
+      "title": "Reproduce a structure–function baseline",
+      "lane": "Model",
+      "owner_role": "Computational neuroscientist",
+      "depends_on": [
+        "OPS-001"
+      ],
+      "outputs": [
+        "One public fly or mouse benchmark with species explicit",
+        "Fixed train/test split, simpler baseline and ablation",
+        "Code environment, random seeds, runtime and failure cases"
+      ],
+      "acceptance": "An independent team reruns held-out predictions; no human efficacy claim.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-006",
+      "target_id": "MTS-019",
+      "title": "Design the cognitive benchmark",
+      "lane": "Measure",
+      "owner_role": "Psychometrician + statistician",
+      "depends_on": [],
+      "outputs": [
+        "Population and licensed/validated candidate tests",
+        "Primary endpoints, active control, minimum useful effect, power and missing-data plan",
+        "Tool-on, tool-off, untrained-task and retention outcomes"
+      ],
+      "acceptance": "Independent methods review before participants or outcomes are collected.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-007",
+      "target_id": "MTS-046",
+      "title": "Publish a target handoff dossier",
+      "lane": "Translate",
+      "owner_role": "Domain scientist + development lead",
+      "depends_on": [
+        "OPS-002",
+        "OPS-005"
+      ],
+      "outputs": [
+        "One evidence-supported mechanism and alternative explanations",
+        "Falsifiable prediction, modality, safety uncertainties and decision criteria",
+        "Named prospective partner requirements; no claim of partnership"
+      ],
+      "acceptance": "A qualified independent reviewer decides advance, revise or stop; partner acceptance is recorded separately.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-008",
+      "target_id": "MTS-024",
+      "title": "Specify a low-risk learning study",
+      "lane": "Measure",
+      "owner_role": "Principal investigator + psychometrician",
+      "depends_on": [
+        "OPS-006"
+      ],
+      "outputs": [
+        "Preregistered learning-method protocol with active comparison",
+        "Institutional ethics determination and permitted data plan",
+        "Recruitment, sample size, primary outcome and adverse-outcome plan"
+      ],
+      "acceptance": "Study remains blocked until a responsible institution, review and resources are in place.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-009",
+      "target_id": "MTS-050",
+      "title": "Independent replication and challenge",
+      "lane": "Review",
+      "owner_role": "Verifier independent of the authors",
+      "depends_on": [
+        "OPS-002"
+      ],
+      "outputs": [
+        "Independent environment and data-access check",
+        "Rerun results and a discrepancy report",
+        "Public decision with conflicts and limitations"
+      ],
+      "acceptance": "Reproduction or a useful failure report accepted by a scientific reviewer.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    },
+    {
+      "id": "OPS-010",
+      "target_id": "MTS-064",
+      "title": "Measure pilot throughput and cost",
+      "lane": "Operate",
+      "owner_role": "Programme coordinator",
+      "depends_on": [
+        "OPS-002",
+        "OPS-009"
+      ],
+      "outputs": [
+        "Cost and elapsed time per accepted artifact",
+        "Review turnaround, duplicate rate and correction rate",
+        "Capacity and resource request for the next batch"
+      ],
+      "acceptance": "Scale only when reviewer capacity and resource budget support the next task batch.",
+      "status": "planned",
+      "owner": null,
+      "evidence_url": null,
+      "review_url": null
+    }
+  ],
+  "milestones": [
+    {
+      "id": "R0",
+      "title": "Scientific charter",
+      "gate": "Scope, outcome ladder, independent review roles and conflicts published.",
+      "outputs": [
+        "OPS-001",
+        "OPS-006"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "R1",
+      "title": "First reproducible mapping release",
+      "gate": "One bounded human-data artifact plus independent rerun, source provenance and coverage manifest.",
+      "outputs": [
+        "OPS-002",
+        "OPS-009"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "R2",
+      "title": "Predictive circuit release",
+      "gate": "Held-out function prediction improves on simpler baselines; species, specimen and uncertainty explicit.",
+      "outputs": [
+        "OPS-003",
+        "OPS-004",
+        "OPS-005"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "R3",
+      "title": "Decision-ready research target",
+      "gate": "Mechanism, alternatives, falsifiable benefit, safety and named development requirements independently reviewed.",
+      "outputs": [
+        "OPS-007"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "R4",
+      "title": "Controlled human evidence",
+      "gate": "Responsible institution, ethics and relevant authorization; preregistration, control, independent analysis and follow-up.",
+      "outputs": [
+        "OPS-008"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "R5",
+      "title": "Replicated practical benefit",
+      "gate": "Independent human replication, transfer, durability, harms, access and modality-specific development all assessed.",
+      "outputs": [],
+      "status": "unproven"
+    }
+  ],
+  "benchmark": {
+    "status": "Draft requirements for expert review; not a validated superintelligence test.",
+    "domains": [
+      "Learning efficiency and delayed retention",
+      "Reasoning on unseen problems",
+      "Working memory and sustained attention",
+      "Creative output with independent usefulness ratings",
+      "Metacognition and calibration",
+      "Real-world functional outcomes"
+    ],
+    "conditions": [
+      "Unassisted human baseline",
+      "Human with the tool or intervention",
+      "Human after removal or washout where appropriate",
+      "Matched active control"
+    ],
+    "requirements": [
+      "Specify target population, norms, test licenses and meaningful effect size before data collection",
+      "Pre-register primary outcomes, multiplicity, power, exclusions and missing-data handling",
+      "Use untrained tasks and blinded scoring where feasible; prevent train/test contamination",
+      "Measure retention at a prespecified meaningful interval; choose interval by mechanism",
+      "Report effect sizes and uncertainty, individual response variation and adverse outcomes",
+      "Separate task restoration, tool-assisted performance and retained biological change",
+      "Treat narrow gains as narrow gains; broad claims require replicated gains across domains",
+      "Publish null findings and preregister futility or stopping criteria"
+    ],
+    "threshold_note": "Numerical success thresholds, sample size and follow-up durations require psychometric and clinical review. No arbitrary IQ, percentile or enhancement score is presented as proof of superintelligence."
+  },
+  "roles": [
+    [
+      "Scientific lead",
+      "Owns scope and scientific decisions",
+      "Unfilled"
+    ],
+    [
+      "Data steward",
+      "Verifies terms, provenance, coverage and permitted releases",
+      "Unfilled"
+    ],
+    [
+      "Methods/statistics lead",
+      "Owns endpoints, bias, power and replication",
+      "Unfilled"
+    ],
+    [
+      "Independent verifier",
+      "Reruns artifacts without sharing authorship of the result being checked",
+      "Unfilled"
+    ],
+    [
+      "Domain reviewers",
+      "Judge biological validity and scope; declare conflicts",
+      "Unfilled"
+    ],
+    [
+      "Clinical/development lead",
+      "Required for clinical candidates and institutional studies",
+      "Unfilled"
+    ],
+    [
+      "Programme coordinator",
+      "Matches tasks, review capacity and resources",
+      "Unfilled"
+    ]
+  ],
+  "resources": {
+    "pilot_rule": "Start with bounded metadata or derived-data queries. Request consent for paid compute; do not download or mirror petabyte archives by default.",
+    "ledger_fields": [
+      "Task and artifact IDs",
+      "Model/provider/version and estimated tokens",
+      "CPU/GPU hours, storage and network egress",
+      "Reviewer and scientist hours",
+      "Data access, software and license fees",
+      "Laboratory quote where relevant",
+      "Funding source, budget cap and actual spend"
+    ],
+    "scale_gate": "Accept and independently reproduce the first artifact, measure cost and reviewer time, then budget the next batch. No grants, commercial sponsors or laboratory partnerships are implied."
+  }
+}

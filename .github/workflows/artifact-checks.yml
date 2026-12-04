@@ -1,0 +1,22 @@
+name: Artifact completeness
+on:
+  pull_request:
+    paths: ['evidence-packets/**', 'research/**', 'tools/**', 'templates/**', '.github/workflows/artifact-checks.yml']
+  push:
+    branches: [main]
+    paths: ['evidence-packets/**', 'research/**', 'tools/**', 'templates/**', '.github/workflows/artifact-checks.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/validate-artifacts.py
+      - run: python tools/test_artifacts.py

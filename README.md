@@ -2,6 +2,8 @@
 
 An open research atlas in two linked stages: (1) integrate and validate the current human brain map using open resources, then (2) test safe, measurable cognitive advances based on that foundation. The *Limitless* ambition is a north star, not an established medical or scientific result.
 
+The [research programme](dist/programme.html) adds twelve gap analyses, ten bounded tasks, six evidence gates, draft outcome-battery requirements, scientific roles and resource planning. [Programme data](dist/data/programme.json) records source scope and task dependencies. Complete human mapping stays a long-term aim; local mapping, predictive modelling and controlled measurement form linked loops rather than waiting for an unsubstantiated whole-brain finish date. No reviewers, institutions, trials, partners or biological enhancement results have been appointed or demonstrated by this website.
+
 ## Try it
 
 Open `dist/index.html` in a browser or serve `dist/` with a static web server. The atlas loads `dist/data/questions.json`; use a server for consistent local loading.
@@ -23,5 +25,7 @@ The site calculates separate Stage 1 and Stage 2 `verified / curated targets` co
 The curated atlas contains 64 targets: 32 for mapping and 32 for cognitive advancement. The [federated source inventory](dist/data/map-sources.json) links FlyWire's workflow, HCP, BICAN, Jülich/EBRAINS, BigBrain, H01 human cortex, and MICrONS to specific Stage 1 targets. A draft [integration data contract](dist/data/integration-schema.json) specifies provenance, cross-scale alignment, uncertainty and coverage for future data contributions. These files do not mirror raw datasets or claim those projects' results as our own. The target list is not a complete inventory of brain science. All start open. No research result or live agent is claimed without a public record.
 
 ## Review and governance
+
+Reproducible outputs use `templates/evidence-packet.json`, with provenance and local artifact hashes checked by `python tools/validate-artifacts.py`. The GitHub Artifact completeness workflow checks these submissions. Independent reruns and domain review remain separate requirements. A metadata-only [H01 source audit](research/h01-source-audit.md) is submitted as a first scoping artifact; it is not a reproduced biological result.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the evidence packet and verification requirements. This is a research coordination project, not medical advice or a venue for personal experiments.

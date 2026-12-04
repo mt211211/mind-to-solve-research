@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "packet_id": "H01-SOURCE-AUDIT-2026-12-04",
+  "target_id": "MTS-060",
+  "authors": [
+    "Codex research assistant; prepared in the project owner session"
+  ],
+  "claim": "H01 is a bounded human structural resource; the study and portal display different synapse counts that must be reconciled at a pinned derivative version before analysis.",
+  "population_and_specimen_scope": "One human temporal-cortex surgical sample, roughly one cubic millimetre. Metadata audit only; no population coverage claimed.",
+  "outcome": "metadata_only",
+  "review_status": "submitted",
+  "method": "Read the original study abstract and source portal, compare stated scope/counts, and document questions for a version-specific rerun. No empirical query executed.",
+  "environment": "Human-readable source audit; UTF-8 Markdown. No analytical software or raw datasets used.",
+  "reproduction_steps": "Open the two original URLs in the output document; compare current scope and count descriptions; record release/page changes. Run python tools/validate-artifacts.py to check local file identity.",
+  "limitations": "Derivative and license not pinned; count discrepancy not resolved; no biological finding, computational reproduction or region layer is verified.",
+  "data_release_check": "Newly written metadata descriptions and source links only. No raw or restricted human data redistributed. Derivative terms must be verified before subsequent use.",
+  "resource_use": "Source lookup and text/code authoring in the owner session. No paid compute job, bulk download, external analysis or laboratory work launched; token count not separately metered.",
+  "model_and_data_lineage": [
+    "Codex assistant in owner session; primary source pages read 2026-12-04",
+    "Study abstract and original H01 portal; no independently collected data"
+  ],
+  "sources": [
+    {
+      "title": "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution",
+      "url": "https://research.google/pubs/a-connectomic-study-of-a-petascale-fragment-of-human-cerebral-cortex/",
+      "version_or_access_date": "Science 2024; accessed 2026-12-04",
+      "access_and_license_scope": "Public study metadata read; no dataset redistribution or license inferred.",
+      "species": "Human",
+      "modality": "Electron microscopy reconstruction",
+      "spatial_scope": "Roughly one cubic millimetre of temporal cortex"
+    },
+    {
+      "title": "H01 original release portal",
+      "url": "https://h01-release.storage.googleapis.com/landing.html",
+      "version_or_access_date": "Page accessed 2026-12-04; underlying derivative snapshot not yet pinned",
+      "access_and_license_scope": "Public portal read only; derivative-specific terms not yet verified.",
+      "species": "Human",
+      "modality": "Electron microscopy and reconstruction annotations",
+      "spatial_scope": "Local human cortex sample"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/h01-source-audit.md",
+      "sha256": "3e10207e8912f1a4fbc5475ed0be15e45598f41ee264fd8204f4b044c6021cdf"
+    }
+  ]
+}

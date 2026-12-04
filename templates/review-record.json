@@ -1,0 +1,14 @@
+{
+  "packet_id": "REPLACE",
+  "reviewer_identity": "REPLACE",
+  "role": "independent_verifier_or_domain_reviewer",
+  "conflicts_and_relationship_to_authors": "REPLACE",
+  "original_artifact_sha256": "REPLACE",
+  "independent_environment_and_data_version": "REPLACE",
+  "rerun_or_scope_check": "REPLACE",
+  "discrepancies_and_limitations": "REPLACE",
+  "decision": "advance_revise_or_stop",
+  "accepted_claim_scope": "REPLACE",
+  "public_review_url": "REPLACE",
+  "note": "A completed form or passing manifest check does not authenticate reviewer identity or establish scientific acceptance. Maintainers must verify independence, competence, source evidence and scope before crediting a result."
+}
