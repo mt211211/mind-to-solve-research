@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "endpoint_id": "MTS-ENDPOINT-001",
+  "record_state": "submitted",
+  "note": "Form completeness is not scientific acceptance. Do not enter participant data, secrets or private health information.",
+  "types": [
+    {
+      "id": "mapping",
+      "title": "Mapping manifest",
+      "purpose": "Describe exactly what is observed, inferred and missing within a defined region. A submitted manifest cannot unlock a layer.",
+      "fields": [
+        {
+          "name": "record_id",
+          "label": "Unique record ID",
+          "type": "text",
+          "required": true,
+          "help": "Use letters, numbers and hyphens."
+        },
+        {
+          "name": "author",
+          "label": "Author / public handle",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "target_id",
+          "label": "Research target",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "MTS-001",
+            "MTS-002",
+            "MTS-003",
+            "MTS-004",
+            "MTS-005",
+            "MTS-006",
+            "MTS-007",
+            "MTS-008",
+            "MTS-009",
+            "MTS-010",
+            "MTS-011",
+            "MTS-012",
+            "MTS-013",
+            "MTS-014",
+            "MTS-015",
+            "MTS-016",
+            "MTS-017",
+            "MTS-018",
+            "MTS-019",
+            "MTS-020",
+            "MTS-021",
+            "MTS-022",
+            "MTS-023",
+            "MTS-024",
+            "MTS-025",
+            "MTS-026",
+            "MTS-027",
+            "MTS-028",
+            "MTS-029",
+            "MTS-030",
+            "MTS-031",
+            "MTS-032",
+            "MTS-033",
+            "MTS-034",
+            "MTS-035",
+            "MTS-036",
+            "MTS-037",
+            "MTS-038",
+            "MTS-039",
+            "MTS-040",
+            "MTS-041",
+            "MTS-042",
+            "MTS-043",
+            "MTS-044",
+            "MTS-045",
+            "MTS-046",
+            "MTS-047",
+            "MTS-048",
+            "MTS-049",
+            "MTS-050",
+            "MTS-051",
+            "MTS-052",
+            "MTS-053",
+            "MTS-054",
+            "MTS-055",
+            "MTS-056",
+            "MTS-057",
+            "MTS-058",
+            "MTS-059",
+            "MTS-060",
+            "MTS-061",
+            "MTS-062",
+            "MTS-063",
+            "MTS-064"
+          ]
+        },
+        {
+          "name": "region_id",
+          "label": "Region / hemisphere ID",
+          "type": "text",
+          "required": true,
+          "help": "For example LH-TEMPORAL; use the current region ledger."
+        },
+        {
+          "name": "layer",
+          "label": "Evidence layer",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "macro",
+            "cell",
+            "synapse",
+            "function"
+          ]
+        },
+        {
+          "name": "evidence_kind",
+          "label": "Evidence kind",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "observed",
+            "inferred",
+            "metadata_only"
+          ]
+        },
+        {
+          "name": "source_url",
+          "label": "Original dataset URL",
+          "type": "url",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "dataset_version",
+          "label": "Pinned release or snapshot",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "terms_url",
+          "label": "Data-use terms / license URL",
+          "type": "url",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "specimen_scope",
+          "label": "Specimen, population and time scope",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "coordinate_frame",
+          "label": "Coordinate frame and transformation version",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "unit",
+          "label": "Coverage unit",
+          "type": "text",
+          "required": true,
+          "help": "E.g. synapses, annotated cells or cubic micrometres. Never mix units."
+        },
+        {
+          "name": "observed_count",
+          "label": "Observed count",
+          "type": "number",
+          "required": true,
+          "help": "Count at the declared scope; not a whole-brain percentage.",
+          "min": 0
+        },
+        {
+          "name": "denominator",
+          "label": "Coverage denominator",
+          "type": "number",
+          "required": false,
+          "help": "Leave blank if unknown. A known denominator must be at least the observed count.",
+          "min": 0
+        },
+        {
+          "name": "resolution",
+          "label": "Spatial / temporal resolution and units",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "missingness",
+          "label": "Missing tissue, edges, cells and unmeasured states",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "uncertainty",
+          "label": "Error, uncertainty and how assessed",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "artifact_url",
+          "label": "Permitted artifact, code and coverage manifest URL",
+          "type": "url",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "artifact_sha256",
+          "label": "Artifact SHA-256",
+          "type": "sha256",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "reproduction_steps",
+          "label": "Exact reproduction steps",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        }
+      ]
+    },
+    {
+      "id": "protocol",
+      "title": "Controlled study protocol",
+      "purpose": "Prepare an expert-reviewed study design for retained autonomous gains. Export is a proposal and does not authorize recruitment or treatment.",
+      "fields": [
+        {
+          "name": "record_id",
+          "label": "Unique record ID",
+          "type": "text",
+          "required": true,
+          "help": "Use letters, numbers and hyphens."
+        },
+        {
+          "name": "author",
+          "label": "Author / public handle",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "target_id",
+          "label": "Research target",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "MTS-001",
+            "MTS-002",
+            "MTS-003",
+            "MTS-004",
+            "MTS-005",
+            "MTS-006",
+            "MTS-007",
+            "MTS-008",
+            "MTS-009",
+            "MTS-010",
+            "MTS-011",
+            "MTS-012",
+            "MTS-013",
+            "MTS-014",
+            "MTS-015",
+            "MTS-016",
+            "MTS-017",
+            "MTS-018",
+            "MTS-019",
+            "MTS-020",
+            "MTS-021",
+            "MTS-022",
+            "MTS-023",
+            "MTS-024",
+            "MTS-025",
+            "MTS-026",
+            "MTS-027",
+            "MTS-028",
+            "MTS-029",
+            "MTS-030",
+            "MTS-031",
+            "MTS-032",
+            "MTS-033",
+            "MTS-034",
+            "MTS-035",
+            "MTS-036",
+            "MTS-037",
+            "MTS-038",
+            "MTS-039",
+            "MTS-040",
+            "MTS-041",
+            "MTS-042",
+            "MTS-043",
+            "MTS-044",
+            "MTS-045",
+            "MTS-046",
+            "MTS-047",
+            "MTS-048",
+            "MTS-049",
+            "MTS-050",
+            "MTS-051",
+            "MTS-052",
+            "MTS-053",
+            "MTS-054",
+            "MTS-055",
+            "MTS-056",
+            "MTS-057",
+            "MTS-058",
+            "MTS-059",
+            "MTS-060",
+            "MTS-061",
+            "MTS-062",
+            "MTS-063",
+            "MTS-064"
+          ]
+        },
+        {
+          "name": "population",
+          "label": "Target population and eligibility",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "modality",
+          "label": "Research modality",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "learning",
+            "pharmaceutical",
+            "neurotechnology",
+            "other"
+          ]
+        },
+        {
+          "name": "hypothesis",
+          "label": "Falsifiable causal hypothesis",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "primary_outcomes",
+          "label": "Primary untrained outcomes and meaningful effect thresholds",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "comparator",
+          "label": "Active comparator and blinding plan",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "cessation_plan",
+          "label": "Intervention cessation / washout evidence",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "autonomous_assessment",
+          "label": "How AI, active devices and acute enhancement are excluded from endpoint testing",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "follow_up",
+          "label": "Multiple follow-up intervals, reliability and decay analysis",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "analysis_plan",
+          "label": "Power, multiplicity, exclusions, missing data and analysis plan",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "safety_and_stopping",
+          "label": "Safety monitoring, trade-offs and stopping criteria",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "institution",
+          "label": "Responsible institution / investigator",
+          "type": "text",
+          "required": true,
+          "help": "State unassigned if no institution is committed; export remains a draft."
+        },
+        {
+          "name": "oversight_url",
+          "label": "Ethics determination / approval URL",
+          "type": "url",
+          "required": false,
+          "help": ""
+        },
+        {
+          "name": "preregistration_url",
+          "label": "Preregistration URL",
+          "type": "url",
+          "required": false,
+          "help": ""
+        },
+        {
+          "name": "data_plan",
+          "label": "Consent, permitted data and privacy plan",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        }
+      ]
+    },
+    {
+      "id": "dossier",
+      "title": "Development handoff dossier",
+      "purpose": "Package a mechanism and its evidence for a qualified research or development partner. Partner interest is recorded separately from efficacy.",
+      "fields": [
+        {
+          "name": "record_id",
+          "label": "Unique record ID",
+          "type": "text",
+          "required": true,
+          "help": "Use letters, numbers and hyphens."
+        },
+        {
+          "name": "author",
+          "label": "Author / public handle",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "target_id",
+          "label": "Research target",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "MTS-001",
+            "MTS-002",
+            "MTS-003",
+            "MTS-004",
+            "MTS-005",
+            "MTS-006",
+            "MTS-007",
+            "MTS-008",
+            "MTS-009",
+            "MTS-010",
+            "MTS-011",
+            "MTS-012",
+            "MTS-013",
+            "MTS-014",
+            "MTS-015",
+            "MTS-016",
+            "MTS-017",
+            "MTS-018",
+            "MTS-019",
+            "MTS-020",
+            "MTS-021",
+            "MTS-022",
+            "MTS-023",
+            "MTS-024",
+            "MTS-025",
+            "MTS-026",
+            "MTS-027",
+            "MTS-028",
+            "MTS-029",
+            "MTS-030",
+            "MTS-031",
+            "MTS-032",
+            "MTS-033",
+            "MTS-034",
+            "MTS-035",
+            "MTS-036",
+            "MTS-037",
+            "MTS-038",
+            "MTS-039",
+            "MTS-040",
+            "MTS-041",
+            "MTS-042",
+            "MTS-043",
+            "MTS-044",
+            "MTS-045",
+            "MTS-046",
+            "MTS-047",
+            "MTS-048",
+            "MTS-049",
+            "MTS-050",
+            "MTS-051",
+            "MTS-052",
+            "MTS-053",
+            "MTS-054",
+            "MTS-055",
+            "MTS-056",
+            "MTS-057",
+            "MTS-058",
+            "MTS-059",
+            "MTS-060",
+            "MTS-061",
+            "MTS-062",
+            "MTS-063",
+            "MTS-064"
+          ]
+        },
+        {
+          "name": "candidate",
+          "label": "Candidate / mechanism name",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "modality",
+          "label": "Development route",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "learning",
+            "pharmaceutical",
+            "neurotechnology",
+            "research_tool"
+          ]
+        },
+        {
+          "name": "evidence_urls",
+          "label": "Evidence and contrary findings URLs",
+          "type": "urls",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "mechanism",
+          "label": "Mechanism and competing explanations",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "predicted_benefit",
+          "label": "Predicted retained autonomous benefit and why it might persist",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "falsification",
+          "label": "Next test and advance/revise/stop criteria",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "risks",
+          "label": "Safety uncertainties and material trade-offs",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "readiness",
+          "label": "Current evidence scope",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "hypothesis",
+            "preclinical",
+            "controlled_human",
+            "independently_replicated"
+          ]
+        },
+        {
+          "name": "development_plan",
+          "label": "Required lab, clinical, regulatory and manufacturing steps",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "access_plan",
+          "label": "Cost, access, inclusion and intellectual-property plan",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "partner_requirements",
+          "label": "Capabilities required of a partner",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "partner_status",
+          "label": "Actual partner status",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "none",
+            "in_discussion",
+            "documented_commitment"
+          ]
+        },
+        {
+          "name": "partner_evidence_url",
+          "label": "Public commitment evidence",
+          "type": "url",
+          "required": false,
+          "help": ""
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Independent review record",
+      "purpose": "Prepare a provenance, reproduction or scientific review. Maintainers must authenticate identity, independence and scope before any decision is applied.",
+      "fields": [
+        {
+          "name": "record_id",
+          "label": "Unique record ID",
+          "type": "text",
+          "required": true,
+          "help": "Use letters, numbers and hyphens."
+        },
+        {
+          "name": "author",
+          "label": "Author / public handle",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "target_id",
+          "label": "Research target",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "MTS-001",
+            "MTS-002",
+            "MTS-003",
+            "MTS-004",
+            "MTS-005",
+            "MTS-006",
+            "MTS-007",
+            "MTS-008",
+            "MTS-009",
+            "MTS-010",
+            "MTS-011",
+            "MTS-012",
+            "MTS-013",
+            "MTS-014",
+            "MTS-015",
+            "MTS-016",
+            "MTS-017",
+            "MTS-018",
+            "MTS-019",
+            "MTS-020",
+            "MTS-021",
+            "MTS-022",
+            "MTS-023",
+            "MTS-024",
+            "MTS-025",
+            "MTS-026",
+            "MTS-027",
+            "MTS-028",
+            "MTS-029",
+            "MTS-030",
+            "MTS-031",
+            "MTS-032",
+            "MTS-033",
+            "MTS-034",
+            "MTS-035",
+            "MTS-036",
+            "MTS-037",
+            "MTS-038",
+            "MTS-039",
+            "MTS-040",
+            "MTS-041",
+            "MTS-042",
+            "MTS-043",
+            "MTS-044",
+            "MTS-045",
+            "MTS-046",
+            "MTS-047",
+            "MTS-048",
+            "MTS-049",
+            "MTS-050",
+            "MTS-051",
+            "MTS-052",
+            "MTS-053",
+            "MTS-054",
+            "MTS-055",
+            "MTS-056",
+            "MTS-057",
+            "MTS-058",
+            "MTS-059",
+            "MTS-060",
+            "MTS-061",
+            "MTS-062",
+            "MTS-063",
+            "MTS-064"
+          ]
+        },
+        {
+          "name": "subject_record_id",
+          "label": "Record or packet being reviewed",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "subject_author",
+          "label": "Original author",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "review_role",
+          "label": "Review role",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "data_steward",
+            "independent_verifier",
+            "domain_reviewer"
+          ]
+        },
+        {
+          "name": "conflicts",
+          "label": "Conflicts, affiliations and relationship to authors",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "review_method",
+          "label": "Independent environment, data and verification method",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "findings",
+          "label": "Findings, discrepancies and limitations",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "recommendation",
+          "label": "Recommendation",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "revise",
+            "advance",
+            "stop"
+          ]
+        },
+        {
+          "name": "accepted_scope",
+          "label": "Exact scope supported; what remains unknown",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "public_review_url",
+          "label": "Public review / rerun evidence URL",
+          "type": "url",
+          "required": true,
+          "help": ""
+        }
+      ]
+    },
+    {
+      "id": "resource",
+      "title": "Resource and cost record",
+      "purpose": "Track a bounded task budget or actual resource use. Entries do not authorize payment or claim funding.",
+      "fields": [
+        {
+          "name": "record_id",
+          "label": "Unique record ID",
+          "type": "text",
+          "required": true,
+          "help": "Use letters, numbers and hyphens."
+        },
+        {
+          "name": "author",
+          "label": "Author / public handle",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "target_id",
+          "label": "Research target",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "MTS-001",
+            "MTS-002",
+            "MTS-003",
+            "MTS-004",
+            "MTS-005",
+            "MTS-006",
+            "MTS-007",
+            "MTS-008",
+            "MTS-009",
+            "MTS-010",
+            "MTS-011",
+            "MTS-012",
+            "MTS-013",
+            "MTS-014",
+            "MTS-015",
+            "MTS-016",
+            "MTS-017",
+            "MTS-018",
+            "MTS-019",
+            "MTS-020",
+            "MTS-021",
+            "MTS-022",
+            "MTS-023",
+            "MTS-024",
+            "MTS-025",
+            "MTS-026",
+            "MTS-027",
+            "MTS-028",
+            "MTS-029",
+            "MTS-030",
+            "MTS-031",
+            "MTS-032",
+            "MTS-033",
+            "MTS-034",
+            "MTS-035",
+            "MTS-036",
+            "MTS-037",
+            "MTS-038",
+            "MTS-039",
+            "MTS-040",
+            "MTS-041",
+            "MTS-042",
+            "MTS-043",
+            "MTS-044",
+            "MTS-045",
+            "MTS-046",
+            "MTS-047",
+            "MTS-048",
+            "MTS-049",
+            "MTS-050",
+            "MTS-051",
+            "MTS-052",
+            "MTS-053",
+            "MTS-054",
+            "MTS-055",
+            "MTS-056",
+            "MTS-057",
+            "MTS-058",
+            "MTS-059",
+            "MTS-060",
+            "MTS-061",
+            "MTS-062",
+            "MTS-063",
+            "MTS-064"
+          ]
+        },
+        {
+          "name": "task_id",
+          "label": "OPS task ID",
+          "type": "text",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "entry_kind",
+          "label": "Entry kind",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "planned",
+            "actual"
+          ]
+        },
+        {
+          "name": "currency",
+          "label": "Currency",
+          "type": "select",
+          "required": true,
+          "help": "",
+          "options": [
+            "GBP",
+            "USD",
+            "EUR"
+          ]
+        },
+        {
+          "name": "model_cost",
+          "label": "Model/API cost",
+          "type": "number",
+          "required": true,
+          "help": "",
+          "min": 0
+        },
+        {
+          "name": "compute_cost",
+          "label": "CPU/GPU cost",
+          "type": "number",
+          "required": true,
+          "help": "",
+          "min": 0
+        },
+        {
+          "name": "storage_egress_cost",
+          "label": "Storage and egress cost",
+          "type": "number",
+          "required": true,
+          "help": "",
+          "min": 0
+        },
+        {
+          "name": "other_cost",
+          "label": "Other cost",
+          "type": "number",
+          "required": true,
+          "help": "",
+          "min": 0
+        },
+        {
+          "name": "reviewer_hours",
+          "label": "Reviewer hours",
+          "type": "number",
+          "required": true,
+          "help": "Reported separately from financial cost.",
+          "min": 0
+        },
+        {
+          "name": "budget_cap",
+          "label": "Approved or proposed financial cap",
+          "type": "number",
+          "required": true,
+          "help": "",
+          "min": 0
+        },
+        {
+          "name": "basis",
+          "label": "Token/runtime assumptions, quotes or measured usage",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "funding_status",
+          "label": "Funding and authorizing decision",
+          "type": "textarea",
+          "required": true,
+          "help": ""
+        },
+        {
+          "name": "evidence_url",
+          "label": "Quote, receipt or cost worksheet URL",
+          "type": "url",
+          "required": false,
+          "help": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "result_kind": "synthetic_software_demonstration",
+  "review_status": "submitted",
+  "endpoint_id": "MTS-ENDPOINT-001",
+  "species": "synthetic",
+  "dataset_version": "synthetic-linear-v1",
+  "source_url": null,
+  "input_sha256": "5a257477f0e700d52026b164c30cac12faa053ec48c258629052af8be499d922",
+  "split": {
+    "train_sessions": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "test_sessions": [
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
+  },
+  "metrics": {
+    "autoregressive_baseline": {
+      "one_step_mse": 0.0007530405163294116,
+      "predicted_values": 1584
+    },
+    "connectome_constrained": {
+      "one_step_mse": 2.382040358517371e-05,
+      "predicted_values": 1584
+    },
+    "permuted_connectome": {
+      "one_step_mse": 0.0006238926518717881,
+      "predicted_values": 1584
+    },
+    "unconstrained_linear": {
+      "one_step_mse": 2.3847315171824894e-05,
+      "predicted_values": 1584
+    }
+  },
+  "train_transitions": 396,
+  "test_transitions": 396,
+  "nodes": 4,
+  "permutation_seed": 41,
+  "node_permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "scope": "One-step linear prediction with known additive drive; no causal inference, clinical efficacy, retained cognitive gain or region unlock.",
+  "limitations": "Session separation does not establish independent specimens. Sampling regularity, measurement meaning, noise, data leakage and model suitability need expert review. Synthetic fit is expected from the generator and provides no biological evidence."
+}

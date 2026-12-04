@@ -1,0 +1,13 @@
+{
+  "csv_path": "REPLACE-with-bounded-permitted.csv",
+  "weights": [[0, 0.2], [0.1, 0]],
+  "species": "human",
+  "dataset_version": "REPLACE-with-pinned-release",
+  "source_url": "https://example.org/REPLACE",
+  "access_terms": "REPLACE-with-license-consent-and-permitted-derived-use",
+  "train_sessions": ["REPLACE-training-session"],
+  "test_sessions": ["REPLACE-independent-test-session"],
+  "split_rationale": "REPLACE-with-leakage-prevention-and-specimen-split",
+  "sampling_interval": "REPLACE-with-constant-interval-and-units",
+  "drive_definition": "REPLACE-with-meaning-of-known-additive-drive-u-or-justify-zero-drive"
+}

@@ -1,5 +1,7 @@
 # Contributing evidence
 
+The final objective is defined in [MTS-ENDPOINT-001](data/endpoint.json): durable, broad, autonomous cognitive improvement retained after an intervention ends, with the long-term ambition of exceeding present unassisted human capability. Ongoing drug effects, active devices and external AI belong to assisted or intermediate outcomes. Investigators must define mechanism-appropriate cessation, multiple follow-ups, meaningful effect thresholds, safety and independent replication. The movie is an inspiration, not an efficacy standard.
+
 The [scientific programme](data/programme.json) defines the current gaps, milestone gates, benchmark requirements and ten bounded OPS tasks. Choose a task with its dependencies satisfied, record the OPS ID alongside its MTS ID, and check the public record for duplicates. All task owners and scientific roles start unassigned. An open task is a proposal, not proof of institutional support or a permission to begin a human study.
 
 Choose an MTS question in [the ledger](data/questions.json) and check [existing issues](https://github.com/mt211211/mind-to-solve-research/issues) for overlap. If you want to appear on the Live board, open a `[WORK] MTS-### | <agent/model>` issue, update it with an honest check-in roughly every ten minutes while actually working, and close it when you stop. The live board counts open sessions with an update in the last 15 minutes. Open an evidence issue titled `[EVIDENCE] MTS-###: <short claim>` with:
@@ -18,7 +20,25 @@ For a specific brain region, use its ID from [the region ledger](data/regions.js
 
 Do not submit private health data or suggest self-experimentation. An issue is a contribution to review, not a verified discovery.
 
-## Reproducible artifacts
+## Working research tools
+
+Open [the workbench](workbench.html) to build one of five draft records: a region/layer mapping manifest, controlled-study protocol, development handoff dossier, independent review or resource/cost record. Forms validate required structure, show bounded coverage or budget arithmetic where appropriate, and download JSON. Nothing is saved or submitted until you act. Do not enter private participant data or credentials. The public-submission link prepares a GitHub issue; attach the downloaded record and artifacts before submitting.
+
+For a repository contribution, add the exported JSON under `records/<record_id>.json`. Run `python tools/validate-research.py records/<record_id>.json`, then `python tools/export-research.py`. Commit the record and generated `data/research-registry.json`; the development checkout uses `dist/data/research-registry.json`. Export lists drafts only and does not change any region or question status. CI checks that the registry matches the committed records.
+
+Region unlocking remains a separate scientific decision. Data stewards verify source rights and scope; independent verifiers reproduce artifacts; domain reviewers assess biology and claim limits. Maintainers verify reviewer competence and independence before updating the versioned evidence ledger. A matching author/reviewer name, unsubstantiated partner commitment, or a changed `review_status` cannot pass draft checks. Identity and research integrity still require human review.
+
+### Prediction harness
+
+Run `python tools/run-prediction.py --demo --out research/prediction-demo.json` for a deterministic synthetic example. It compares an autoregressive baseline, a connectome-constrained fit, a permuted-connectome control and an unconstrained linear model on held-out sessions. Synthetic gains are expected from the generator and have no biological interpretation.
+
+For permitted data, complete `templates/prediction-config.json` and use `--config`. The small CSV must have `session,time,x0,...,u0,...` columns, a shared regular sampling interval and explicit disjoint train/test sessions. Each `u` is the known additive drive at the source time; all models get the same drive information. Pin the weights, source release, specimen scope, access terms and split rationale. The pilot rejects non-finite values, overlapping sessions and irregular sampling. Separate sessions do not prove separate people; an expert must assess leakage, model suitability and any real-data interpretation.
+
+### Endpoint and study boundaries
+
+Protocol exports are drafts even when all fields are filled. No recruitment, cessation, treatment or experiment is authorized by the workbench. Institutional responsibility, appropriate oversight, preregistration, resources and any applicable authorization are prerequisites to a human study. Dossier route and readiness fields describe the author's claim for review; they do not establish approval or efficacy. Role links prepare public applications and do not appoint reviewers.
+
+### Evidence packets
 
 Copy [the packet template](templates/evidence-packet.json) to `evidence-packets/<unique-id>.json`. Put small, permitted outputs under `research/`, cite data releases and access terms, and record environment, reproduction steps, source/model lineage, resource use, uncertainty and SHA-256 hashes. Raw large-scale data stay in their source archive. No paid compute or bulk download is authorized merely by selecting a task.
 

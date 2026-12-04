@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_at": "2026-12-04",
   "status": "Design and contribution infrastructure; no research staff, trials or accepted scientific artifacts recorded.",
-  "goal": "Develop and test a defensible pathway toward broad human cognitive capability beyond current unassisted performance. Whether biological superintelligence is achievable remains an open scientific question.",
+  "goal": "Broad, durable improvements in a person’s own cognitive capabilities that remain after an intervention ends, without ongoing dependence on an enhancing drug, stimulation session, implant-mediated computation or external AI.",
   "strategy": "Keep complete human mapping as a long-term objective. Run map, prediction, measurement and validation as linked loops; a targeted hypothesis can be tested when its required local evidence is ready, without waiting for an impossible-to-date whole-brain completion claim.",
   "sources": [
     {
@@ -492,9 +492,9 @@
     ],
     "conditions": [
       "Unassisted human baseline",
-      "Human with the tool or intervention",
-      "Human after removal or washout where appropriate",
-      "Matched active control"
+      "During the intervention or tool use (intermediate outcome)",
+      "After cessation or washout without active enhancing tools (final-endpoint assessment)",
+      "Matched active comparator with the same testing schedule"
     ],
     "requirements": [
       "Specify target population, norms, test licenses and meaningful effect size before data collection",
@@ -504,9 +504,10 @@
       "Report effect sizes and uncertainty, individual response variation and adverse outcomes",
       "Separate task restoration, tool-assisted performance and retained biological change",
       "Treat narrow gains as narrow gains; broad claims require replicated gains across domains",
-      "Publish null findings and preregister futility or stopping criteria"
+      "Publish null findings and preregister futility or stopping criteria",
+      "Final-endpoint claims require retained autonomous gains after cessation, not continued acute enhancement, active device computation or external AI."
     ],
-    "threshold_note": "Numerical success thresholds, sample size and follow-up durations require psychometric and clinical review. No arbitrary IQ, percentile or enhancement score is presented as proof of superintelligence."
+    "threshold_note": "Numerical success thresholds, sample size and follow-up durations require psychometric and clinical review. No arbitrary IQ, percentile or enhancement score is presented as proof of superintelligence. The Limitless ending is an inspiration for persistent autonomous capability, not a scientific efficacy standard."
   },
   "roles": [
     [
@@ -557,5 +558,6 @@
       "Funding source, budget cap and actual spend"
     ],
     "scale_gate": "Accept and independently reproduce the first artifact, measure cost and reviewer time, then budget the next batch. No grants, commercial sponsors or laboratory partnerships are implied."
-  }
+  },
+  "endpoint_id": "MTS-ENDPOINT-001"
 }

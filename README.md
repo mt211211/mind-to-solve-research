@@ -6,6 +6,17 @@ The [research programme](dist/programme.html) adds twelve gap analyses, ten boun
 
 ## Try it
 
+Open [the working research tools](dist/workbench.html) for the six implementation areas:
+
+1. Endpoint charter for durable autonomous cognition after intervention cessation, inspired by the Limitless ending.
+2. Region/layer manifest builder with explicit observed and inferred evidence, missingness, hashes and bounded coverage.
+3. Runnable held-out prediction harness with four comparative models and a clearly labelled synthetic example.
+4. Controlled study-proposal builder for cessation, transfer, follow-up, active controls, power and safety.
+5. Development handoff builder with evidence, persistence rationale, falsification, risks, route, access and partner status.
+6. Independent-review and resource records, role applications, and a versioned draft registry.
+
+Run `python tools/test_research.py` for the nine research-tool checks, `python tools/validate-research.py` for submitted records, and `python tools/export-research.py --check` for registry consistency. These add to the existing evidence-packet checks in CI. No tool grants scientific acceptance or human-study permission.
+
 Open `dist/index.html` in a browser or serve `dist/` with a static web server. The atlas loads `dist/data/questions.json`; use a server for consistent local loading.
 
 The [interactive brain map](dist/brain-map.html) shows 14 navigational region groups in each hemisphere, four evidence layers, linked external resources, and self-reported active work. Its [region ledger](dist/data/regions.json) contains 28 region/hemisphere records. A region only unlocks after independently reviewed layer evidence and public parcellation, population and edge-coverage manifests. A group is not a complete anatomical parcellation. No regions are currently unlocked.

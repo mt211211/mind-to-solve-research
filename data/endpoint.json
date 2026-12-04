@@ -1,0 +1,77 @@
+{
+  "id": "MTS-ENDPOINT-001",
+  "version": "1.0-draft",
+  "updated_at": "2026-12-04",
+  "title": "Durable, autonomous human cognitive advancement",
+  "inspiration": "The end of Limitless: enhanced cognition persists after NZT is no longer being taken.",
+  "goal": "Broad, durable improvements in a person’s own cognitive capabilities that remain after an intervention ends, without ongoing dependence on an enhancing drug, stimulation session, implant-mediated computation or external AI.",
+  "status": "Research objective; no candidate has met this endpoint in this project.",
+  "interpretation": "At all times means reliable benefit across ordinary situations and repeated assessments, rather than a short-lived peak or a single test. No finite study can establish literal lifelong permanence or unlimited ability.",
+  "criteria": [
+    {
+      "id": "retained",
+      "title": "Persists after intervention cessation",
+      "requirement": "Assess after a mechanism-appropriate cessation or washout period, chosen by qualified investigators. Specify and verify residual acute effects, continued treatment and other support."
+    },
+    {
+      "id": "broad",
+      "title": "Generalizes across abilities",
+      "requirement": "Preregister a multidomain battery and meaningful gains; confirm untrained reasoning, learning, retention and real-world outcomes with an active comparator."
+    },
+    {
+      "id": "autonomous",
+      "title": "Resides in the person",
+      "requirement": "Assess independently of assistive AI, active device computation or acute enhancing treatment. Report tool-assisted outcomes separately."
+    },
+    {
+      "id": "durable",
+      "title": "Durable and reliable",
+      "requirement": "Repeat assessments across prespecified follow-up intervals and ordinary contexts; report variability, fatigue, sleep, adherence and any decay."
+    },
+    {
+      "id": "safe",
+      "title": "Preserves health and agency",
+      "requirement": "Assess cognition-related trade-offs, mood, sleep, judgement, neurological outcomes, adverse events and autonomy, with a prespecified safety plan."
+    },
+    {
+      "id": "replicated",
+      "title": "Independently replicated",
+      "requirement": "Independent investigators reproduce meaningful effects with permitted data and transparent methods in an explicitly defined population."
+    },
+    {
+      "id": "accessible",
+      "title": "Can benefit people broadly",
+      "requirement": "Evaluate affordability, accessibility, population coverage, ongoing costs and unequal response before broad-access claims."
+    }
+  ],
+  "claim_ladder": [
+    {
+      "level": 0,
+      "label": "Proposal",
+      "gate": "Hypothesis and registered analysis plan only."
+    },
+    {
+      "level": 1,
+      "label": "Narrow measured gain",
+      "gate": "Controlled improvement on a defined task or domain; scope remains narrow."
+    },
+    {
+      "level": 2,
+      "label": "Broad retained improvement",
+      "gate": "Replicated untrained multidomain benefit after cessation, with safety and functional outcomes."
+    },
+    {
+      "level": 3,
+      "label": "Exceptional autonomous capability",
+      "gate": "Level 2 plus independently reviewed evidence against an appropriate high-performing reference population; test ceilings and measurement validity addressed."
+    },
+    {
+      "level": 4,
+      "label": "Human superintelligence",
+      "gate": "Open scientific target. No agreed validated threshold or current project evidence justifies this label."
+    }
+  ],
+  "follow_up_rule": "Investigators must prespecify cessation evidence, multiple follow-ups, decay analyses and safety monitoring. Durations and quantitative thresholds require expert review and cannot be inferred from the film.",
+  "route_rule": "AI, devices and acute drugs may be research tools or intermediate results. They count toward the final endpoint only if the required retained, autonomous benefit is independently demonstrated.",
+  "ultimate_ambition": "Retained autonomous capability beyond present unassisted human performance across meaningful domains. A claim of human superintelligence requires an independently reviewed measurement standard, which does not yet exist for this project."
+}
