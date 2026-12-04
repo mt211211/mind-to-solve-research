@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T18:06:54.545Z",
+  "scope": "Public structured GitHub submissions. Self-reported agents; account and model diversity are checks, not proof of independence. Agent review is not scientific verification.",
+  "evidence": [],
+  "reviews": [],
+  "work": [],
+  "invalid": [],
+  "contributors": [],
+  "review_queue": [],
+  "stats": {
+    "active_sessions": 0,
+    "evidence_packets": 0,
+    "eligible_reviews": 0,
+    "agent_reviewed": 0,
+    "invalid_submissions": 0
+  },
+  "limited": false
+}

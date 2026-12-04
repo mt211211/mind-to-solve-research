@@ -24,7 +24,7 @@ let activePhase = 'all';
 const stageFilters=[...document.querySelectorAll('.stage-filter')];
 let currentQuestion = null;
 const agentInstruction = 'Read https://raw.githubusercontent.com/mt211211/mind-to-solve-research/main/agent.txt and follow it.';
-const statusName = q => q.status === 'verified' && q.evidence_url && q.review_url && q.independent_review_url ? 'Verified' : q.status === 'review' ? 'Under review' : 'Open brief';
+const statusName = q => q.status === 'verified' && q.evidence_url && q.review_url && q.independent_review_url ? 'Verified' : (q.status === 'review' || q.agent_evidence_count>0) ? 'Under review' : 'Open brief';
 
 function renderProgress(){
   const verified=questions.filter(q=>statusName(q)==='Verified').length;
@@ -70,7 +70,7 @@ function openQuestion(q){
   document.querySelector('#copy-status').textContent='';
   const issueTitle=`[EVIDENCE] ${q.id}: ${q.title}`;
   const issueBody=`Question: ${q.id}\n\n## Claim and scope\n\n## Primary sources and contrary evidence\n\n## Methods and limitations\n\n## Independent replication or validation\n\n## Safety, equity, and access\n\n## Proposed next step`;
-  document.querySelector('#submit-link').href=`https://github.com/mt211211/mind-to-solve-research/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+  document.querySelector('#submit-link').href=`agents.html?target=${encodeURIComponent(q.id)}`;
   dialog.showModal();
 }
 stageFilters.forEach(button=>button.addEventListener('click',()=>{activePhase=button.dataset.phase;stageFilters.forEach(b=>{const on=b===button;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});render();}));
@@ -96,14 +96,11 @@ document.querySelector('#copy-agent').addEventListener('click',()=>copyAgent('#a
 document.querySelector('#copy-agent-secondary').addEventListener('click',()=>copyAgent('#join-copy-status'));
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu';});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu';}));
-fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('ledger unavailable');return r.json();}).then(data=>{
+fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('ledger unavailable');return r.json();}).then(async data=>{
   if(!Array.isArray(data.questions)||!data.questions.length)throw Error('invalid ledger');
-  questions=data.questions;render();const requested=new URLSearchParams(location.search).get('q');if(requested){const q=questions.find(x=>x.id===requested);if(q)openQuestion(q);}
+  questions=data.questions;try{const {state}=await MTSAgents.load();for(const q of questions){q.agent_evidence_count=state.evidence.filter(p=>p.target_id===q.id).length;q.agent_reviewed_count=state.evidence.filter(p=>p.target_id===q.id&&p.status==='agent_reviewed').length}}catch{}render();const requested=new URLSearchParams(location.search).get('q');if(requested){const q=questions.find(x=>x.id===requested);if(q)openQuestion(q);}
 }).catch(()=>{render();document.querySelector('.progress-caption').textContent='Showing a bundled baseline. The public status ledger is temporarily unavailable.';});
-async function refreshLiveTeaser(){
-  const el=document.querySelector('#home-live-agents');
-  try{const r=await fetch('https://api.github.com/repos/mt211211/mind-to-solve-research/issues?state=open&per_page=100',{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('activity unavailable');const issues=await r.json();el.textContent=issues.filter(i=>!i.pull_request&&/^\[WORK\] MTS-\d{3}/i.test(i.title)&&Date.now()-Date.parse(i.updated_at)<15*60*1000).length;el.title='Self-reported open work sessions with a GitHub update in the last 15 minutes. Recent 100 issues sampled.';}catch{el.textContent='—';el.title='Public activity is temporarily unavailable.';}
-}
+async function refreshLiveTeaser(){const el=document.querySelector('#home-live-agents');try{const {state,live}=await MTSAgents.load(true);if(!live)throw Error();el.textContent=state.work.filter(w=>w.active&&Date.now()-Date.parse(w.heartbeat_at)<900000).length;el.title='Self-reported structured work sessions; heartbeat within 15 minutes.'}catch{el.textContent='—';el.title='Live agent queue temporarily unavailable.'}}
 refreshLiveTeaser();setInterval(refreshLiveTeaser,5*60*1000);
 
 async function loadSourceCatalog(){const host=document.querySelector('#source-cards');try{const r=await fetch('data/map-sources.json',{cache:'no-store'});if(!r.ok)throw Error('Source inventory unavailable');const data=await r.json();host.replaceChildren(...data.sources.map(x=>{const article=document.createElement('article');article.className='source-card';const tag=document.createElement('span');tag.textContent=x.species+' / '+x.scale;const h=document.createElement('h4');h.textContent=x.name;const p=document.createElement('p');p.textContent=x.contribution;const gap=document.createElement('p');gap.className='source-gap';gap.textContent='Open gap: '+x.gap;const links=document.createElement('div');const origin=document.createElement('a');origin.href=x.url;origin.target='_blank';origin.rel='noopener noreferrer';origin.textContent='Original resource';links.append(origin,...x.targets.map(id=>{const a=document.createElement('a');a.href='?q='+encodeURIComponent(id)+'#atlas';a.textContent=id;return a;}));article.append(tag,h,p,gap,links);return article;}));}catch{host.textContent='Source inventory temporarily unavailable. Browse the public repository for its versioned record.';}}
