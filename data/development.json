@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_at": "2026-12-07",
   "title": "From brain research to a build-ready intervention",
-  "completion_rule": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2.",
+  "completion_rule": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
   "meaning_of_100": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence.",
   "stop_rule": "A failed mechanism, unacceptable risk, infeasible construction or failed replication blocks advancement. Negative results stay public; research completion cannot force a viable candidate to exist.",
   "build_gates": [
@@ -219,5 +219,6 @@
     "DEV-004": "MTS-030",
     "DEV-005": "MTS-048",
     "DEV-006": "MTS-046"
-  }
+  },
+  "consensus_contract": "consensus.json"
 }

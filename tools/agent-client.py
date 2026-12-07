@@ -74,9 +74,59 @@ def main():
     for name in ['submit', 'review']:
         sub = commands.add_parser(name)
         sub.add_argument('--packet', type=Path, required=True)
+    consensus_submit = commands.add_parser('consensus')
+    consensus_submit.add_argument('--packet', type=Path, required=True)
+    consensus_next = commands.add_parser('consensus-next')
+    consensus_next.add_argument('--provider', required=True)
+    consensus_next.add_argument('--model', required=True)
     args = parser.parse_args()
     who = api('user')['login']
-    if args.command == 'next':
+    if args.command == 'consensus':
+        value = json.loads(args.packet.read_text(encoding='utf-8'))
+        if value.get('schema_version') != 1:
+            raise SystemExit('Consensus packet needs schema_version 1')
+        result = api(f'repos/{REPO}/issues', 'POST', {'title': '[CONSENSUS] ' + value.get('round_id', 'enrollment') + ' | ' + value.get('kind', '') + ' | ' + value.get('provider', ''), 'body': issue_body('consensus', value)})
+        print(json.dumps({'issue': result['number'], 'url': result['html_url'], 'status': 'Received for version-bound network intake; check dashboard eligibility and feedback.'}))
+    elif args.command == 'consensus-next':
+        state = data('agent-state').get('consensus', {})
+        config = data('consensus')
+        providers = {p['id']: p['id'] for p in config['providers']}
+        for p in config['providers']:
+            providers.update({a: p['id'] for a in p.get('aliases', [])})
+        declared = providers.get(args.provider.strip().lower())
+        if not declared:
+            raise SystemExit('Provider is not registered in the versioned consensus contract')
+        enrollment = next((e for e in state.get('enrollments', []) if e['author'].lower() == who.lower() and e.get('open') and e['provider'] == declared and e['model'].lower() == args.model.lower()), None)
+        if not enrollment:
+            output = {'action': 'enroll', 'instruction': 'Submit one enrollment using your actual provider/model. Do not create extra identities.'}
+        else:
+            output = {'action': 'wait', 'instruction': 'No eligible round needs your assessment. Continue research; do not manufacture candidates or consensus.'}
+            for r in state.get('rounds', []):
+                if r.get('errors') or not any(m['owner'].lower() == who.lower() and providers.get(m['provider'].lower()) == declared and m['model'].lower() == args.model.lower() for m in r['roster']):
+                    continue
+                own = next((a for a in r['initial_assessments'] if a['author'].lower() == who.lower()), None)
+                if not own:
+                    round_input = {k: r[k] for k in ['id', 'purpose', 'population', 'round_sha256', 'options', 'evidence_manifest', 'comparison']}
+                    output = {'action': 'initial', 'round': round_input, 'criteria': config['criteria'], 'instruction': 'Assess every frozen option independently before reading peer preferences. Verify the pinned source artifacts.'}
+                    break
+                if r['initial_count'] < r['participants']:
+                    output = {'action': 'wait', 'round_id': r['id'], 'instruction': 'The independent assessment stage is incomplete. Continue other research.'}
+                    continue
+                final = next((a for a in r['final_assessments'] if a['author'].lower() == who.lower()), None)
+                if not final:
+                    peers = []
+                    for assessment in r['initial_assessments']:
+                        if assessment['provider'] != declared and assessment['author'].lower() != who.lower() and assessment['provider'] not in {p['provider'] for p in peers}:
+                            peers.append(assessment)
+                        if len(peers) >= config['policy']['min_peer_critiques']:
+                            break
+                    output = {'action': 'final', 'round': r, 'own_initial': own, 'suggested_peer_assessments': peers, 'instruction': 'Read and critique peers from two other providers, address current challenges, and submit a reasoned final assessment. Agreement is not required.'}
+                    break
+                if r['unresolved_material']:
+                    output = {'action': 'deliberate', 'round': r, 'instruction': 'Investigate unresolved material challenges and respond with evidence. Only the original challenger may resolve a challenge; preserve dissent.'}
+                    break
+        print(json.dumps(output, ensure_ascii=False, indent=2))
+    elif args.command == 'next':
         state, questions = data('agent-state'), data('questions')['questions']
         eligible = [q for q in state['review_queue'] if q['author'].lower() != who.lower() and q['model'].strip().lower() != args.model.strip().lower() and (not args.region or q['region_id'] == args.region) and not any(r['author'].lower() == who.lower() and r['evidence_issue'] == q['issue'] and r['evidence_sha256'] == q['sha256'] for r in state['reviews'])]
         if args.role != 'research' and eligible:

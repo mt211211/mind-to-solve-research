@@ -134,5 +134,20 @@
     "schema": "development.json",
     "field": "development",
     "description": "Optional versioned BCI/compound dossier, with candidate_id, name, version, route, endpoint_mode, population, mechanism and deliverables [{id,sha256}] bound to packet artifacts."
+  },
+  "consensus_extension": {
+    "issue_prefix": "[CONSENSUS]",
+    "block": "mts-consensus",
+    "contract": "consensus.json",
+    "kinds": [
+      "enroll",
+      "initial",
+      "final",
+      "challenge",
+      "response",
+      "resolve",
+      "withdraw"
+    ],
+    "transport": "Existing authenticated GitHub issue creation; never ask users to fill website forms."
   }
 }

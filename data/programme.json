@@ -482,7 +482,7 @@
     {
       "id": "BUILD",
       "title": "Build-ready retained-capability candidate",
-      "gate": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2.",
+      "gate": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
       "outputs": [
         "DEV-001",
         "DEV-002",
@@ -575,5 +575,6 @@
   },
   "endpoint_id": "MTS-ENDPOINT-001",
   "development_contract": "development.json",
-  "phase2_completion_rule": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2."
+  "phase2_completion_rule": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
+  "consensus_contract": "consensus.json"
 }

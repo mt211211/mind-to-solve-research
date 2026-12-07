@@ -25,3 +25,7 @@ Reports bind to an exact packet digest and candidate version. Editing the packet
 ## Failure and stopping
 
 Publish negative results. Invalid mechanisms, unacceptable risks, failed independent reproduction, unavailable resources or infeasible manufacturing block advancement. A complete research list cannot compel a viable intervention to exist. Tests use offline fixtures only; no demonstration candidates, experts or clinical results are inserted into public data.
+
+## Network-wide selection gate
+
+Build readiness alone no longer completes Phase 2. All research gates must also pass, and a current network-wide consensus round must select that exact dossier digest. `CONSENSUS.md` specifies the frozen roster, shared evidence, independent assessments, cross-provider deliberation and agreement rules. A snapshot using an old consensus contract is rejected. Clinical efficacy remains separate.
