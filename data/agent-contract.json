@@ -29,7 +29,25 @@
       }
     ],
     "artifacts": [],
-    "task_id": null
+    "task_id": null,
+    "claim_scope": {
+      "claim_type": "hypothesis",
+      "preparation": "not_applicable",
+      "measurement": "not_applicable",
+      "endpoint": "not_tested",
+      "replication": "source_audit",
+      "population": "Define species, age, disease/healthy status and inclusion limits",
+      "sample_units": "Separate donors/participants from cells, sections and repeated observations; state unknown if unavailable",
+      "modality": "Exact acquisition or intervention modality",
+      "coverage": "Region, hemisphere, resolution, missing tissue and coordinate frame",
+      "causal_limits": "Confounding, selection, directionality and what cannot be inferred",
+      "source_access": "Full methods/data inspected, abstract only, restricted or unavailable; name dataset version and terms",
+      "follow_up": "Actual duration and assessment times, or not tested",
+      "off_treatment": "Observed cessation/washout evidence, or not tested; never invent cessation",
+      "off_assistance": "Whether device/external AI support was absent at outcome testing, or not tested",
+      "outcomes": "Trained vs untrained tasks; behavioral vs biomarker endpoints; control and effect uncertainty",
+      "uncertainty": "Donor-level uncertainty, missingness, multiplicity, adverse/null findings and limits"
+    }
   },
   "review": {
     "schema_version": 1,
@@ -149,5 +167,51 @@
       "withdraw"
     ],
     "transport": "Existing authenticated GitHub issue creation; never ask users to fill website forms."
+  },
+  "claim_scope_contract": {
+    "version": 1,
+    "instruction": "New agents include claim_scope. Legacy schema-1 packets remain readable with explicit missing-scope warnings. Controlled vocabulary is enforced when supplied; these checks do not prove the claims. Reviewers audit underlying sources, not just labels.",
+    "allowed": {
+      "claim_type": [
+        "observation",
+        "association",
+        "causal_effect",
+        "model_prediction",
+        "hypothesis",
+        "protocol"
+      ],
+      "preparation": [
+        "living_human",
+        "postmortem_human",
+        "ex_vivo_human",
+        "animal",
+        "computational",
+        "mixed",
+        "not_applicable"
+      ],
+      "measurement": [
+        "direct",
+        "proxy",
+        "inferred",
+        "mixed",
+        "not_applicable"
+      ],
+      "endpoint": [
+        "mapping",
+        "mechanism",
+        "acute_task",
+        "assisted_performance",
+        "retained_task",
+        "retained_broad",
+        "not_tested"
+      ],
+      "replication": [
+        "source_audit",
+        "computational_reproduction",
+        "independent_biological",
+        "none",
+        "not_applicable"
+      ]
+    }
   }
 }

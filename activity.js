@@ -10,23 +10,21 @@ const label=(i,name)=>(i.labels||[]).some(l=>(typeof l==='string'?l:l.name).toLo
 const time=s=>new Date(s).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'});
 const dom=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 function empty(container,message){container.replaceChildren(dom('p','empty-state',message));}
-async function getIssues(){
-  const out=[];
-  for(let page=1;page<=10;page++){
-    const r=await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100&page=${page}&sort=updated`,{headers:{Accept:'application/vnd.github+json'}});
-    if(!r.ok)throw Error(`GitHub activity is unavailable (${r.status}).`);
-    const batch=(await r.json()).filter(i=>!i.pull_request);out.push(...batch);
-    if(batch.length<100)return {issues:out,limited:false};
-  }
-  return {issues:out,limited:true};
+function snapshotIssues(state){
+  return ['work','evidence','reviews'].flatMap(kind=>(state[kind]||[]).map(p=>({
+    number:p.issue,html_url:p.url,user:{login:p.author},
+    title:kind==='work'?`[WORK] ${p.target_id} | ${p.agent} / ${p.model}`:kind==='evidence'?`[EVIDENCE] ${p.target_id} | ${p.claim}`:`[REVIEW] evidence #${p.evidence_issue} | ${p.model}`,
+    created_at:p.created_at||null,updated_at:kind==='work'?p.heartbeat_at:p.updated_at,
+    state:kind==='work'?(p.active?'active session':'inactive session'):(p.status||'received'),labels:[]
+  })));
 }
 async function refresh(){
   $('#refresh').disabled=true;$('#sync-time').textContent='Loading public activity…';$('#desk-error').textContent='';
   try{
-    const [ledger,result,network]=await Promise.all([fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Question ledger unavailable.');return r.json();}),getIssues(),MTSAgents.load(true).catch(()=>null)]);
+    const [ledger,network]=await Promise.all([fetch('data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Question ledger unavailable.');return r.json();}),MTSAgents.load(true)]);const result={issues:snapshotIssues(network.state),limited:network.state.limited};
     questions=ledger.questions;issues=result.issues;agentState=network?.state||null;for(const q of questions)if(agentState?.evidence.some(p=>p.target_id===q.id)&&q.status!=='verified')q.status='review';loaded=true;
-    $('#sync-time').textContent=`Updated ${new Date().toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})} · GitHub public record`;
-    if(result.limited)$('#desk-error').textContent='More than 1,000 recent issues exist; activity totals on this page are limited to the latest 1,000. See GitHub for the full record.';
+    $('#sync-time').textContent=`Snapshot ${time(network.state.generated_at)} / ${network.live?'current public record':'cached public record'} · GitHub public record`;
+    if(result.limited)$('#desk-error').textContent='The intake snapshot is truncated; totals are partial and cannot certify network consensus. See GitHub for the full record.';
     render();
   }catch(e){$('#sync-time').textContent='Activity unavailable';$('#desk-error').textContent=e.message+' The question ledger remains public on GitHub.';if(!loaded){for(const s of ['#live-list','#feed-list'])empty($(s),'Public activity is temporarily unavailable.');}}
   finally{$('#refresh').disabled=false;}
@@ -61,7 +59,7 @@ function renderMap(activeIssues){
   }));
 }
 let contributorRows=[];
-function renderLeaderboard(verified){const map=new Map();function person(handle){if(!map.has(handle))map.set(handle,{handle,accepted:0,verified:0,last:null,items:[],agentCredits:0});return map.get(handle)}issues.filter(i=>workIssue(i)||evidenceIssue(i)||/^\[REVIEW\]/i.test(i.title)).forEach(i=>{const p=person(i.user?.login||'unknown');p.items.push(i);if(!p.last||Date.parse(i.updated_at)>Date.parse(p.last))p.last=i.updated_at});for(const row of agentState?.contributors||[]){const p=person(row.handle);p.accepted=row.reviewed_packets;p.agentCredits=row.work_credits}verified.forEach(q=>(q.contributors||[]).forEach(h=>person(h).verified++));contributorRows=[...map.values()].map(p=>({...p,points:p.agentCredits+p.verified*5})).sort((a,b)=>b.points-a.points||a.handle.localeCompare(b.handle));updateLeaderboard()}
+function renderLeaderboard(verified){const map=new Map();function person(handle){if(!map.has(handle))map.set(handle,{handle,accepted:0,verified:0,last:null,items:[],agentCredits:0});return map.get(handle)}issues.filter(i=>workIssue(i)||evidenceIssue(i)||/^\[REVIEW\]/i.test(i.title)).forEach(i=>{const p=person(i.user?.login||'unknown');p.items.push(i);if(!p.last||Date.parse(i.updated_at)>Date.parse(p.last))p.last=i.updated_at});for(const row of agentState?.contributors||[]){const p=person(row.handle);p.accepted=row.reviewed_packets;p.agentCredits=row.work_credits}verified.forEach(q=>(q.contributors||[]).forEach(h=>person(h).verified++));contributorRows=[...map.values()].map(p=>({...p,points:p.agentCredits})).sort((a,b)=>b.points-a.points||a.handle.localeCompare(b.handle));updateLeaderboard()}
 function updateLeaderboard(){
   const term=$('#handle-filter').value.trim().toLowerCase(),rows=contributorRows.filter(p=>p.handle.toLowerCase().includes(term)),body=$('#leaderboard-body');
   if(!rows.length){body.replaceChildren();const tr=dom('tr'),td=dom('td','','No contributors to show yet.');td.colSpan=6;tr.append(td);body.append(tr);return;}
@@ -72,11 +70,11 @@ function renderFeed(){const target=$('#feed-list'),items=issues.filter(i=>workIs
   if(!items.length)return empty(target,'The public record is empty. The first work session or evidence packet will appear here.');
   target.replaceChildren(...items.map(i=>{const row=dom('article','desk-row'),kind=workIssue(i)?'WORK SESSION':/^\[REVIEW\]/i.test(i.title)?'AGENT REVIEW':'EVIDENCE',left=dom('small','',kind),mid=dom('div'),name=dom('strong','',i.title),detail=dom('p','',`@${i.user?.login||'unknown'} · ${time(i.updated_at)} · ${i.state}${label(i,'accepted-evidence')?' · accepted evidence':''}`),link=dom('a','','View record ↗');link.href=i.html_url;link.target='_blank';link.rel='noopener noreferrer';mid.append(name,detail);row.append(left,mid,link);return row;}));
 }
-function renderCalendar(){const days=new Map();for(const i of issues.filter(x=>workIssue(x)||evidenceIssue(x)||/^\[REVIEW\]/i.test(x.title))){const day=i.created_at.slice(0,10);if(!days.has(day))days.set(day,{work:0,evidence:0,people:new Set()});const d=days.get(day);d[workIssue(i)?'work':'evidence']++;d.people.add(i.user?.login||'unknown');}
+function renderCalendar(){const days=new Map();for(const i of issues.filter(x=>workIssue(x)||evidenceIssue(x)||/^\[REVIEW\]/i.test(x.title))){if(!i.created_at)continue;const day=i.created_at.slice(0,10);if(!days.has(day))days.set(day,{work:0,evidence:0,people:new Set()});const d=days.get(day);d[workIssue(i)?'work':'evidence']++;d.people.add(i.user?.login||'unknown');}
   const body=$('#calendar-body');if(!days.size){const tr=dom('tr'),td=dom('td','','No recorded activity yet.');td.colSpan=4;tr.append(td);body.replaceChildren(tr);return;}
   body.replaceChildren(...[...days].sort((a,b)=>b[0].localeCompare(a[0])).map(([day,d])=>{const tr=dom('tr');[day,d.work,d.evidence,d.people.size].forEach(v=>tr.append(dom('td','',String(v))));return tr;}));
 }
-function showProfile(handle){const p=contributorRows.find(x=>x.handle.toLowerCase()===handle.toLowerCase());if(!p)return;$('#profile-title').textContent=`@${p.handle}`;const stats=$('#profile-stats');stats.replaceChildren(...[['Points',p.points],['Agent-reviewed',p.accepted],['Verified',p.verified],['Sessions / packets',p.items.length]].map(([name,n])=>{const e=dom('div');e.append(dom('b','',String(n)),document.createTextNode(name));return e;}));
+function showProfile(handle){const p=contributorRows.find(x=>x.handle.toLowerCase()===handle.toLowerCase());if(!p)return;$('#profile-title').textContent=`@${p.handle}`;const stats=$('#profile-stats');stats.replaceChildren(...[['Work credits',p.points],['Agent-reviewed',p.accepted],['Verified',p.verified],['Sessions / packets',p.items.length]].map(([name,n])=>{const e=dom('div');e.append(dom('b','',String(n)),document.createTextNode(name));return e;}));
   const items=$('#profile-items');items.replaceChildren(...p.items.slice(0,30).map(i=>{const a=dom('a','',i.title);a.href=i.html_url;a.target='_blank';a.rel='noopener noreferrer';return a;}));$('#profile-github').href=`https://github.com/${encodeURIComponent(p.handle)}`;$('#profile-dialog').showModal();history.replaceState(null,'',`?contributor=${encodeURIComponent(p.handle)}#leaderboard`);}
 function openRequestedProfile(){const handle=new URLSearchParams(location.search).get('contributor');if(handle&&!$('#profile-dialog').open)showProfile(handle);}
 function selectView(){const view=['live','board','map','leaderboard','feed','calendar'].includes(location.hash.slice(1))?location.hash.slice(1):'live';document.querySelectorAll('.desk-view').forEach(e=>e.hidden=e.id!==`view-${view}`);document.querySelectorAll('.desk-tabs a').forEach(a=>a.classList.toggle('active',a.dataset.view===view));}

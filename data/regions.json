@@ -358,7 +358,8 @@
         "REF-024",
         "REF-025",
         "REF-032",
-        "REF-034"
+        "REF-034",
+        "REF-037"
       ]
     },
     {
@@ -729,7 +730,9 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [
+        "REF-036"
+      ]
     },
     {
       "id": "LH-BASAL-GANGLIA",
@@ -1239,7 +1242,8 @@
         "REF-024",
         "REF-025",
         "REF-032",
-        "REF-034"
+        "REF-034",
+        "REF-037"
       ]
     },
     {
@@ -1610,7 +1614,9 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [
+        "REF-036"
+      ]
     },
     {
       "id": "RH-BASAL-GANGLIA",

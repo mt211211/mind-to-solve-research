@@ -27,6 +27,15 @@ class FoundationSelectionTests(unittest.TestCase):
         self.assertEqual(task['id'], 'FND-003')
         self.assertEqual(task['source_ids'], ['REF-006'])
 
+    def test_development_continues_after_research_completion(self):
+        completed = [{**q, 'status': 'verified'} for q in questions]
+        task = client.choose_foundation_task(foundation, completed, {'work': [], 'evidence': []})
+        self.assertTrue(task['id'].startswith('DEV-'))
+
+    def test_no_fake_work_after_development_completion(self):
+        completed = [{**q, 'status': 'verified'} for q in questions]
+        self.assertIsNone(client.choose_foundation_task(foundation, completed, {'work': [], 'evidence': [], 'development': {'development_complete': True}}))
+
 
 if __name__ == '__main__':
     unittest.main()

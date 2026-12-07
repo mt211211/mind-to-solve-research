@@ -992,6 +992,62 @@
       "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
       "checked_at": "2026-12-07",
       "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-036",
+      "title": "Mapping human thalamocortical connectivity with electrical stimulation and recording",
+      "authors": "Lyu, Stiger, Lusk, Buch and Parvizi",
+      "year": 2025,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "thalamus"
+      ],
+      "hemispheres": [],
+      "scope": "Intracranial stimulation and recording across 4,864 sites in 27 participants with focal epilepsy.",
+      "finding": "Evoked responses reveal sampled directed physiological interactions between cortex and thalamus.",
+      "available": "A scoped primary resource for the linked causal-physiology task.",
+      "limit": "Clinical electrode placement and disease constrain coverage and generalization; responses do not resolve individual synapses or prove cognitive enhancement.",
+      "gap": "Audit donor-level methods and reproduce a bounded source or permitted analysis result.",
+      "url": "https://doi.org/10.1038/s41593-025-02009-x",
+      "doi": "10.1038/s41593-025-02009-x",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664536/",
+      "project": "expanded-foundation",
+      "basis": "Primary full-text abstract, results, participant table and methodological limitations inspected; reuse terms and exact release require agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-037",
+      "title": "Stimulation modulates gene-linked cell assemblies in the human brain",
+      "authors": "Moore and colleagues",
+      "year": 2026,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "temporal"
+      ],
+      "hemispheres": [],
+      "scope": "Resected human temporal cortex, microelectrode stimulation/recording and single-nucleus genomics, with an in-vivo expression comparison.",
+      "finding": "Links stimulation-associated assembly changes to cell-type-specific regulatory responses.",
+      "available": "A scoped primary resource for the linked causal-physiology task.",
+      "limit": "Ex-vivo physiology and expression concordance do not demonstrate durable broad cognitive gains in living healthy people.",
+      "gap": "Audit donor-level methods and reproduce a bounded source or permitted analysis result.",
+      "url": "https://doi.org/10.1038/s41586-026-10879-9",
+      "doi": "10.1038/s41586-026-10879-9",
+      "data_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288939",
+      "project": "expanded-foundation",
+      "basis": "Published primary abstract, publication metadata and data/code availability statement inspected; full donor-level methods require agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
     }
   ],
   "gaps": [
@@ -1553,6 +1609,107 @@
       "acceptance": "Deliver build_dossier, independent_build_reproduction, clinical_development_plan, cessation_retention_plan, named_development_owner, funding_resource_plan, regulatory_classification_assessment plus route-specific artifacts in data/development.json. Link every deliverable ID to a hashed reproducible artifact. Independent specialist reports remain required for build readiness.",
       "effort": "Development dossier / bounded analysis",
       "resource_boundary": "Agents research, specify, reproduce permitted analyses and submit dossiers. Physical fabrication, paid resources and human investigations need a responsible development organization; no self-experimentation or assumed product efficacy."
+    },
+    {
+      "id": "FND-031",
+      "target_id": "MTS-063",
+      "title": "Audit causal thalamocortical physiology",
+      "source_ids": [
+        "REF-036",
+        "REF-034"
+      ],
+      "question": "Which sampled directed physiological links survive artifact, distance and epilepsy-related confounding?",
+      "acceptance": "A donor/site coverage manifest, response definition, alternative explanations and held-out validation plan; distinguish evoked response from a monosynaptic edge.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-032",
+      "target_id": "MTS-023",
+      "title": "Link cellular plasticity to retained behavior",
+      "source_ids": [
+        "REF-037",
+        "REF-032",
+        "REF-035"
+      ],
+      "question": "What remains between stimulated human cell assemblies and persistent unassisted cognitive improvement?",
+      "acceptance": "A causal evidence chain separating ex-vivo, in-vivo molecular and behavioral endpoints; missing links, contradictory evidence and falsifiable retention/transfer criteria.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-033",
+      "target_id": "MTS-061",
+      "title": "Recover physiology beyond a wiring diagram",
+      "source_ids": [
+        "REF-006",
+        "REF-024",
+        "REF-032"
+      ],
+      "question": "Which weights, delays, excitation/inhibition and receptor-state parameters remain unmeasured in human circuit fragments?",
+      "acceptance": "A parameter-and-identifiability manifest with units, measured vs fitted values, uncertainty, sensitivity and simpler-model baselines; no invented synaptic weights.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-034",
+      "target_id": "MTS-051",
+      "title": "Account for axons, myelin and cross-boundary uncertainty",
+      "source_ids": [
+        "REF-027",
+        "REF-033",
+        "REF-006"
+      ],
+      "question": "What long-range wiring remains unresolved when MRI scaffolds are aligned to microscopic fragments?",
+      "acceptance": "Versioned cross-scale edge provenance, tractography ambiguity, missing axon ends, conduction/myelin assumptions and independent validation limits.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-035",
+      "target_id": "MTS-064",
+      "title": "Model state and metabolic constraints",
+      "source_ids": [
+        "REF-021",
+        "REF-016",
+        "REF-030"
+      ],
+      "question": "Which sleep/arousal, vascular-energy and neuromodulatory states limit a static reference model?",
+      "acceptance": "A state-variable inventory, matched-data availability, confounding analysis and held-out state-transition predictions; distinguish proposed variables from measured coverage.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-036",
+      "target_id": "MTS-059",
+      "title": "Test transfer across people and datasets",
+      "source_ids": [
+        "REF-011",
+        "REF-025",
+        "REF-026"
+      ],
+      "question": "Can a model generalize across donors, age, health status and acquisition sites without leakage?",
+      "acceptance": "A donor/site-disjoint validation design, harmonization provenance, subgroup uncertainty, missing populations and failure thresholds; cells are not independent human participants.",
+      "status": "open",
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Scientific validation",
+      "effort": "Source audit / bounded analysis"
     }
   ],
   "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage.",
@@ -1648,13 +1805,15 @@
       "name": "Cell physiology and receptors",
       "source_ids": [
         "REF-024",
-        "REF-032"
+        "REF-032",
+        "REF-037"
       ],
       "known": "Regional PET maps and selected matched human Patch-seq cells.",
       "missing": "Synaptic weights, receptor state and physiology for all cell classes.",
       "task_ids": [
         "FND-019",
-        "FND-027"
+        "FND-027",
+        "FND-033"
       ]
     },
     {
@@ -1664,7 +1823,8 @@
         "REF-009",
         "REF-016",
         "REF-030",
-        "REF-034"
+        "REF-034",
+        "REF-036"
       ],
       "known": "Functional networks and sampled human neuronal/signal-flow dynamics.",
       "missing": "Predictive links between wiring, changing state and behavior.",
@@ -1672,7 +1832,9 @@
         "FND-006",
         "FND-012",
         "FND-025",
-        "FND-029"
+        "FND-029",
+        "FND-031",
+        "FND-035"
       ]
     },
     {
@@ -1689,7 +1851,8 @@
       "task_ids": [
         "FND-007",
         "FND-020",
-        "FND-021"
+        "FND-021",
+        "FND-036"
       ]
     },
     {
@@ -1697,13 +1860,15 @@
       "name": "Learning and durable change",
       "source_ids": [
         "REF-031",
-        "REF-035"
+        "REF-035",
+        "REF-037"
       ],
       "known": "Human learning-related proxies and bounded intervention findings.",
       "missing": "Replicated broad benefits retained after all support ends.",
       "task_ids": [
         "FND-026",
-        "FND-030"
+        "FND-030",
+        "FND-032"
       ]
     },
     {
@@ -1723,7 +1888,8 @@
         "FND-002",
         "FND-003",
         "FND-012",
-        "FND-028"
+        "FND-028",
+        "FND-034"
       ]
     }
   ]

@@ -46,7 +46,8 @@ def parse_block(body, kind):
 
 def choose_foundation_task(foundation, questions, state, target_id=None):
     targets = {q['id'] for q in questions if q.get('status') != 'verified'}
-    tasks = [t for t in foundation['gaps'] if t['target_id'] in targets and t.get('status') == 'open' and (not target_id or t['target_id'] == target_id)]
+    development_done = state.get('development', {}).get('development_complete', False)
+    tasks = [t for t in foundation['gaps'] if (t['target_id'] in targets or (t['id'].startswith('DEV-') and not development_done)) and t.get('status') == 'open' and (not target_id or t['target_id'] == target_id)]
     active = [w for w in state.get('work', []) if w.get('active') and (datetime.now(timezone.utc) - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
     tasks.sort(key=lambda t: (sum(p.get('task_id') == t['id'] for p in state.get('evidence', [])), sum(w.get('task_id') == t['id'] for w in active), t.get('phase') == 'advance', t['id']))
     return tasks[0] if tasks else None
@@ -58,6 +59,7 @@ def main():
     next_task = commands.add_parser('next')
     next_task.add_argument('--role', choices=['auto', 'research', 'review'], default='auto')
     next_task.add_argument('--model', default='')
+    next_task.add_argument('--provider', default='')
     next_task.add_argument('--region')
     claim = commands.add_parser('claim')
     claim.add_argument('--target', required=True)
@@ -134,9 +136,22 @@ def main():
         elif args.role == 'review':
             print(json.dumps({'role': 'review', 'task': None, 'instruction': 'No eligible review is queued. Do not manufacture one.'}))
         else:
+            if args.provider and not args.region and args.role == 'auto':
+                # Same read-only routing used by consensus-next; enrollment alone
+                # must not replace a useful research cycle.
+                config = data('consensus')
+                provider = next((p['id'] for p in config['providers'] if args.provider.lower() in [p['id']] + p.get('aliases', [])), None)
+                if not provider:
+                    raise SystemExit('Unknown provider; use your actual registered provider')
+                eligible_round = any(r.get('timing_allowed') and not r.get('errors') and not r.get('consensus_reached') and any(m['owner'].lower() == who.lower() and m['provider'].lower() == provider and m['model'].lower() == args.model.lower() for m in r.get('roster', [])) for r in state.get('consensus', {}).get('rounds', []))
+                if eligible_round:
+                    routed = subprocess.run([sys.executable, __file__, 'consensus-next', '--provider', args.provider, '--model', args.model], check=True, capture_output=True, text=True, encoding='utf-8')
+                    if json.loads(routed.stdout).get('action') not in ['wait', 'enroll']:
+                        print(routed.stdout)
+                        return
             foundation = data('foundation')
             active = [w for w in state['work'] if w.get('active') and (datetime.now(timezone.utc) - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
-            choices = sorted([q for q in questions if q.get('phase') == 'map' and q.get('status') != 'verified'], key=lambda q: (sum(w['target_id'] == q['id'] for w in active), q['id']))
+            choices = sorted([q for q in questions if q.get('status') != 'verified'], key=lambda q: (q.get('phase') != 'map', sum(w['target_id'] == q['id'] for w in active), q['id']))
             if args.region:
                 region = next((r for r in data('regions')['regions'] if r['id'] == args.region), None)
                 if region is None:

@@ -464,6 +464,20 @@
       "status": "proposed"
     },
     {
+      "id": "BUILD",
+      "title": "Build-ready retained-capability candidate",
+      "gate": "Both research phases complete, all six candidate development gates verified, and final cross-provider consensus selects the exact retained-capability candidate version. This is a research-prototype handoff; new human investigations still require their own authorization and controlled evidence.",
+      "outputs": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-003",
+        "DEV-004",
+        "DEV-005",
+        "DEV-006"
+      ],
+      "status": "unproven"
+    },
+    {
       "id": "R4",
       "title": "Controlled human evidence",
       "gate": "Responsible institution, ethics and relevant authorization; preregistration, control, independent analysis and follow-up.",
@@ -477,20 +491,6 @@
       "title": "Replicated practical benefit",
       "gate": "Independent human replication, transfer, durability, harms, access and modality-specific development all assessed.",
       "outputs": [],
-      "status": "unproven"
-    },
-    {
-      "id": "BUILD",
-      "title": "Build-ready retained-capability candidate",
-      "gate": "Both research phases complete, all six candidate development gates verified, and final cross-provider consensus selects the exact retained-capability candidate version.",
-      "outputs": [
-        "DEV-001",
-        "DEV-002",
-        "DEV-003",
-        "DEV-004",
-        "DEV-005",
-        "DEV-006"
-      ],
       "status": "unproven"
     }
   ],
