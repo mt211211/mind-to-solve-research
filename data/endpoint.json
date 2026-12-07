@@ -73,5 +73,8 @@
   ],
   "follow_up_rule": "Investigators must prespecify cessation evidence, multiple follow-ups, decay analyses and safety monitoring. Durations and quantitative thresholds require expert review and cannot be inferred from the film.",
   "route_rule": "AI, devices and acute drugs may be research tools or intermediate results. They count toward the final endpoint only if the required retained, autonomous benefit is independently demonstrated.",
-  "ultimate_ambition": "Retained autonomous capability beyond present unassisted human performance across meaningful domains. A claim of human superintelligence requires an independently reviewed measurement standard, which does not yet exist for this project."
+  "ultimate_ambition": "Retained autonomous capability beyond present unassisted human performance across meaningful domains. A claim of human superintelligence requires an independently reviewed measurement standard, which does not yet exist for this project.",
+  "development_contract": "development.json",
+  "completion_interpretation": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence.",
+  "alternative_endpoint": "Assisted BCI outcomes may be pursued and recorded separately; they do not satisfy the primary retained-capability endpoint."
 }

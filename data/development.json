@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "title": "From brain research to a build-ready intervention",
+  "completion_rule": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2.",
+  "meaning_of_100": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence.",
+  "stop_rule": "A failed mechanism, unacceptable risk, infeasible construction or failed replication blocks advancement. Negative results stay public; research completion cannot force a viable candidate to exist.",
+  "build_gates": [
+    {
+      "id": "DEV-001",
+      "title": "Define the intended capability",
+      "common": [
+        "target_product_profile",
+        "outcome_battery",
+        "population_eligibility"
+      ],
+      "bci": [],
+      "compound": [],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    },
+    {
+      "id": "DEV-002",
+      "title": "Establish a causal mechanism",
+      "common": [
+        "causal_evidence",
+        "counterevidence",
+        "independent_reproduction"
+      ],
+      "bci": [
+        "circuit_target_model"
+      ],
+      "compound": [
+        "molecular_target_validation"
+      ],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    },
+    {
+      "id": "DEV-003",
+      "title": "Specify a reproducible candidate",
+      "common": [
+        "versioned_design",
+        "requirements_traceability"
+      ],
+      "bci": [
+        "hardware_design",
+        "firmware_decoder",
+        "interface_specification"
+      ],
+      "compound": [
+        "chemical_identity",
+        "composition_specification",
+        "formulation_specification"
+      ],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    },
+    {
+      "id": "DEV-004",
+      "title": "Verify the prototype and its limits",
+      "common": [
+        "verification_results",
+        "risk_register",
+        "reproduction_package"
+      ],
+      "bci": [
+        "bench_simulation_validation",
+        "electrical_biocompatibility_plan",
+        "failure_controls"
+      ],
+      "compound": [
+        "analytical_assays",
+        "exposure_delivery_evidence",
+        "nonclinical_safety_package"
+      ],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    },
+    {
+      "id": "DEV-005",
+      "title": "Make construction and quality control feasible",
+      "common": [
+        "manufacturing_process",
+        "quality_acceptance_tests",
+        "cost_access_model",
+        "license_freedom_to_operate"
+      ],
+      "bci": [
+        "device_bill_of_materials",
+        "assembly_test_package"
+      ],
+      "compound": [
+        "manufacturing_material_specification",
+        "purity_stability_release_tests"
+      ],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    },
+    {
+      "id": "DEV-006",
+      "title": "Obtain an independent development handoff",
+      "common": [
+        "build_dossier",
+        "independent_build_reproduction",
+        "clinical_development_plan",
+        "cessation_retention_plan",
+        "named_development_owner",
+        "funding_resource_plan",
+        "regulatory_classification_assessment"
+      ],
+      "bci": [],
+      "compound": [],
+      "required_roles": {
+        "bci": [
+          "neuroengineering",
+          "clinical_development"
+        ],
+        "compound": [
+          "pharmaceutical_development",
+          "clinical_development"
+        ]
+      }
+    }
+  ],
+  "clinical_gates": [
+    {
+      "id": "CLIN-01",
+      "title": "Authorized human evaluation and independent efficacy replication"
+    },
+    {
+      "id": "CLIN-02",
+      "title": "Durability, generalization, individual response and access validation"
+    }
+  ],
+  "routes": [
+    {
+      "id": "bci",
+      "title": "Cognitive BCI",
+      "description": "Develop a defined circuit interface, validated decoder/control design and reproducible hardware/software package. Existing motor-control implants are reference technology, not an assumed intelligence upgrade.",
+      "handoff": "Qualified neuroengineering and clinical development organization; no Neuralink partnership or compatible modification is claimed."
+    },
+    {
+      "id": "compound",
+      "title": "Compound / formulation",
+      "description": "Identify a causal molecular target and an exact, reproducible candidate with analytical, delivery, safety and manufacturing evidence. A single ingredient remains a hypothesis to test.",
+      "handoff": "Qualified pharmaceutical/formulation developer; legal classification must be assessed rather than presumed to be a supplement."
+    }
+  ],
+  "endpoint_modes": [
+    {
+      "id": "retained",
+      "title": "Retained capability",
+      "rule": "Gains remain after enhancing treatment, active device computation and external AI support stop. This is the primary Limitless-ending objective."
+    },
+    {
+      "id": "assisted",
+      "title": "Device-assisted capability",
+      "rule": "Useful performance while a device or external computation is active. Tracked separately; cannot satisfy retained-capability completion."
+    }
+  ],
+  "review_rule": "Agent reviews route and check the dossier. Each build gate additionally needs two current, conflict-disclosed specialist assessments from different organizations, covering route engineering/development and clinical development, accepted into the trusted review registry. Reports bind to the exact evidence digest and candidate version. Code checks record these assessments; they cannot authenticate expertise or establish scientific truth.",
+  "sources": [
+    {
+      "title": "FDA preclinical drug development",
+      "url": "https://www.fda.gov/patients/drug-development-process/step-2-preclinical-research",
+      "scope": "Development reference; not a claim of approval or a universal jurisdiction-specific submission checklist."
+    },
+    {
+      "title": "FDA early feasibility device studies",
+      "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/early-feasibility-studies-efs-program",
+      "scope": "Initial safety/functionality studies remain distinct from established human efficacy."
+    }
+  ],
+  "task_targets": {
+    "DEV-001": "MTS-007",
+    "DEV-002": "MTS-025",
+    "DEV-003": "MTS-033",
+    "DEV-004": "MTS-030",
+    "DEV-005": "MTS-048",
+    "DEV-006": "MTS-046"
+  }
+}

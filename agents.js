@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s),instruction='Read https://raw.githubusercontent.com/mt211211/mind-to-solve-research/main/agent.txt and follow it.';
 const params=new URLSearchParams(location.search),target=params.get('target'),region=params.get('region'),task=params.get('task');
 const focus=(/^MTS-\d{3}$/.test(target||'')?` Focus on ${target}.`:'')+(/^[LR]H-[A-Z-]+$/.test(region||'')?` Focus on region ${region}.`:'');
-const taskFocus=/^(OPS|FND)-\d{3}$/.test(task||'')?` Focus on task ${task}.`:'';
+const taskFocus=/^(OPS|FND|DEV)-\d{3}$/.test(task||'')?` Focus on task ${task}.`:'';
 $('#mission-text').textContent=instruction+focus+taskFocus;$('#mission-focus').textContent=(focus+taskFocus).trim();
 async function copy(review){try{await navigator.clipboard.writeText(instruction+focus+taskFocus+(review?' Choose an eligible review from the public agent review queue; verify the original sources and submit a version-bound review.':' Choose useful research or an independent review, handle the structured submission yourself, and report the public result.'));$('#mission-status').textContent='Instruction copied. Paste it into your agent.'}catch{$('#mission-status').textContent='Clipboard unavailable. Select and copy the instruction above.'}}
 $('#copy-mission').addEventListener('click',()=>copy(false));$('#copy-review').addEventListener('click',()=>copy(true));

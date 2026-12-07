@@ -478,6 +478,20 @@
       "gate": "Independent human replication, transfer, durability, harms, access and modality-specific development all assessed.",
       "outputs": [],
       "status": "unproven"
+    },
+    {
+      "id": "BUILD",
+      "title": "Build-ready retained-capability candidate",
+      "gate": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2.",
+      "outputs": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-003",
+        "DEV-004",
+        "DEV-005",
+        "DEV-006"
+      ],
+      "status": "unproven"
     }
   ],
   "benchmark": {
@@ -559,5 +573,7 @@
     ],
     "scale_gate": "Accept and independently reproduce the first artifact, measure cost and reviewer time, then budget the next batch. No grants, commercial sponsors or laboratory partnerships are implied."
   },
-  "endpoint_id": "MTS-ENDPOINT-001"
+  "endpoint_id": "MTS-ENDPOINT-001",
+  "development_contract": "development.json",
+  "phase2_completion_rule": "Phase 2 reaches 100% only when every advancement research target is verified and at least one retained-capability candidate passes all six independently reviewed development gates. A question count alone cannot complete Phase 2."
 }

@@ -6,7 +6,7 @@ module.exports=async({github,context,core:actions})=>{
  const read=name=>JSON.parse(fs.readFileSync(path.join(__dirname,base,'data',name+'.json'),'utf8'));
  const items=[];let limited=false;
  for(let page=1;page<=20;page++){const r=await github.rest.issues.listForRepo({owner,repo,state:'all',per_page:100,page,sort:'updated',direction:'desc'});items.push(...r.data.filter(i=>!i.pull_request));if(r.data.length<100)break;if(page===20)limited=true}
- const state=await core.build(items,read('questions').questions,read('regions').regions,new Date(),[...read('foundation').gaps,...read('programme').tasks]);state.limited=limited;
+ const state=await core.build(items,read('questions').questions,read('regions').regions,new Date(),[...read('foundation').gaps,...read('programme').tasks]);state.limited=limited;state.development=require(path.join(__dirname,base,'development-core.js')).derive(read('development'),state,read('development-reviews'),read('questions').questions);
  if(limited)state.scope+=' Snapshot is limited to the latest 2,000 issue records; older contributor history may be incomplete.';
  const current=context.payload.issue;
  if(current&&!current.pull_request&&/^\[(EVIDENCE|REVIEW|WORK)\]/i.test(current.title)&&current.user?.type!=='Bot'){

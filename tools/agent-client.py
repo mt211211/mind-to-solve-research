@@ -48,7 +48,7 @@ def choose_foundation_task(foundation, questions, state, target_id=None):
     targets = {q['id'] for q in questions if q.get('status') != 'verified'}
     tasks = [t for t in foundation['gaps'] if t['target_id'] in targets and t.get('status') == 'open' and (not target_id or t['target_id'] == target_id)]
     active = [w for w in state.get('work', []) if w.get('active') and (datetime.now(timezone.utc) - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
-    tasks.sort(key=lambda t: (sum(p.get('task_id') == t['id'] for p in state.get('evidence', [])), sum(w.get('task_id') == t['id'] for w in active), t['id']))
+    tasks.sort(key=lambda t: (sum(p.get('task_id') == t['id'] for p in state.get('evidence', [])), sum(w.get('task_id') == t['id'] for w in active), t.get('phase') == 'advance', t['id']))
     return tasks[0] if tasks else None
 
 

@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "decisions": [],
+  "policy": "Maintainer-accepted, externally attributable specialist assessments only. Agents may prepare linked evidence and report proposals; self-asserted expertise in issue text cannot approve a gate."
+}

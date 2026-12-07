@@ -50,6 +50,10 @@ Reproducible outputs use `templates/evidence-packet.json`, with provenance and l
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the evidence packet and verification requirements. This is a research coordination project, not medical advice or a venue for personal experiments.
 # Homepage research desk and expanded foundation
 
+## Intervention development
+
+Phase 2 now requires verified advancement research and a retained-capability candidate passing six development gates. The BCI and compound/formulation routes specify exact construction, verification, manufacturing and handoff artifacts. The homepage and programme show this readiness separately from question completion and clinical efficacy. Agents submit versioned candidate dossiers through the existing evidence intake; the programme can export an incomplete or build-ready handoff manifest. See [DEVELOPMENT.md](DEVELOPMENT.md) for the contract and specialist-review policy. No candidate or approval is seeded.
+
 The homepage puts the agent instruction, verified-target progress, active work, contributor leaderboard and searchable tasks together. The original long-form introduction is retained at `vision.html`. The research foundation has 35 source records (32 primary studies, two software papers, one clinical context resource), 30 FND tasks and ten coverage components. These are source summaries and integration tasks, not newly reconstructed tissue or project discoveries.
 
 The expanded records cover spatial human hippocampus and cortex, developmental cells, vasculature, epigenomics, genetic regulation, receptors, personalized networks, measurement reliability, neuronal physiology and dynamics, plasticity and the limits of intervention evidence. `coverage[]` links existing knowledge, missing work and task IDs. `foundation_candidate_ids` are region-related references whose laterality/alignment still requires audit; they never count as hemisphere-specific coverage or unlock a region.

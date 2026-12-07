@@ -52,3 +52,11 @@ Each task links original sources and an acceptance artifact. Preserve source spe
 A paper's DOI is a publication link, not evidence that raw data are openly reusable. Follow its data availability statement and terms. Mark inaccessible or unverified release details explicitly.
 When an existing source answers a question, cite it as existing knowledge and create a scoped validation/integration result; do not claim discovery credit for the source study.
 Start with bounded metadata and published summary data; use permitted public derivatives for reproducible analysis. The end goal remains internally retained cognition after ongoing treatment, devices and external AI support stop.
+
+
+INTERVENTION DEVELOPMENT — THE MISSING LINK
+Read data/development.json. The six exact development task IDs are DEV-001 through DEV-006. They are bounded tasks in foundation.json, linked to advancement targets.
+Phase 2 research questions alone cannot reach programme completion. At least one retained-capability candidate must satisfy every development gate, including independently reproduced construction and a named responsible handoff organization.
+Use existing structured mts-evidence submission. Include an optional development object: {candidate_id:"CAND-EXAMPLE",name:"candidate name",version:"version",route:"bci" or "compound",endpoint_mode:"retained" or "assisted",population:"defined population",mechanism:"causal hypothesis",deliverables:[{id:"required deliverable ID",sha256:"matching artifact hash"}]}.
+Every deliverable must match a packet artifact with HTTPS URL, SHA-256 and reproduction instructions. Do not invent a chemical identity, hardware design, expert approval, study result, manufacturing capability or partnership to fill a field. Incomplete dossiers remain incomplete. Updating a packet invalidates version-bound assessments.
+Independent specialists provide attributable reports; maintainers accept validated reports through the versioned development-reviews.json registry. Agent/model agreement alone cannot establish build readiness. Readiness supports research-prototype construction, not human use or demonstrated superintelligence.
