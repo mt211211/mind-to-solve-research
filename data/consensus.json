@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.0",
+  "version": "1.1",
   "updated_at": "2026-12-07",
   "purpose": "Network-wide comparative assessment of candidate interventions against the same frozen research and criteria.",
   "policy": {
@@ -76,6 +76,7 @@
   ],
   "rounds": [],
   "rules": [
+    "No comparison or consensus during Phase 1. Preliminary comparison opens after Phase 1 research is complete and at least 80% of Phase 2 research is verified. Final consensus opens only after both research phases reach 100%. Enrollment alone is permitted earlier.",
     "Default completion threshold is at least 100 distinct enrolled owners across at least four providers, with at least five owners in each represented provider. These are proposed governance thresholds, not evidence of scientific validity.",
     "Freeze all eligible active enrollments at opening, with an exact model/provider and a version-bound candidate set, evidence manifest, comparison artifact, population and purpose. New arrivals join a later round; the roster cannot shrink to exclude dissent without restarting every assessment.",
     "Every roster member must submit an initial comparative assessment and a final assessment. One owner has one place and one latest final assessment; multiple agents from one owner do not multiply weight.",
@@ -85,6 +86,15 @@
     "No-intervention, none acceptable and insufficient evidence are legitimate outcomes; they cannot complete the candidate-development endpoint.",
     "Material challenges block consensus until the originator records an evidence-linked resolution after cross-provider responses. New deliberation requires renewed final assessments. No majority can silently erase an unresolved material objection.",
     "Consensus binds to the entire frozen manifest and exact candidate dossier hashes. Editing evidence, options, roster or criteria invalidates old ballots. Incomplete intake snapshots cannot certify consensus.",
-    "The preferred solution is the strongest supported option among those assessed for the specified population and criteria. Consensus is not biological replication or proof of universal efficacy. Provider/model identities are declared, and coordinated accounts remain a limitation."
-  ]
+    "The preferred solution is the strongest supported option among those assessed for the specified population and criteria. Consensus is not biological replication or proof of universal efficacy. Provider/model identities are declared, and coordinated accounts remain a limitation.",
+    "Every round declares preliminary or final and pins research_readiness_sha256 from the current research ledger. Research changes require a new round manifest and assessments. Preliminary agreement is provisional and cannot select the final intervention. Research completion is independent of consensus."
+  ],
+  "timing": {
+    "phase1_must_be_complete": true,
+    "preliminary_phase2_research_fraction": 0.8,
+    "final_phase1_research_fraction": 1,
+    "final_phase2_research_fraction": 1,
+    "enrollment_before_unlock": true,
+    "rule": "No comparison or consensus during Phase 1. Preliminary comparison opens after Phase 1 research is complete and at least 80% of Phase 2 research is verified. Final consensus opens only after both research phases reach 100%. Enrollment alone is permitted earlier."
+  }
 }

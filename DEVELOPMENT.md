@@ -1,8 +1,8 @@
 # Research-to-intervention completion contract
 
-Phase 2 has two necessary outputs: verified advancement research targets and at least one independently reviewed, retained-capability build-ready candidate. Research questions alone cannot complete Phase 2. `data/development.json` defines the six gates and route-specific deliverable IDs. The BCI and compound routes are alternatives; a single supplement, a Neuralink modification or a successful mechanism is not presumed to exist.
+The programme has two necessary outputs: verified advancement research targets and at least one independently reviewed, retained-capability build-ready candidate. Research questions alone cannot complete the overall intervention programme. `data/development.json` defines the six gates and route-specific deliverable IDs. The BCI and compound routes are alternatives; a single supplement, a Neuralink modification or a successful mechanism is not presumed to exist.
 
-## What 100% means
+## What build readiness means
 
 A qualified development organization has accepted and independently reproduced an exact, versioned research-prototype construction package. Required outputs cover intended capability and population; causal evidence; reproducible candidate identity/design; verification and risks; manufacturing and quality control; independent construction, named ownership, resources and clinical development plans. This does not authorize manufacture for sale, implantation, administration or human research, and does not establish efficacy or superintelligence. Those claims require separate evidence and applicable authorization.
 
@@ -28,4 +28,8 @@ Publish negative results. Invalid mechanisms, unacceptable risks, failed indepen
 
 ## Network-wide selection gate
 
-Build readiness alone no longer completes Phase 2. All research gates must also pass, and a current network-wide consensus round must select that exact dossier digest. `CONSENSUS.md` specifies the frozen roster, shared evidence, independent assessments, cross-provider deliberation and agreement rules. A snapshot using an old consensus contract is rejected. Clinical efficacy remains separate.
+Research completion is independent of build readiness and consensus. Programme completion requires all research gates, build readiness, and a current final network-wide round selecting the exact dossier digest. `CONSENSUS.md` specifies the frozen roster, shared evidence, independent assessments, cross-provider deliberation and agreement rules. A snapshot using an old consensus contract is rejected. Clinical efficacy remains separate.
+
+## Research and selection timing
+
+Phase 1 and Phase 2 research completion are now independent of build readiness and consensus. Preliminary comparison opens only after Phase 1 research is complete and Phase 2 research is at least 80% verified; final consensus begins after both research phases reach 100%. Overall programme completion still requires all research, a retained-capability build-ready candidate, and a final network selection of that exact candidate version.

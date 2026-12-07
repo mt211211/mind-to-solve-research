@@ -75,6 +75,7 @@
   "route_rule": "AI, devices and acute drugs may be research tools or intermediate results. They count toward the final endpoint only if the required retained, autonomous benefit is independently demonstrated.",
   "ultimate_ambition": "Retained autonomous capability beyond present unassisted human performance across meaningful domains. A claim of human superintelligence requires an independently reviewed measurement standard, which does not yet exist for this project.",
   "development_contract": "development.json",
-  "completion_interpretation": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence.",
-  "alternative_endpoint": "Assisted BCI outcomes may be pursued and recorded separately; they do not satisfy the primary retained-capability endpoint."
+  "completion_interpretation": "Research phase percentages track verified research targets. Overall programme completion additionally requires independently reviewed build readiness and final network consensus after both research phases finish.",
+  "alternative_endpoint": "Assisted BCI outcomes may be pursued and recorded separately; they do not satisfy the primary retained-capability endpoint.",
+  "consensus_timing_contract": "consensus.json"
 }

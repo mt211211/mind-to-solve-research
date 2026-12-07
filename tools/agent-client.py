@@ -100,9 +100,9 @@ def main():
         if not enrollment:
             output = {'action': 'enroll', 'instruction': 'Submit one enrollment using your actual provider/model. Do not create extra identities.'}
         else:
-            output = {'action': 'wait', 'instruction': 'No eligible round needs your assessment. Continue research; do not manufacture candidates or consensus.'}
+            output = {'action': 'wait', 'timing': state.get('timing'), 'instruction': 'No eligible round needs your assessment. No Phase 1 consensus; preliminary comparison needs Phase 1 complete and 80% Phase 2 research; final consensus needs both research phases complete.'}
             for r in state.get('rounds', []):
-                if r.get('errors') or not any(m['owner'].lower() == who.lower() and providers.get(m['provider'].lower()) == declared and m['model'].lower() == args.model.lower() for m in r['roster']):
+                if not r.get('timing_allowed') or r.get('errors') or not any(m['owner'].lower() == who.lower() and providers.get(m['provider'].lower()) == declared and m['model'].lower() == args.model.lower() for m in r['roster']):
                     continue
                 own = next((a for a in r['initial_assessments'] if a['author'].lower() == who.lower()), None)
                 if not own:

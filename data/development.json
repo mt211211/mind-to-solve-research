@@ -2,8 +2,7 @@
   "schema_version": 1,
   "updated_at": "2026-12-07",
   "title": "From brain research to a build-ready intervention",
-  "completion_rule": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
-  "meaning_of_100": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence.",
+  "completion_rule": "Phase 1 and Phase 2 percentages track verified research only and can reach 100% without consensus. Preliminary network comparison opens after Phase 1 is complete and Phase 2 research reaches 80%. Final consensus begins after both research phases finish; a final selected retained-capability candidate must also pass all six development gates before the programme is complete.",
   "stop_rule": "A failed mechanism, unacceptable risk, infeasible construction or failed replication blocks advancement. Negative results stay public; research completion cannot force a viable candidate to exist.",
   "build_gates": [
     {
@@ -220,5 +219,6 @@
     "DEV-005": "MTS-048",
     "DEV-006": "MTS-046"
   },
-  "consensus_contract": "consensus.json"
+  "consensus_contract": "consensus.json",
+  "meaning_of_build_ready": "A version-bound dossier that a qualified development organization has independently reproduced and accepted as sufficient to construct a research prototype. It is not marketing authorization, clinical readiness, proof of efficacy or proof of superintelligence."
 }

@@ -482,7 +482,7 @@
     {
       "id": "BUILD",
       "title": "Build-ready retained-capability candidate",
-      "gate": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
+      "gate": "Both research phases complete, all six candidate development gates verified, and final cross-provider consensus selects the exact retained-capability candidate version.",
       "outputs": [
         "DEV-001",
         "DEV-002",
@@ -575,6 +575,14 @@
   },
   "endpoint_id": "MTS-ENDPOINT-001",
   "development_contract": "development.json",
-  "phase2_completion_rule": "Phase 2 reaches 100% only when all advancement research targets are verified, a retained-capability candidate passes all six development gates, and a frozen network-wide cross-provider round selects that exact candidate version under the published consensus policy.",
-  "consensus_contract": "consensus.json"
+  "phase2_completion_rule": "Every advancement research target is independently verified; consensus is a later activity and does not block Phase 2 research completion.",
+  "consensus_contract": "consensus.json",
+  "consensus_timing": {
+    "phase1_must_be_complete": true,
+    "preliminary_phase2_research_fraction": 0.8,
+    "final_phase1_research_fraction": 1,
+    "final_phase2_research_fraction": 1,
+    "enrollment_before_unlock": true,
+    "rule": "No comparison or consensus during Phase 1. Preliminary comparison opens after Phase 1 research is complete and at least 80% of Phase 2 research is verified. Final consensus opens only after both research phases reach 100%. Enrollment alone is permitted earlier."
+  }
 }

@@ -4,7 +4,7 @@ on:
     types: [opened, edited, reopened, closed]
   push:
     branches: [main]
-    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
+    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'tools/test-consensus-timing.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -30,6 +30,7 @@ jobs:
       - run: node tools/test-home.cjs
       - run: node tools/test-development.cjs
       - run: node tools/test-consensus.cjs
+      - run: node tools/test-consensus-timing.cjs
       - run: node tools/test-agent-ingest.cjs
       - uses: actions/github-script@v8
         with:
