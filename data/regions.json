@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-07",
   "scope": "28 bilateral navigational region groups, not a complete anatomical parcellation. A release must subdivide each group into specified parcels and report tissue and population coverage.",
   "snapshot_rule": "A digital map is a versioned snapshot or ensemble of human brains; synapses and function change over time and differ between people.",
   "layer_definitions": [
@@ -78,7 +78,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-MOTOR",
@@ -131,7 +137,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-SOMATOSENSORY",
@@ -184,7 +196,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-PARIETAL",
@@ -237,7 +255,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-TEMPORAL",
@@ -290,7 +314,14 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-006",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-OCCIPITAL",
@@ -343,7 +374,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-CEREBELLUM",
@@ -396,7 +433,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-BRAINSTEM",
@@ -449,7 +490,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-INSULA",
@@ -502,7 +547,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-HIPPOCAMPUS",
@@ -555,7 +606,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-THALAMUS",
@@ -608,7 +663,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-BASAL-GANGLIA",
@@ -661,7 +720,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-AMYGDALA",
@@ -714,7 +777,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "LH-HYPOTHALAMUS",
@@ -767,7 +834,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-PREFRONTAL",
@@ -820,7 +891,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-MOTOR",
@@ -873,7 +950,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-SOMATOSENSORY",
@@ -926,7 +1009,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-PARIETAL",
@@ -979,7 +1068,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-TEMPORAL",
@@ -1032,7 +1127,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-OCCIPITAL",
@@ -1085,7 +1186,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-CEREBELLUM",
@@ -1138,7 +1245,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-BRAINSTEM",
@@ -1191,7 +1302,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-INSULA",
@@ -1244,7 +1359,13 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-009"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-HIPPOCAMPUS",
@@ -1297,7 +1418,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-THALAMUS",
@@ -1350,7 +1475,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-BASAL-GANGLIA",
@@ -1403,7 +1532,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-AMYGDALA",
@@ -1456,7 +1589,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     },
     {
       "id": "RH-HYPOTHALAMUS",
@@ -1509,7 +1646,11 @@
       "population_coverage_url": null,
       "edge_coverage_url": null,
       "independent_region_review_url": null,
-      "contributors": []
+      "contributors": [],
+      "foundation_ids": [
+        "REF-002"
+      ],
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
     }
   ]
 }

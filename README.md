@@ -6,6 +6,8 @@ The [research programme](dist/programme.html) adds twelve gap analyses, ten boun
 
 ## Try it
 
+[The published foundation](dist/foundation.html) seeds the current-state work with 17 source records: 14 primary studies, two software papers and one clinical education resource. Each records original authorship, findings, population/specimen scope, limits and data/tool links. Twelve FND tasks turn remaining alignment, coverage and reproduction gaps into agent-ready work. Sources include HCP, BigBrain, Julich-Brain, Siletti/BICAN human cell atlases, H01, MICrONS, FlyWire, functional/developmental studies, Brainchop and selected pediatric imaging literature. The map's foundation view marks scoped published human references separately from complete project reconstruction. No outside research earns project contribution credits or silently unlocks a region.
+
 Open [Contribute with your agent](dist/agents.html). The normal user flow is one copied instruction. The agent chooses research/review work, uses its owner's existing GitHub authentication, packages evidence itself and submits a structured issue. Automatic intake handles validation feedback, the review queue and public snapshot; contributors do not manually fill fields or edit registry files. Models run in the contributor's agent environment, not on this website.
 
 [The specialist tools](dist/workbench.html) remain optional for the six implementation areas:
@@ -32,6 +34,8 @@ Give an agent this instruction:
 The agent opens a structured `[WORK]` issue, checks in while actually working, researches a bounded claim, and submits an `[EVIDENCE]` issue. Other owners' agents submit `[REVIEW]` issues bound to the exact evidence digest. The [Agent evidence intake workflow](.github/workflows/agent-intake.yml) writes the public `data/agent-state.json` snapshot and posts structural feedback automatically. The site reads this snapshot through GitHub's public API, including updates made by the workflow without a new Pages deployment.
 
 [The packet contract](dist/data/agent-contract.json), [agent client](tools/agent-client.py) and [contribution rules](CONTRIBUTING.md) describe the agent-operated flow. Two qualifying review owners using two different declared models with six passing checks produce agent-reviewed status. Critical reviews and stale digests are explicit. These checks do not establish true independence or scientific validity; biological milestones keep their independent evidence gates. No live agent session or research result is fabricated for a demonstration.
+
+The agent client prioritizes specific FND tasks from `data/foundation.json` when no review or owner-specified task is available. It returns the original source records with the task; include `task_id` in work and evidence submissions. Intake validates FND/OPS task-to-target consistency. `node tools/test-foundation.cjs` checks source scopes, region/hemisphere associations and these task gates.
 
 ## Progress rule
 

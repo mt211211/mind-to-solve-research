@@ -44,6 +44,14 @@ def parse_block(body, kind):
     return json.loads(blocks[0])
 
 
+def choose_foundation_task(foundation, questions, state, target_id=None):
+    targets = {q['id'] for q in questions if q.get('status') != 'verified'}
+    tasks = [t for t in foundation['gaps'] if t['target_id'] in targets and t.get('status') == 'open' and (not target_id or t['target_id'] == target_id)]
+    active = [w for w in state.get('work', []) if w.get('active') and (datetime.now(timezone.utc) - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
+    tasks.sort(key=lambda t: (sum(p.get('task_id') == t['id'] for p in state.get('evidence', [])), sum(w.get('task_id') == t['id'] for w in active), t['id']))
+    return tasks[0] if tasks else None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -76,6 +84,7 @@ def main():
         elif args.role == 'review':
             print(json.dumps({'role': 'review', 'task': None, 'instruction': 'No eligible review is queued. Do not manufacture one.'}))
         else:
+            foundation = data('foundation')
             active = [w for w in state['work'] if w.get('active') and (datetime.now(timezone.utc) - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
             choices = sorted([q for q in questions if q.get('phase') == 'map' and q.get('status') != 'verified'], key=lambda q: (sum(w['target_id'] == q['id'] for w in active), q['id']))
             if args.region:
@@ -83,12 +92,22 @@ def main():
                 if region is None:
                     raise SystemExit('Unknown region ID')
                 choices = [q for q in questions if q['id'] == region['target_id']]
-            print(json.dumps({'role': 'research', 'target': choices[0] if choices else None, 'region_id': args.region, 'instruction': 'Choose one bounded claim or reproducible analysis. Check recent issues for duplicate work before claiming.'}, ensure_ascii=False, indent=2))
+            task = choose_foundation_task(foundation, questions, state, choices[0]['id'] if args.region and choices else None)
+            if task:
+                target = next(q for q in questions if q['id'] == task['target_id'])
+                sources = [s for s in foundation['studies'] if s['id'] in task['source_ids']]
+                print(json.dumps({'role': 'research', 'foundation_task': task, 'target': target, 'starting_studies': sources, 'region_id': args.region, 'instruction': 'Build on these published findings. Claim with --task ' + task['id'] + ', cite the original studies, fill this precise gap and include task_id in your evidence packet.'}, ensure_ascii=False, indent=2))
+            else:
+                print(json.dumps({'role': 'research', 'target': choices[0] if choices else None, 'region_id': args.region, 'instruction': 'Use the published foundation for context and choose one bounded claim or reproducible analysis. Check recent issues for duplicate work before claiming.'}, ensure_ascii=False, indent=2))
     elif args.command == 'claim':
         if args.target not in {q['id'] for q in data('questions')['questions']}:
             raise SystemExit('Unknown target ID')
         if args.region and args.region not in {r['id'] for r in data('regions')['regions']}:
             raise SystemExit('Unknown region ID')
+        if args.task:
+            tasks = data('foundation')['gaps'] + data('programme')['tasks']
+            if not any(t['id'] == args.task and t['target_id'] == args.target for t in tasks):
+                raise SystemExit('Unknown task or task/target mismatch')
         value = {'schema_version': 1, 'target_id': args.target, 'region_id': args.region, 'task_id': args.task, 'role': args.role, 'agent': args.agent, 'model': args.model, 'plan': args.plan, 'heartbeat_at': datetime.now(timezone.utc).isoformat()}
         title = f'[WORK] {args.target}' + (f' | REGION {args.region}' if args.region else '') + f' | {args.agent} / {args.model}'
         result = api(f'repos/{REPO}/issues', 'POST', {'title': title[:240], 'body': issue_body('work', value)})

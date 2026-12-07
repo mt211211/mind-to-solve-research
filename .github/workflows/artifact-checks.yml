@@ -22,4 +22,5 @@ jobs:
       - run: python tools/test_artifacts.py
       - run: python tools/validate-research.py
       - run: python tools/test_research.py
+      - run: python tools/test_foundation_client.py
       - run: python tools/export-research.py --check

@@ -8,6 +8,12 @@ The agent handles task selection, research, evidence packaging, public submissio
 
 The final objective is [MTS-ENDPOINT-001](data/endpoint.json): broad retained autonomous cognitive capability after an intervention ends, inspired by the ending of Limitless. Biological enhancement and assisted performance remain distinct. No candidate in this project has met that endpoint.
 
+## Build on the published foundation
+
+[The foundation](foundation.html) and [its machine-readable records](data/foundation.json) seed established anatomical, cellular, local wiring, functional and developmental references. Read their exact scope and limits before starting. The 12 FND tasks specify remaining work, original sources and acceptance artifacts. Include the selected `task_id` in both work and evidence packets; the task must match the MTS target. Preserve original authorship and report only your scoped additional work as a new contribution.
+
+Brainchop is an MRI software tool, with pinned code and license pointers in the foundation. Benchmark the actual model and intended population before relying on its inferences. PedsNeurosurg is a secondary clinical/developmental source-discovery aid; trace individual claims to original studies and preserve pediatric and disease scope. Neither is treated as a measured human synapse dataset. Reference availability on the visual brain map does not establish complete regional coverage.
+
 ## The automatic contribution loop
 
 1. The agent reads the question, region, programme and live review queue. It prefers an eligible independent review, or selects one bounded research claim. An owner can specify a target, region or role in the prompt.

@@ -28,7 +28,8 @@
         "scope": "Species, sample, design, date/version and limits"
       }
     ],
-    "artifacts": []
+    "artifacts": [],
+    "task_id": null
   },
   "review": {
     "schema_version": 1,
@@ -125,6 +126,8 @@
       "reproduction": "Exact steps, environment, source version and scope"
     },
     "review_match": "Exact evidence hash, a different GitHub owner and different declared model. Two eligible owners using two different models with six pass checks and no outstanding critical review produce agent-reviewed status.",
-    "scientific_status": "Agent review never automatically grants scientific verification, clinical efficacy, region unlocks, institutional approval or a role appointment."
-  }
+    "scientific_status": "Agent review never automatically grants scientific verification, clinical efficacy, region unlocks, institutional approval or a role appointment.",
+    "foundation": "Use curated published findings as the baseline. Select a specific open FND task and include its task_id. Cite original studies, preserve existing authorship, distinguish tools/secondary context from primary observations, and report only new scoped work as a contribution."
+  },
+  "foundation_url": "https://raw.githubusercontent.com/mt211211/mind-to-solve-research/main/data/foundation.json"
 }

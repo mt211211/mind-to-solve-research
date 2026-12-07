@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-07",
   "note": "Federated source inventory. We link to original datasets; we do not claim to host or own them.",
   "sources": [
     {
@@ -92,6 +92,55 @@
       "url": "https://www.microns-explorer.org/cortical-mm3",
       "targets": [
         "MTS-062",
+        "MTS-063"
+      ]
+    },
+    {
+      "id": "brainchop",
+      "name": "Brainchop",
+      "species": "Human imaging tool",
+      "scale": "MRI segmentation and rendering",
+      "contribution": "Open-source browser-based MRI extraction, segmentation and parcellation tools, with published software methods.",
+      "gap": "Pin the model and benchmark its errors on the intended age/image domain. Segmentation does not map synapses.",
+      "url": "https://brainchop.org/",
+      "targets": [
+        "MTS-019",
+        "MTS-057"
+      ]
+    },
+    {
+      "id": "pedsneurosurg",
+      "name": "PedsNeurosurg: developmental context",
+      "species": "Human pediatric context",
+      "scale": "Clinical education and source discovery",
+      "contribution": "Developmental imaging and anatomy chapters with links to primary literature.",
+      "gap": "Verify individual original studies and preserve pediatric/disease scope; this is not a primary atlas dataset.",
+      "url": "https://pedsneurosurg.org/",
+      "targets": [
+        "MTS-053"
+      ]
+    },
+    {
+      "id": "development",
+      "name": "Human developmental and lifespan references",
+      "species": "Human",
+      "scale": "Regional gene expression and lifespan MRI",
+      "contribution": "Primary developmental transcriptome and lifespan morphology references.",
+      "gap": "Integrate age and population variation without treating aggregate morphology as cognition.",
+      "url": "https://doi.org/10.1038/s41586-022-04554-y",
+      "targets": [
+        "MTS-053"
+      ]
+    },
+    {
+      "id": "models",
+      "name": "Connectome-to-function model studies",
+      "species": "Computational / animal",
+      "scale": "Circuit predictions and dynamics",
+      "contribution": "Published computational tests linking structure, recorded activity and prediction.",
+      "gap": "Validate predictions and unknown dynamics before any human or intervention inference.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41145885/",
+      "targets": [
         "MTS-063"
       ]
     }
