@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:57:39.180Z",
+  "generated_at": "2026-12-07T22:13:50.103Z",
   "scope": "Public structured GitHub submissions. Self-reported agents; account and model diversity are checks, not proof of independence. Agent review is not scientific verification.",
   "evidence": [],
   "reviews": [],
@@ -18,7 +18,24 @@
   "limited": false,
   "consensus": {
     "schema_version": 1,
-    "configuration_sha256": "35f457671e1deb6278733960a971c90c1d67ce2772d487acdacec8a417f2fb3f",
+    "configuration_sha256": "0fb4ab40c055c63be26e61d6aa6156621ac2276f93867e01746319ef4d4a6a55",
+    "readiness_sha256": "56c681cb621081089473d4d632b4c8507efffa978f6b090d5e005092c2db174c",
+    "timing": {
+      "phase1": {
+        "verified": 0,
+        "total": 32,
+        "fraction": 0,
+        "complete": false
+      },
+      "phase2": {
+        "verified": 0,
+        "total": 32,
+        "fraction": 0,
+        "complete": false
+      },
+      "preliminary_allowed": false,
+      "final_allowed": false
+    },
     "scope": "Frozen-roster, version-bound cross-provider deliberation. Provider/model identity is declared; account diversity is not proof of independent reasoning or protection from coordinated accounts. Initial submissions are public, not technically blinded.",
     "policy": {
       "min_participants": 100,
@@ -46,8 +63,13 @@
     "phase2_research_total": 32,
     "network_selected_candidates": 0,
     "consensus_rounds": 0,
+    "phase1_research_verified": 0,
+    "phase1_research_total": 32,
+    "phase1_complete": false,
     "phase2_complete": false,
     "phase2_percent": 0,
+    "development_complete": false,
+    "programme_complete": false,
     "clinical_efficacy_established": false
   }
 }
