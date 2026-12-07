@@ -27,6 +27,7 @@ jobs:
           node-version: '22'
       - run: node tools/test-agent-core.cjs
       - run: node tools/test-foundation.cjs
+      - run: node tools/test-home.cjs
       - run: node tools/test-agent-ingest.cjs
       - uses: actions/github-script@v8
         with:

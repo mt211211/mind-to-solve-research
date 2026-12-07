@@ -451,6 +451,547 @@
       "data_url": "https://doi.org/10.1038/s41586-024-07939-3",
       "project": "models",
       "basis": "Original publication abstract and methods overview."
+    },
+    {
+      "id": "REF-018",
+      "title": "Spatial transcriptomics reveals human cortical layer and area specification",
+      "authors": "Qian, Coleman, Jiang, Walsh and colleagues",
+      "year": 2025,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
+      ],
+      "hemispheres": [],
+      "scope": "Developing human fetal cortex studied with MERFISH and computational nucleus segmentation.",
+      "finding": "Spatial molecular profiles distinguish cortical layers and areas during development.",
+      "available": "A developmental spatial-cell reference and segmentation workflow.",
+      "limit": "Fetal organization cannot be treated as an adult atlas; measured genes and sampled tissue limit coverage.",
+      "gap": "Audit age, area, gene-panel and segmentation coverage before aligning adult labels.",
+      "url": "https://doi.org/10.1038/s41586-025-09010-1",
+      "doi": "10.1038/s41586-025-09010-1",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328223/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-019",
+      "title": "An integrated single-nucleus and spatial transcriptomics atlas reveals the molecular landscape of the human hippocampus",
+      "authors": "Thompson, Nelson, Tippani and colleagues",
+      "year": 2025,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "hippocampus"
+      ],
+      "hemispheres": [],
+      "scope": "Anterior hippocampal tissue from ten adult neurotypical donors.",
+      "finding": "Integrated spatial and single-nucleus RNA measurements resolve molecular organization across hippocampal domains.",
+      "available": "Source data and analysis workflows for a bounded human hippocampal reference.",
+      "limit": "Spatial spots and inferred labels differ from direct single-cell measurement; posterior hippocampus and population variation remain incomplete.",
+      "gap": "Reproduce a spatial-domain assignment and quantify uncertainty and unassigned tissue.",
+      "url": "https://doi.org/10.1038/s41593-025-02022-0",
+      "doi": "10.1038/s41593-025-02022-0",
+      "data_url": "https://github.com/LieberInstitute/spatial_hpc",
+      "project": "expanded-foundation",
+      "basis": "Primary full-text methods/results and the original study repository. No data reanalysis performed here.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-020",
+      "title": "Charting the spatial transcriptome of the human cerebral cortex at single-cell resolution",
+      "authors": "Wei, Luo, Wang and colleagues",
+      "year": 2025,
+      "venue": "Nature Communications",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
+      ],
+      "hemispheres": [],
+      "scope": "Nine donors; 14 cortical regions; 1,121,772 nuclei and spatial profiles from 1,888,306 cells.",
+      "finding": "Cortical cell classes show regional and laminar spatial organization.",
+      "available": "A multi-region human spatial/transcriptomic reference.",
+      "limit": "Sampled regions, donor counts and inferred cell interactions do not establish complete coverage or causal circuitry.",
+      "gap": "Crosswalk released cell labels to Allen taxonomy and report ambiguous assignments.",
+      "url": "https://doi.org/10.1038/s41467-025-62793-9",
+      "doi": "10.1038/s41467-025-62793-9",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365125/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-021",
+      "title": "Spatial atlas of the human brain vasculature reveals specialized cell ensembles",
+      "authors": "Wang, Sanchez, Arul and colleagues",
+      "year": 2026,
+      "venue": "Cell",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "temporal",
+        "hippocampus"
+      ],
+      "hemispheres": [],
+      "scope": "Integrated cerebrovascular atlas plus spatial measurements in temporal cortex and hippocampus.",
+      "finding": "Vascular cell states and local ensembles vary along the arteriovenous axis and tissue context.",
+      "available": "A reference for vascular cells omitted by neuron-only maps; deposited Xenium files.",
+      "limit": "Surgical tissue and selected regions limit generalization; disease and resection effects require explicit checks.",
+      "gap": "Audit vascular-cell coverage and preserve vessel segment, tissue context and donor provenance.",
+      "url": "https://doi.org/10.1016/j.cell.2026.07.007",
+      "doi": "10.1016/j.cell.2026.07.007",
+      "data_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335898",
+      "project": "expanded-foundation",
+      "basis": "Primary full text, limitations and original GEO deposition. No raw data imported.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-022",
+      "title": "A comparative atlas of single-cell chromatin accessibility in the human brain",
+      "authors": "Li, Preissl, Miller, Ren and colleagues",
+      "year": 2023,
+      "venue": "Science",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Approximately 1.1 million nuclei across 42 regions from three adult donors.",
+      "finding": "Cell-type-associated accessible chromatin identifies candidate regulatory elements.",
+      "available": "An epigenomic complement to RNA-based cell taxonomies.",
+      "limit": "Accessibility is not direct gene function; three donors and selected regions cannot establish universal regulation.",
+      "gap": "Align cell labels across RNA and ATAC modalities and report unpaired or uncertain matches.",
+      "url": "https://doi.org/10.1126/science.adf7044",
+      "doi": "10.1126/science.adf7044",
+      "data_url": "https://assets.nemoarchive.org/collection/nemo%3Adat-msqtoxz",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-023",
+      "title": "Single-nucleus atlas of cell-type specific genetic regulation in the human brain",
+      "authors": "Zeng, Yang and colleagues",
+      "year": 2026,
+      "venue": "Nature Genetics",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "prefrontal"
+      ],
+      "hemispheres": [],
+      "scope": "Postmortem prefrontal cortex: 5.6 million nuclei from 1,384 multi-ancestry donors.",
+      "finding": "Genetic regulation of expression differs across cell classes and subclasses.",
+      "available": "A population-scale cell-specific regulatory reference.",
+      "limit": "Disease association and inferred regulation do not identify safe enhancement targets; this is not a whole-brain cohort.",
+      "gap": "Audit ancestry, age, diagnosis and cell-class coverage before transferring genetic associations.",
+      "url": "https://doi.org/10.1038/s41588-026-02733-5",
+      "doi": "10.1038/s41588-026-02733-5",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649572/",
+      "project": "expanded-foundation",
+      "basis": "Primary full text and cohort metadata; controlled-access details must be checked before reuse.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-024",
+      "title": "Mapping neurotransmitter systems to the structural and functional organization of the human neocortex",
+      "authors": "Hansen, Shafiei, Misic and colleagues",
+      "year": 2022,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro",
+        "function"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
+      ],
+      "hemispheres": [],
+      "scope": "Normative PET maps: 19 receptors/transporters, nine systems, more than 1,200 participants across source datasets.",
+      "finding": "Regional receptor profiles align with features of structural and functional organization.",
+      "available": "Public receptor maps and analysis code.",
+      "limit": "Aggregated PET binding is not single-cell receptor density or a causal drug-response map; cohort composition varies.",
+      "gap": "Reproduce a receptor-map alignment with spatial-null controls and tracer-specific limits.",
+      "url": "https://doi.org/10.1038/s41593-022-01186-3",
+      "doi": "10.1038/s41593-022-01186-3",
+      "data_url": "https://github.com/netneurolab/hansen_receptors",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-025",
+      "title": "A precision functional atlas of personalized network topography and probabilities",
+      "authors": "Hermosillo, Moore, Feczko, Fair and colleagues",
+      "year": 2024,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
+      ],
+      "hemispheres": [],
+      "scope": "MIDB resource: 53,273 individual-specific network maps from more than 9,900 people across cohorts.",
+      "finding": "Personalized network topography reveals variation hidden by group averages.",
+      "available": "Individual-network and probability-atlas methods.",
+      "limit": "Multiple maps can belong to one person; motion, scan duration and network method affect reliability.",
+      "gap": "Reproduce split-half reliability and distinguish participant counts from map counts.",
+      "url": "https://doi.org/10.1038/s41593-024-01596-5",
+      "doi": "10.1038/s41593-024-01596-5",
+      "data_url": "https://pubmed.ncbi.nlm.nih.gov/38532024/",
+      "project": "expanded-foundation",
+      "basis": "Original publication abstract and method summary; exact release and access route need audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-026",
+      "title": "Reproducible brain-wide association studies require thousands of individuals",
+      "authors": "Marek, Tervo-Clemmens, Dosenbach and colleagues",
+      "year": 2022,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro",
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Brain-wide between-person association analyses using large imaging cohorts totaling about 50,000 individuals.",
+      "finding": "Typical small samples inflate and destabilize brain–phenotype associations; replication improves with larger cohorts.",
+      "available": "A reproducibility benchmark for population association analyses.",
+      "limit": "Sample-size conclusions concern these association designs; they are not a universal minimum for every neuroscience experiment.",
+      "gap": "Reproduce one resampling/power curve and specify the effect and design it applies to.",
+      "url": "https://doi.org/10.1038/s41586-022-04492-9",
+      "doi": "10.1038/s41586-022-04492-9",
+      "data_url": "https://doi.org/10.1038/s41586-022-04492-9",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-027",
+      "title": "Ultra-high gradient connectomics and microstructure MRI scanner for imaging of human brain circuits across scales",
+      "authors": "Connectome 2.0 team, Huang and colleagues",
+      "year": 2025,
+      "venue": "Nature Biomedical Engineering",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Connectome 2.0 human MRI scanner engineering and in-vivo microstructural imaging demonstrations.",
+      "finding": "Stronger imaging gradients improve access to tissue microstructure and connectional anatomy.",
+      "available": "A measurement capability for multiscale imaging.",
+      "limit": "MRI microstructure remains model-based; stronger gradients do not directly enumerate individual human synapses.",
+      "gap": "Separate direct measurements, fitted microstructural parameters and histological validation needs.",
+      "url": "https://doi.org/10.1038/s41551-025-01457-x",
+      "doi": "10.1038/s41551-025-01457-x",
+      "data_url": "https://pubmed.ncbi.nlm.nih.gov/40670720/",
+      "project": "expanded-foundation",
+      "basis": "Original publication abstract; a linked publisher correction must be checked with the version used.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-028",
+      "title": "Light-microscopy-based connectomic reconstruction of mammalian brain tissue",
+      "authors": "Tavakoli, Lyudchik, Januszewski, Danzl and colleagues",
+      "year": 2025,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Mouse",
+      "layers": [
+        "synapse",
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "LICONN: expansion and molecular labeling of bounded mammalian brain tissue, demonstrated in mouse.",
+      "finding": "Light microscopy supports dense reconstruction and molecular synapse characterization in tested volumes.",
+      "available": "An alternative connectomic measurement/reconstruction workflow.",
+      "limit": "Local mouse validation is not a complete human connectome; expansion, labeling and segmentation errors need quantification.",
+      "gap": "Reproduce a bounded synapse-detection benchmark with held-out annotations.",
+      "url": "https://doi.org/10.1038/s41586-025-08985-1",
+      "doi": "10.1038/s41586-025-08985-1",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158774/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-029",
+      "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+      "authors": "Yao, van Velthoven, Zeng and colleagues",
+      "year": 2023,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Mouse",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Whole-adult-mouse sampling with approximately four million QC-passing RNA profiles and 4.3 million MERFISH cells.",
+      "finding": "Transcriptomic cell clusters are localized in a common mouse coordinate frame.",
+      "available": "A reference workflow for spatial taxonomy and coverage accounting.",
+      "limit": "Whole-mouse cellular coverage does not establish human homologues, synaptic wiring or equivalent cognition.",
+      "gap": "Identify human-taxonomy unmatched classes and regional alignment failures.",
+      "url": "https://doi.org/10.1038/s41586-023-06812-z",
+      "doi": "10.1038/s41586-023-06812-z",
+      "data_url": "https://alleninstitute.github.io/abc_atlas_access/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-030",
+      "title": "Neural dynamics underlying minute-timescale persistent behaviour in the human brain",
+      "authors": "Courellis, Kyzar, Minxha, Rutishauser and colleagues",
+      "year": 2026,
+      "venue": "Nature Human Behaviour",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "hippocampus"
+      ],
+      "hemispheres": [],
+      "scope": "Single-neuron recordings from medial frontal cortex and hippocampus in 25 neurosurgical patients.",
+      "finding": "Context representations differ in temporal stability and depend on explicit versus inferred task context.",
+      "available": "A human dynamical test case for goal/context maintenance.",
+      "limit": "Clinical electrode placement and task sampling limit generalization; recording a representation does not show how to enhance it.",
+      "gap": "Reproduce cross-temporal decoding with patient-level held-out validation.",
+      "url": "https://doi.org/10.1038/s41562-026-02537-x",
+      "doi": "10.1038/s41562-026-02537-x",
+      "data_url": "https://pubmed.ncbi.nlm.nih.gov/42608468/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-031",
+      "title": "Learning engages transient and sustained cellular mechanisms in the human brain",
+      "authors": "Griffa, Palombo, Huang, Della-Maggiore and colleagues",
+      "year": 2026,
+      "venue": "PLOS Biology",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro",
+        "function"
+      ],
+      "region_slugs": [
+        "motor",
+        "parietal",
+        "cerebellum",
+        "basal-ganglia"
+      ],
+      "hemispheres": [],
+      "scope": "Motor-skill learning studied with ultra-high-gradient diffusion MRI and SANDI compartment modeling.",
+      "finding": "Fitted microstructural measures show distinct transient and sustained learning-associated changes.",
+      "available": "Published data and scripts for testing human plasticity models.",
+      "limit": "MRI-fitted compartments are indirect cellular proxies; motor learning does not establish general intelligence or lifelong retention.",
+      "gap": "Reproduce one time-course contrast and test sensitivity to the compartment model.",
+      "url": "https://doi.org/10.1371/journal.pbio.3003861",
+      "doi": "10.1371/journal.pbio.3003861",
+      "data_url": "https://doi.org/10.5281/zenodo.20527091",
+      "project": "expanded-foundation",
+      "basis": "Primary full-text results, data availability statement and limits of model-based cellular inference.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-032",
+      "title": "Human neocortical expansion involves glutamatergic neuron diversification",
+      "authors": "Berg, Sorensen, Lein and colleagues",
+      "year": 2021,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell",
+        "function"
+      ],
+      "region_slugs": [
+        "temporal"
+      ],
+      "hemispheres": [],
+      "scope": "Patch-seq in surgically resected human supragranular neocortex.",
+      "finding": "Five glutamatergic transcriptomic types show corresponding morphological and electrical phenotypes.",
+      "available": "A bridge between RNA cell labels, morphology and single-cell physiology.",
+      "limit": "Local ex-vivo surgical samples and selected cell types do not reproduce intact whole-brain dynamics.",
+      "gap": "Reconcile Patch-seq types with current taxonomies and quantify missing physiology.",
+      "url": "https://doi.org/10.1038/s41586-021-03813-8",
+      "doi": "10.1038/s41586-021-03813-8",
+      "data_url": "https://pubmed.ncbi.nlm.nih.gov/34616067/",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-033",
+      "title": "The challenge of mapping the human connectome based on diffusion tractography",
+      "authors": "Maier-Hein and colleagues",
+      "year": 2017,
+      "venue": "Nature Communications",
+      "kind": "primary_study",
+      "species": "Computational",
+      "layers": [
+        "macro"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Simulated human-like brain geometry with known bundles; 96 pipelines from 20 groups.",
+      "finding": "Many reconstructions recover true bundles while also producing systematic false-positive bundles.",
+      "available": "A ground-truth benchmark for tractography reliability.",
+      "limit": "Simulation and chosen algorithms bound the result; MRI streamline counts are not direct axon counts.",
+      "gap": "Reproduce valid/invalid-bundle metrics and test how errors propagate into an atlas.",
+      "url": "https://doi.org/10.1038/s41467-017-01285-x",
+      "doi": "10.1038/s41467-017-01285-x",
+      "data_url": "https://doi.org/10.1038/s41467-017-01285-x",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-034",
+      "title": "Directed cortico-limbic dialogue in the human brain",
+      "authors": "van Maren and colleagues",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "prefrontal",
+        "temporal",
+        "hippocampus",
+        "amygdala"
+      ],
+      "hemispheres": [],
+      "scope": "Single-trial intracranial stimulation responses in 15 clinical participants across vigilance states.",
+      "finding": "Signal propagation varies by trial, direction and brain state, beyond an average connectivity map.",
+      "available": "Released processed data and plotting scripts.",
+      "limit": "Clinically selected electrodes undersample the brain; evoked responses are not a complete synapse graph.",
+      "gap": "Reproduce a state-dependent signal-flow contrast with participant-level uncertainty.",
+      "url": "https://doi.org/10.1038/s41467-026-68701-z",
+      "doi": "10.1038/s41467-026-68701-z",
+      "data_url": "https://github.com/neuro-elab/EvM_Directed-cortico-limbic-dialogue",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-035",
+      "title": "Non-invasive temporal interference electrical stimulation of the human hippocampus",
+      "authors": "Violante, Alania, Cassara and colleagues",
+      "year": 2023,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "hippocampus"
+      ],
+      "hemispheres": [],
+      "scope": "Human field modeling, cadaver measurements and controlled task/neuroimaging experiments.",
+      "finding": "The study reports hippocampal targeting and task-linked physiological/behavioral modulation.",
+      "available": "A bounded human perturbation study for testing mechanism-to-intervention claims.",
+      "limit": "Task-specific modulation does not establish broad, enduring enhancement after treatment ends.",
+      "gap": "Audit blinding, outcomes, effect uncertainty, adverse events and follow-up before proposing replication.",
+      "url": "https://doi.org/10.1038/s41593-023-01456-8",
+      "doi": "10.1038/s41593-023-01456-8",
+      "data_url": "https://doi.org/10.1038/s41593-023-01456-8",
+      "project": "expanded-foundation",
+      "basis": "Published primary-study abstract and indexed publication metadata; full methods and release details require the linked agent audit.",
+      "checked_at": "2026-12-07",
+      "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
     }
   ],
   "gaps": [
@@ -465,7 +1006,10 @@
       "question": "Map the HCP parcel identifiers to named site groups with hemisphere and coordinate-frame provenance.",
       "acceptance": "A versioned crosswalk, ambiguous mappings, validation landmarks and registration error; no forced one-to-one assignments.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-002",
@@ -478,7 +1022,10 @@
       "question": "Retrieve a permitted metadata release and enumerate donor, region, hemisphere, cell-label and unmatched coverage.",
       "acceptance": "A pinned manifest and reproducible metadata summary; preserve donor/sample limitations and unknown coverage.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-003",
@@ -490,7 +1037,10 @@
       "question": "Identify why portal and paper synapse counts differ, then reproduce one scoped descriptive quantity.",
       "acceptance": "Exact release, filtering/count definitions, permitted bounded query, hashes and independent reproduction.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-004",
@@ -503,7 +1053,10 @@
       "question": "Select a public MICrONS analysis and reproduce a held-out prediction with explicit mouse scope.",
       "acceptance": "Fixed split, simpler baseline, uncertainty and failure report; no human efficacy inference.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-005",
@@ -515,7 +1068,10 @@
       "question": "Translate FlyWire annotation/versioning practices into a workflow for a bounded human fragment.",
       "acceptance": "Traceable provenance, reviewer disagreements, error taxonomy and a quality-control procedure.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-006",
@@ -528,7 +1084,10 @@
       "question": "Compare network/area assignments without equating fMRI coupling with synaptic edges.",
       "acceptance": "Versioned crosswalk, individual variability, reliability and ambiguous assignments.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-007",
@@ -542,7 +1101,10 @@
       "question": "Build an age-by-modality coverage matrix and identify where adult/pediatric transfer is unsupported.",
       "acceptance": "A source-linked matrix with scanner, age, population and access restrictions; unknown denominators remain explicit.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-008",
@@ -555,11 +1117,14 @@
       "question": "Test one permitted alignment between histological and population reference spaces.",
       "acceptance": "Transform/version, independent landmarks, per-region error and sensitivity analysis.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-009",
-      "target_id": "MTS-019",
+      "target_id": "MTS-051",
       "title": "Benchmark a pinned Brainchop model",
       "source_ids": [
         "REF-012",
@@ -568,7 +1133,10 @@
       "question": "Use public or appropriately permitted de-identified images and reference labels to assess segmentation error.",
       "acceptance": "Pinned code/model/label set, per-region Dice or other prespecified metric, held-out cases and failures. No clinical-use claim.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-010",
@@ -582,7 +1150,10 @@
       "question": "Trace selected developmental claims to original publications and test whether their scope supports the intended atlas use.",
       "acceptance": "Checked source-to-claim links, age/sequence limits and an evidence-gap list. No treatment advice or patient-data upload.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-011",
@@ -595,7 +1166,10 @@
       "question": "Separate human, macaque, marmoset and mouse claims and test one explicit taxonomy crosswalk.",
       "acceptance": "Species-specific release manifests, matched/unmatched labels and independent validation.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
     },
     {
       "id": "FND-012",
@@ -608,8 +1182,462 @@
       "question": "Reproduce one constrained-dynamics comparison and identify observations that reduce uncertainty.",
       "acceptance": "Pinned code/data, held-out comparison, ablations, unknown parameters and scope limits.",
       "status": "open",
-      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data."
+      "resource_scope": "Start with source review and bounded metadata or permitted derivatives. Obtain owner authorization before paid compute or bulk data.",
+      "phase": "map",
+      "category": "Atlas integration",
+      "effort": "Metadata / literature"
+    },
+    {
+      "id": "FND-013",
+      "target_id": "MTS-055",
+      "title": "Map the developing cortical cell reference",
+      "source_ids": [
+        "REF-018",
+        "REF-004"
+      ],
+      "question": "Which fetal cell labels and spatial domains can be aligned to adult references, and which cannot?",
+      "acceptance": "Age/region/gene-panel manifest; explicit unmatched classes and segmentation errors; no adult-completeness inference.",
+      "status": "open",
+      "category": "Spatial cells",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-014",
+      "target_id": "MTS-055",
+      "title": "Reproduce one hippocampal spatial domain",
+      "source_ids": [
+        "REF-019"
+      ],
+      "question": "Can an independent pipeline reproduce one released anterior-hippocampal domain assignment?",
+      "acceptance": "Pinned release, permitted subset, label-transfer uncertainty and donor-held-out comparison with code and hashes.",
+      "status": "open",
+      "category": "Spatial cells",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-015",
+      "target_id": "MTS-054",
+      "title": "Crosswalk the multi-region cortical taxonomy",
+      "source_ids": [
+        "REF-020",
+        "REF-004"
+      ],
+      "question": "Which cell labels are concordant across the cortical spatial atlas and the Allen taxonomy?",
+      "acceptance": "Versioned many-to-many crosswalk, tissue/donor scope, ambiguous labels and independent spot checks.",
+      "status": "open",
+      "category": "Spatial cells",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-016",
+      "target_id": "MTS-014",
+      "title": "Add the vascular compartment",
+      "source_ids": [
+        "REF-021"
+      ],
+      "question": "Which vessel-associated cell states and spatial locations are missing from the current map schema?",
+      "acceptance": "Source-linked cell/vessel-segment ontology, region/donor coverage, surgical-context limits and a proposed schema extension.",
+      "status": "open",
+      "category": "Vascular and glia",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-017",
+      "target_id": "MTS-018",
+      "title": "Link RNA identities to regulatory elements",
+      "source_ids": [
+        "REF-022",
+        "REF-004"
+      ],
+      "question": "Where can RNA cell classes and ATAC regulatory classes be aligned without unsupported one-to-one matching?",
+      "acceptance": "Pinned label tables, cell-class crosswalk, unpaired modalities and a reproducible uncertainty report.",
+      "status": "open",
+      "category": "Molecular regulation",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-018",
+      "target_id": "MTS-029",
+      "title": "Audit population-specific genetic regulation",
+      "source_ids": [
+        "REF-023"
+      ],
+      "question": "Which eQTL findings replicate across ancestry and cell classes, and where is power insufficient?",
+      "acceptance": "Cohort/access manifest, permitted summary-statistic analysis, uncertainty and disease-versus-enhancement distinction.",
+      "status": "open",
+      "category": "Molecular regulation",
+      "phase": "advance",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-019",
+      "target_id": "MTS-018",
+      "title": "Attach receptor maps to a cortical scaffold",
+      "source_ids": [
+        "REF-024",
+        "REF-001"
+      ],
+      "question": "Can a released receptor map be aligned while preserving tracer, cohort and spatial uncertainty?",
+      "acceptance": "Atlas-space crosswalk, tracer/normalization provenance, spatial-null baseline and one reproducible map comparison.",
+      "status": "open",
+      "category": "Receptors and signaling",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-020",
+      "target_id": "MTS-052",
+      "title": "Test individual network-map reliability",
+      "source_ids": [
+        "REF-025",
+        "REF-009"
+      ],
+      "question": "How do scan length, method and motion alter individual network assignments?",
+      "acceptance": "One reproducible split-half check, participant-versus-map counts, method comparison and uncertain boundaries.",
+      "status": "open",
+      "category": "Individual variation",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-021",
+      "target_id": "MTS-059",
+      "title": "Reproduce a brain–behavior power curve",
+      "source_ids": [
+        "REF-026"
+      ],
+      "question": "How does sample size change replication for one specified between-person association?",
+      "acceptance": "Exact phenotype/design, resampling code, held-out cohort or split and effect-size uncertainty; no universal sample rule.",
+      "status": "open",
+      "category": "Reproducibility",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-022",
+      "target_id": "MTS-051",
+      "title": "Bound what Connectome 2.0 can resolve",
+      "source_ids": [
+        "REF-027",
+        "REF-033"
+      ],
+      "question": "Which quantities are directly measured, inferred from MRI models or still require microscopic ground truth?",
+      "acceptance": "Resolution/measurement table, model assumptions, correction/version audit and explicit unsupported synaptic claims.",
+      "status": "open",
+      "category": "Imaging and anatomy",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-023",
+      "target_id": "MTS-060",
+      "title": "Benchmark light-microscopy connectomics",
+      "source_ids": [
+        "REF-028"
+      ],
+      "question": "Can one bounded LICONN synapse-detection result be reproduced independently?",
+      "acceptance": "Pinned data/model, held-out annotation set, false merge/split and synapse errors; mouse scope only.",
+      "status": "open",
+      "category": "Synapses",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-024",
+      "target_id": "MTS-056",
+      "title": "Transfer the spatial-atlas method across species",
+      "source_ids": [
+        "REF-029",
+        "REF-004",
+        "REF-020"
+      ],
+      "question": "Which mouse spatial-taxonomy workflow steps transfer to human tissue, and which biological matches fail?",
+      "acceptance": "Species-separated ontology, unmatched human labels, coordinate assumptions and a testable human validation plan.",
+      "status": "open",
+      "category": "Cross-species methods",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-025",
+      "target_id": "MTS-016",
+      "title": "Reproduce human context-maintenance dynamics",
+      "source_ids": [
+        "REF-030"
+      ],
+      "question": "Does one reported decoding pattern generalize to held-out patients and time windows?",
+      "acceptance": "Patient-level splits, leakage checks, static/dynamic baseline, uncertainty and task limits.",
+      "status": "open",
+      "category": "Dynamics and memory",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-026",
+      "target_id": "MTS-017",
+      "title": "Separate plasticity from MRI model changes",
+      "source_ids": [
+        "REF-031"
+      ],
+      "question": "How robust is one learning-related time course to fitted compartment assumptions?",
+      "acceptance": "Pinned Zenodo release, reproduced contrast, model-sensitivity analysis and follow-up horizon; no direct-cell-count claim.",
+      "status": "open",
+      "category": "Plasticity",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-027",
+      "target_id": "MTS-061",
+      "title": "Bridge cell identity and electrophysiology",
+      "source_ids": [
+        "REF-032",
+        "REF-004"
+      ],
+      "question": "Which human taxonomy classes have matched morphology and electrical recordings?",
+      "acceptance": "Cell-type crosswalk, ex-vivo protocol scope, missing-type matrix and one reproducible feature comparison.",
+      "status": "open",
+      "category": "Cell physiology",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-028",
+      "target_id": "MTS-050",
+      "title": "Measure tractography false-positive edges",
+      "source_ids": [
+        "REF-033"
+      ],
+      "question": "How do known invalid bundles affect a downstream connectivity claim?",
+      "acceptance": "Pinned phantom/pipeline, true/false-bundle metrics and graph sensitivity; distinguish simulation from human ground truth.",
+      "status": "open",
+      "category": "Imaging and anatomy",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-029",
+      "target_id": "MTS-063",
+      "title": "Reproduce state-dependent human signal flow",
+      "source_ids": [
+        "REF-034"
+      ],
+      "question": "Does a released cortico-limbic contrast survive participant-level resampling?",
+      "acceptance": "Pinned source code/data, replicated plot, direction/vigilance labels, electrode coverage and uncertainty.",
+      "status": "open",
+      "category": "Dynamics and memory",
+      "phase": "map",
+      "effort": "Bounded data analysis",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
+    },
+    {
+      "id": "FND-030",
+      "target_id": "MTS-023",
+      "title": "Test the gap between modulation and lasting gain",
+      "source_ids": [
+        "REF-035",
+        "REF-031"
+      ],
+      "question": "What evidence is present for benefits retained after an intervention ends, and what duration/outcome evidence is missing?",
+      "acceptance": "Study-level controlled-evidence table, follow-up times, untrained outcomes, harms and a preregisterable replication question; no self-experiment instructions.",
+      "status": "open",
+      "category": "Retained cognition",
+      "phase": "map",
+      "effort": "Metadata / literature",
+      "resource_boundary": "Start with public metadata or a bounded permitted derivative. Check access/license and resource requirements; do not download unrestricted raw volumes, collect patient data or conduct interventions."
     }
   ],
-  "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage."
+  "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage.",
+  "review_method": {
+    "date": "2026-12-07",
+    "approach": "Targeted primary-source literature and data-resource review, not an exhaustive systematic review.",
+    "selection": "Human atlases and measurements prioritized; animal and computational work retained as explicitly scoped methods/benchmarks. Venue is not an evidence-quality score.",
+    "verification": "Titles, publication status, scope and source links checked against original publications or their indexed abstracts. Full-text access and unverified release metadata are stated per record. No raw human datasets are mirrored or new empirical results claimed.",
+    "unresolved": "Exact dataset versions, reuse terms, laterality and per-donor coverage are agent tasks where not yet audited."
+  },
+  "coverage": [
+    {
+      "id": "anatomy",
+      "name": "Anatomy and coordinates",
+      "source_ids": [
+        "REF-001",
+        "REF-002",
+        "REF-003",
+        "REF-027"
+      ],
+      "known": "Population MRI parcels and a histological reference volume.",
+      "missing": "Individual boundaries, cross-scale registration and uncertainty.",
+      "task_ids": [
+        "FND-001",
+        "FND-008",
+        "FND-022"
+      ]
+    },
+    {
+      "id": "cells",
+      "name": "Cell identity and location",
+      "source_ids": [
+        "REF-004",
+        "REF-018",
+        "REF-019",
+        "REF-020"
+      ],
+      "known": "Human molecular taxonomies and sampled spatial cell maps.",
+      "missing": "Matched whole-brain adult spatial coverage across donors.",
+      "task_ids": [
+        "FND-002",
+        "FND-013",
+        "FND-014",
+        "FND-015"
+      ]
+    },
+    {
+      "id": "regulation",
+      "name": "Molecular regulation",
+      "source_ids": [
+        "REF-022",
+        "REF-023"
+      ],
+      "known": "Accessible chromatin and cell-specific genetic regulation.",
+      "missing": "Causal regulation, matched modalities and population transfer.",
+      "task_ids": [
+        "FND-017",
+        "FND-018"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Vessels and support cells",
+      "source_ids": [
+        "REF-004",
+        "REF-021"
+      ],
+      "known": "Glial classes and sampled vascular cell ensembles.",
+      "missing": "Integrated vascular/glial structure and function across regions.",
+      "task_ids": [
+        "FND-016"
+      ]
+    },
+    {
+      "id": "synapses",
+      "name": "Synaptic wiring",
+      "source_ids": [
+        "REF-006",
+        "REF-007",
+        "REF-008",
+        "REF-028"
+      ],
+      "known": "Local human EM plus dense animal reconstructions and new methods.",
+      "missing": "Dense validated human coverage and cross-volume edges.",
+      "task_ids": [
+        "FND-003",
+        "FND-005",
+        "FND-023"
+      ]
+    },
+    {
+      "id": "physiology",
+      "name": "Cell physiology and receptors",
+      "source_ids": [
+        "REF-024",
+        "REF-032"
+      ],
+      "known": "Regional PET maps and selected matched human Patch-seq cells.",
+      "missing": "Synaptic weights, receptor state and physiology for all cell classes.",
+      "task_ids": [
+        "FND-019",
+        "FND-027"
+      ]
+    },
+    {
+      "id": "dynamics",
+      "name": "Living function and dynamics",
+      "source_ids": [
+        "REF-009",
+        "REF-016",
+        "REF-030",
+        "REF-034"
+      ],
+      "known": "Functional networks and sampled human neuronal/signal-flow dynamics.",
+      "missing": "Predictive links between wiring, changing state and behavior.",
+      "task_ids": [
+        "FND-006",
+        "FND-012",
+        "FND-025",
+        "FND-029"
+      ]
+    },
+    {
+      "id": "variation",
+      "name": "Development and individual variation",
+      "source_ids": [
+        "REF-010",
+        "REF-011",
+        "REF-025",
+        "REF-026"
+      ],
+      "known": "Lifespan morphology and individualized functional maps.",
+      "missing": "Representative matched multiscale samples and reliable population prediction.",
+      "task_ids": [
+        "FND-007",
+        "FND-020",
+        "FND-021"
+      ]
+    },
+    {
+      "id": "plasticity",
+      "name": "Learning and durable change",
+      "source_ids": [
+        "REF-031",
+        "REF-035"
+      ],
+      "known": "Human learning-related proxies and bounded intervention findings.",
+      "missing": "Replicated broad benefits retained after all support ends.",
+      "task_ids": [
+        "FND-026",
+        "FND-030"
+      ]
+    },
+    {
+      "id": "integration",
+      "name": "A usable digital brain",
+      "source_ids": [
+        "REF-001",
+        "REF-004",
+        "REF-006",
+        "REF-016",
+        "REF-033"
+      ],
+      "known": "Complementary references, local fragments and reliability benchmarks.",
+      "missing": "A co-registered, queryable model with coverage, physiology and predictive validation.",
+      "task_ids": [
+        "FND-001",
+        "FND-002",
+        "FND-003",
+        "FND-012",
+        "FND-028"
+      ]
+    }
+  ]
 }

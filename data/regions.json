@@ -84,7 +84,16 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-023",
+        "REF-024",
+        "REF-025",
+        "REF-030",
+        "REF-034"
+      ]
     },
     {
       "id": "LH-MOTOR",
@@ -143,7 +152,14 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025",
+        "REF-031"
+      ]
     },
     {
       "id": "LH-SOMATOSENSORY",
@@ -202,7 +218,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "LH-PARIETAL",
@@ -261,7 +283,14 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025",
+        "REF-031"
+      ]
     },
     {
       "id": "LH-TEMPORAL",
@@ -321,7 +350,16 @@
         "REF-006",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-021",
+        "REF-024",
+        "REF-025",
+        "REF-032",
+        "REF-034"
+      ]
     },
     {
       "id": "LH-OCCIPITAL",
@@ -380,7 +418,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "LH-CEREBELLUM",
@@ -437,7 +481,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-031"
+      ]
     },
     {
       "id": "LH-BRAINSTEM",
@@ -494,7 +541,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     },
     {
       "id": "LH-INSULA",
@@ -553,7 +601,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "LH-HIPPOCAMPUS",
@@ -610,7 +664,14 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-019",
+        "REF-021",
+        "REF-030",
+        "REF-034",
+        "REF-035"
+      ]
     },
     {
       "id": "LH-THALAMUS",
@@ -667,7 +728,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     },
     {
       "id": "LH-BASAL-GANGLIA",
@@ -724,7 +786,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-031"
+      ]
     },
     {
       "id": "LH-AMYGDALA",
@@ -781,7 +846,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-034"
+      ]
     },
     {
       "id": "LH-HYPOTHALAMUS",
@@ -838,7 +906,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     },
     {
       "id": "RH-PREFRONTAL",
@@ -897,7 +966,16 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-023",
+        "REF-024",
+        "REF-025",
+        "REF-030",
+        "REF-034"
+      ]
     },
     {
       "id": "RH-MOTOR",
@@ -956,7 +1034,14 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025",
+        "REF-031"
+      ]
     },
     {
       "id": "RH-SOMATOSENSORY",
@@ -1015,7 +1100,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "RH-PARIETAL",
@@ -1074,7 +1165,14 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025",
+        "REF-031"
+      ]
     },
     {
       "id": "RH-TEMPORAL",
@@ -1133,7 +1231,16 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-021",
+        "REF-024",
+        "REF-025",
+        "REF-032",
+        "REF-034"
+      ]
     },
     {
       "id": "RH-OCCIPITAL",
@@ -1192,7 +1299,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "RH-CEREBELLUM",
@@ -1249,7 +1362,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-031"
+      ]
     },
     {
       "id": "RH-BRAINSTEM",
@@ -1306,7 +1422,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     },
     {
       "id": "RH-INSULA",
@@ -1365,7 +1482,13 @@
         "REF-002",
         "REF-009"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-018",
+        "REF-020",
+        "REF-024",
+        "REF-025"
+      ]
     },
     {
       "id": "RH-HIPPOCAMPUS",
@@ -1422,7 +1545,14 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-019",
+        "REF-021",
+        "REF-030",
+        "REF-034",
+        "REF-035"
+      ]
     },
     {
       "id": "RH-THALAMUS",
@@ -1479,7 +1609,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     },
     {
       "id": "RH-BASAL-GANGLIA",
@@ -1536,7 +1667,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-031"
+      ]
     },
     {
       "id": "RH-AMYGDALA",
@@ -1593,7 +1727,10 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": [
+        "REF-034"
+      ]
     },
     {
       "id": "RH-HYPOTHALAMUS",
@@ -1650,7 +1787,8 @@
       "foundation_ids": [
         "REF-002"
       ],
-      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region."
+      "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
+      "foundation_candidate_ids": []
     }
   ]
 }

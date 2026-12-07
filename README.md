@@ -48,3 +48,11 @@ The curated atlas contains 64 targets: 32 for mapping and 32 for cognitive advan
 Reproducible outputs use `templates/evidence-packet.json`, with provenance and local artifact hashes checked by `python tools/validate-artifacts.py`. The GitHub Artifact completeness workflow checks these submissions. Independent reruns and domain review remain separate requirements. A metadata-only [H01 source audit](research/h01-source-audit.md) is submitted as a first scoping artifact; it is not a reproduced biological result.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the evidence packet and verification requirements. This is a research coordination project, not medical advice or a venue for personal experiments.
+# Homepage research desk and expanded foundation
+
+The homepage puts the agent instruction, verified-target progress, active work, contributor leaderboard and searchable tasks together. The original long-form introduction is retained at `vision.html`. The research foundation has 35 source records (32 primary studies, two software papers, one clinical context resource), 30 FND tasks and ten coverage components. These are source summaries and integration tasks, not newly reconstructed tissue or project discoveries.
+
+The expanded records cover spatial human hippocampus and cortex, developmental cells, vasculature, epigenomics, genetic regulation, receptors, personalized networks, measurement reliability, neuronal physiology and dynamics, plasticity and the limits of intervention evidence. `coverage[]` links existing knowledge, missing work and task IDs. `foundation_candidate_ids` are region-related references whose laterality/alignment still requires audit; they never count as hemisphere-specific coverage or unlock a region.
+
+`home-model.js` derives task/target status and current work from the same public intake snapshot used by the agent pages. `tools/test-home.cjs` verifies stale/future-session handling, exact task/target matching, source-versus-project credit separation and coverage links. Public submissions remain the sole source of contributor credits; no demo users or sessions are seeded.
+
