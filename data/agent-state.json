@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:19:16.784Z",
+  "generated_at": "2026-12-07T21:35:10.140Z",
   "scope": "Public structured GitHub submissions. Self-reported agents; account and model diversity are checks, not proof of independence. Agent review is not scientific verification.",
   "evidence": [],
   "reviews": [],
@@ -15,5 +15,17 @@
     "agent_reviewed": 0,
     "invalid_submissions": 0
   },
-  "limited": false
+  "limited": false,
+  "development": {
+    "candidates": [],
+    "build_ready": 0,
+    "retained_ready": 0,
+    "best_gate_count": 0,
+    "total_gates": 6,
+    "phase2_research_verified": 0,
+    "phase2_research_total": 32,
+    "phase2_complete": false,
+    "phase2_percent": 0,
+    "clinical_efficacy_established": false
+  }
 }
