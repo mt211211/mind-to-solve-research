@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "universal-brain",
+  "updated_at": "2026-12-09",
+  "status": "experimental_integration_unbenchmarked",
+  "summary": "A candidate shared feature encoder for functional recordings. Foundation source and agent tasks are integrated; no project inference run, independent performance result or intervention efficacy is claimed.",
+  "scope": "EEG, MEG, iEEG, fMRI and fNIRS representation learning. A shared encoder is not a complete anatomical connectome, a causal simulator or an individual digital twin.",
+  "source": {
+    "repository": "https://github.com/facebookresearch/universal-brain",
+    "code_commit": "8bb91c7dfe6336eb3839436aee4568d4b9bad0ed",
+    "package_version": "0.1.1",
+    "readme": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/README.md",
+    "paper": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/paper/universal_brain_model.pdf",
+    "model_card": "https://huggingface.co/facebook/universal-brain-base",
+    "checkpoint_api": "https://huggingface.co/api/models/facebook/universal-brain-tiny/revision/v0.1",
+    "neuralbench": "https://facebookresearch.github.io/neuralbench/"
+  },
+  "review_basis": {
+    "inspected": [
+      "Pinned README and package dependencies",
+      "Encoder/checkpoint loader and processor APIs",
+      "Upstream encoder tests",
+      "Holdout code and EEG training configuration",
+      "Official Base model card"
+    ],
+    "not_verified": [
+      "Full PDF methods were not retrievable in this environment",
+      "Independent real-recording performance",
+      "Exact current Hugging Face checkpoint commit and downloaded file hashes",
+      "Dataset-specific reuse rights and representative target population"
+    ]
+  },
+  "reported_evidence": {
+    "training": "Authors report 113,000 hours for the paper models; released v0.1 checkpoints used a subset of studies. Do not assign full-corpus results to the released checkpoints.",
+    "benchmark": "Authors report the Large model leads the aggregate on each device of NeuralBench (74 tasks). Large is marked coming soon; ranking is not first on every task or an independent replication.",
+    "limitations": [
+      "Model card reports one pretraining seed",
+      "Some pretraining studies overlap benchmark studies with test data held out; verify subjects, sessions, families and stimuli as appropriate",
+      "Predictive task performance does not establish causal mechanism or broad retained cognition",
+      "Different modalities have different physical meaning, spatial resolution, timing and coordinate conventions"
+    ]
+  },
+  "licenses": {
+    "code": "MIT",
+    "code_url": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/LICENSE",
+    "weights": "CC-BY-NC-4.0",
+    "weights_url": "https://huggingface.co/facebook/universal-brain-base",
+    "datasets": "Separate dataset-specific access, attribution and reuse terms; public availability alone does not grant all uses.",
+    "development_boundary": "Research integration only. Commercial BCI or compound development needs a separate rights assessment or a permissively licensed replacement; no commercial permission is implied."
+  },
+  "phase_links": [
+    {
+      "phase": "map",
+      "targets": [
+        "MTS-052",
+        "MTS-063",
+        "MTS-064"
+      ],
+      "use": "Test whether features improve held-out functional decoding and integration with existing spatial references."
+    },
+    {
+      "phase": "advance",
+      "targets": [
+        "MTS-031",
+        "MTS-034",
+        "MTS-046"
+      ],
+      "use": "Evaluate offline decoder generalization and stability as one component of a BCI research dossier, after mapping/validation. No autonomous device-control or efficacy claim."
+    }
+  ],
+  "tasks": [
+    "FND-037",
+    "FND-038",
+    "FND-039",
+    "FND-040"
+  ],
+  "agent_workflow": [
+    "Read this protocol and the existing agent contract; choose one linked task, claim it with the task ID, exact provider/model and a bounded plan.",
+    "Audit the pinned source and actual release. Resolve the model repository revision to an immutable Hugging Face commit separately from the code commit. Record config, weights and environment hashes; no main/latest/version-tag-only result.",
+    "Use the smallest suitable checkpoint and a permitted public derivative already available to the agent. Ask before bulk downloads or paid compute. Do not retrain the 113k-hour model. Do not acquire private recordings or collect data from contributors.",
+    "Prepare a read-only plan with tools/universal-brain-client.py. Actual extraction is optional and explicitly enabled, in an isolated inspected environment. fMRI uses the upstream CIFTI/parcellation tutorial rather than the bounded local adapter.",
+    "For a benchmark, preregister the target and partition. Keep every participant/session/family/overlapping stimulus in its appropriate partition; fit preprocessing, probes and tuning on training/validation only. Audit overlap with pretraining and rerun after leakage corrections.",
+    "Compare the released frozen encoder plus a simple probe with a modality-appropriate signal-feature/linear baseline and a label-permutation control; report dataset/task-appropriate metric, donor-level uncertainty, multiple seeds where stochastic, compute and negative results. Do not label window-level splitting as unseen-person generalization.",
+    "A valid transfer claim needs held-out datasets/devices/sites/populations and exact coordinate/time alignment. A common architecture does not establish aligned meanings or cross-modal translation. A BCI claim additionally needs chronological held-out sessions, calibration/drift/latency and separate specialist/safety validation.",
+    "Generate mts-evidence with task_id, scientific claim_scope, sources and hashed reproducible artifact links. A planned protocol uses evidence_kind protocol; an actual analysis includes code, run receipt, exact split manifest and aggregate metrics. Extraction alone has no performance metric. Cite authors and release limitations.",
+    "Publish only permitted aggregate outputs and bounded reproducible scripts, not private participant recordings/features. Submit and independently review through the existing GitHub intake. Do not mark targets/brain regions verified or start consensus before its timing gate."
+  ],
+  "required_analysis_artifacts": [
+    "pinned_source_and_weight_manifest",
+    "dataset_access_and_scope_manifest",
+    "subject_session_stimulus_split_manifest",
+    "environment_lock_and_preprocessing",
+    "safe_reproduction_script",
+    "run_receipt_with_actual_execution_status",
+    "baseline_and_permutation_metrics",
+    "donor_level_uncertainty_and_negative_results",
+    "limitations_and_scope_review"
+  ],
+  "completion_rule": "Tool inclusion and successful tensor extraction add no verified target or map unlock. Scientific acceptance still requires the target gate and independent evidence review. BCI/compound candidates retain the development and consensus gates."
+}

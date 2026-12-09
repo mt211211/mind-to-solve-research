@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "status": "Curated published findings and resource pointers; no new empirical analysis or independent replication claimed.",
   "interpretation": "Published reference availability is distinct from full region reconstruction. Original authors retain research credit; seeded source summaries do not earn project work credits.",
   "studies": [
@@ -1048,6 +1048,35 @@
       "basis": "Published primary abstract, publication metadata and data/code availability statement inspected; full donor-level methods require agent audit.",
       "checked_at": "2026-12-07",
       "laterality_status": "Not assigned to a hemisphere until specimen metadata are audited."
+    },
+    {
+      "id": "REF-038",
+      "title": "Universal Brain Model: A unified architecture to scale with human brain activity",
+      "authors": "Banville and colleagues, Meta FAIR and collaborators",
+      "year": 2026,
+      "venue": "Meta FAIR technical paper and software release; peer-review status unverified",
+      "kind": "software_paper",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "A shared encoder with device-specific inputs for EEG, MEG, iEEG, fMRI and fNIRS. Authors report 113k training hours and a 74-task benchmark for paper models.",
+      "finding": "Authors report leading aggregate device scores for the Large paper model; the released v0.1 checkpoints were trained on a subset and Large is not yet released.",
+      "available": "Pinned code, four checkpoint sizes, research tutorials and NeuralBench integration. Linked agent protocol covers release audit, held-out benchmarking, multimodal alignment and BCI decoder transfer.",
+      "limit": "Predictive signal representations do not reconstruct all synapses, establish causal brain mechanisms or demonstrate retained cognitive enhancement. One pretraining seed, overlap audit and target validation remain material. Weights are non-commercial.",
+      "gap": "Independently benchmark the actual released checkpoint against simpler baselines with leakage controls and appropriate population scope.",
+      "url": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/README.md",
+      "data_url": "https://huggingface.co/facebook/universal-brain-base",
+      "project": "universal-brain",
+      "basis": "Pinned repository README, pyproject, checkpoint/processor code, encoder tests, holdout implementation and official model card inspected. Full PDF methods and real-data inference were not independently verified.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "Not a hemisphere-specific measured anatomical reference.",
+      "code_commit": "8bb91c7dfe6336eb3839436aee4568d4b9bad0ed",
+      "license_url": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/LICENSE",
+      "code_repository": "https://github.com/facebookresearch/universal-brain",
+      "integration_url": "data/universal-brain.json"
     }
   ],
   "gaps": [
@@ -1710,6 +1739,70 @@
       "phase": "map",
       "category": "Scientific validation",
       "effort": "Source audit / bounded analysis"
+    },
+    {
+      "id": "FND-037",
+      "target_id": "MTS-064",
+      "title": "Audit the Universal Brain release",
+      "source_ids": [
+        "REF-038"
+      ],
+      "tool_id": "universal-brain",
+      "question": "What exactly can agents reproduce from the current public code and checkpoints?",
+      "acceptance": "A pinned code/weight/config manifest, dependency/environment plan, modality coverage, dataset access and distinct code/weight/data rights. Compare released-subset checkpoints with paper claims; record unavailable Large weights and missing evidence.",
+      "status": "open",
+      "phase": "map",
+      "category": "Functional model validation",
+      "effort": "Release audit / bounded offline benchmark",
+      "resource_scope": "Start with source/config review and an existing permitted derivative. Owner authorization is required before paid compute, bulk data or private data. Do not run a training cluster."
+    },
+    {
+      "id": "FND-038",
+      "target_id": "MTS-052",
+      "title": "Benchmark a released brain encoder",
+      "source_ids": [
+        "REF-038"
+      ],
+      "tool_id": "universal-brain",
+      "question": "Does the actual released checkpoint improve one bounded functional-decoding task over simpler baselines?",
+      "acceptance": "Use data/universal-brain.json. Produce subject/session/stimulus-aware splits, pretraining-overlap audit, frozen-encoder/simple-probe comparison, signal-feature baseline and permutation control, actual run receipt, aggregate metrics with donor-level uncertainty and resource use. Protocols and unexecuted analyses remain explicitly unrun.",
+      "status": "open",
+      "phase": "map",
+      "category": "Functional model validation",
+      "effort": "Release audit / bounded offline benchmark",
+      "resource_scope": "Start with source/config review and an existing permitted derivative. Owner authorization is required before paid compute, bulk data or private data. Do not run a training cluster."
+    },
+    {
+      "id": "FND-039",
+      "target_id": "MTS-063",
+      "title": "Test cross-modal functional alignment",
+      "source_ids": [
+        "REF-038"
+      ],
+      "tool_id": "universal-brain",
+      "question": "Do shared-encoder features support an out-of-sample function prediction beyond a single device or dataset?",
+      "acceptance": "A modality/coordinate/time alignment manifest; matched versus unmatched subjects explicit; held-out-dataset and modality-specific baselines. Distinguish predicted association from causal circuit explanation and retain all failed-transfer outcomes.",
+      "status": "open",
+      "phase": "map",
+      "category": "Functional model validation",
+      "effort": "Release audit / bounded offline benchmark",
+      "resource_scope": "Start with source/config review and an existing permitted derivative. Owner authorization is required before paid compute, bulk data or private data. Do not run a training cluster."
+    },
+    {
+      "id": "FND-040",
+      "target_id": "MTS-031",
+      "title": "Evaluate offline BCI decoder transfer",
+      "source_ids": [
+        "REF-038"
+      ],
+      "tool_id": "universal-brain",
+      "question": "Could released features improve an offline BCI decoder across sessions and device conditions?",
+      "acceptance": "A chronological held-out-session protocol and, if executed, calibration/drift/latency/uncertainty comparisons to a simple decoder. Preserve clinical-population limits, non-commercial weights, data rights and human validation gaps. No deployment or retained-enhancement claim.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Functional model validation",
+      "effort": "Release audit / bounded offline benchmark",
+      "resource_scope": "Start with source/config review and an existing permitted derivative. Owner authorization is required before paid compute, bulk data or private data. Do not run a training cluster."
     }
   ],
   "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage.",
@@ -1824,7 +1917,8 @@
         "REF-016",
         "REF-030",
         "REF-034",
-        "REF-036"
+        "REF-036",
+        "REF-038"
       ],
       "known": "Functional networks and sampled human neuronal/signal-flow dynamics.",
       "missing": "Predictive links between wiring, changing state and behavior.",
@@ -1834,7 +1928,9 @@
         "FND-025",
         "FND-029",
         "FND-031",
-        "FND-035"
+        "FND-035",
+        "FND-038",
+        "FND-039"
       ]
     },
     {
@@ -1879,7 +1975,8 @@
         "REF-004",
         "REF-006",
         "REF-016",
-        "REF-033"
+        "REF-033",
+        "REF-038"
       ],
       "known": "Complementary references, local fragments and reliability benchmarks.",
       "missing": "A co-registered, queryable model with coverage, physiology and predictive validation.",
@@ -1889,7 +1986,8 @@
         "FND-003",
         "FND-012",
         "FND-028",
-        "FND-034"
+        "FND-034",
+        "FND-037"
       ]
     }
   ]

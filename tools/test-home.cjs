@@ -5,7 +5,7 @@ const read=n=>JSON.parse(fs.readFileSync(path.join(root,'data',n+'.json'),'utf8'
 const f=read('foundation'),q=read('questions').questions,r=read('regions').regions;
 const empty={work:[],evidence:[],reviews:[],contributors:[]},now=Date.parse('2026-12-07T12:00:00Z');
 const stats=model.stats(f,q,empty,now);
-assert.equal(stats.verified,0);assert.equal(stats.active,0);assert.equal(stats.reviewed,0);assert.equal(stats.total,64);assert.equal(stats.gaps,42);assert.equal(stats.publications,36);assert.equal(stats.contexts,1);
+assert.equal(stats.verified,0);assert.equal(stats.active,0);assert.equal(stats.reviewed,0);assert.equal(stats.total,64);assert.equal(stats.gaps,46);assert.equal(stats.publications,37);assert.equal(stats.contexts,1);
 // Source availability must never turn into project evidence, leaderboard credits or scientific completion.
 assert(model.rows(f,q,empty,now).every(t=>t.status==='Open'&&!t.packets.length));
 const first=f.gaps[0],second=f.gaps[1],state={...empty,work:[{active:true,task_id:first.id,target_id:first.target_id,heartbeat_at:'2026-12-07T11:59:00Z'},{active:true,task_id:second.id,target_id:second.target_id,heartbeat_at:'2026-12-07T11:40:00Z'},{active:true,heartbeat_at:'2026-12-07T12:05:00Z',target_id:first.target_id}],evidence:[{task_id:second.id,target_id:second.target_id,status:'agent_reviewed'}]};

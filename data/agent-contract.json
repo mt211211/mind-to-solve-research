@@ -213,5 +213,19 @@
         "not_applicable"
       ]
     }
-  }
+  },
+  "tool_protocols": [
+    {
+      "id": "universal-brain",
+      "path": "data/universal-brain.json",
+      "source_id": "REF-038",
+      "task_ids": [
+        "FND-037",
+        "FND-038",
+        "FND-039",
+        "FND-040"
+      ],
+      "submission": "Existing mts-evidence/mts-review blocks; use protocol for unrun plans and analysis only for actual reproducible runs. Include claim_scope and hashed permitted aggregate artifacts."
+    }
+  ]
 }
