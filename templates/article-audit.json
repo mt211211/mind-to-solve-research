@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "REPLACE-with-inventory-slug",
+  "source_url": "https://www.scientificsean.wiki/compounds/REPLACE",
+  "reviewed_at": "YYYY-MM-DD",
+  "status": "article_reviewed_primary_checks_pending",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "coverage": "REPLACE with exact inspected article sections and expansion controls",
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": ["REPLACE with actual access limits; use an empty array only when none remain"],
+  "references": [
+    {
+      "url": "https://doi.org/REPLACE",
+      "relationship": "same_intervention",
+      "access": "abstract_only",
+      "check": "REPLACE with original study findings and exact limits"
+    }
+  ],
+  "claims": [
+    {
+      "id": "REPLACE-stable-claim-id",
+      "section": "REPLACE exact article locations, including repeats or contradictions",
+      "paraphrase": "REPLACE one atomic factual claim in original words",
+      "cited_urls": ["https://doi.org/REPLACE"],
+      "verdict": "unresolved",
+      "source_locations": ["REPLACE paper section/table/figure and inspected method"],
+      "limitation": "REPLACE exact uncertainty and what could resolve it"
+    }
+  ],
+  "papers": [
+    {
+      "url": "https://doi.org/REPLACE",
+      "primary_urls": ["https://doi.org/REPLACE"],
+      "access": "abstract_only",
+      "examined": ["REPLACE actual sections, figures, supplements and data inspected"],
+      "finding": "REPLACE population, design, controls, sample units, outcomes, uncertainty and limits",
+      "full_review_complete": false,
+      "publication_status_check_complete": false,
+      "publication_status_check": "REPLACE checked notices/index, date, result and limits",
+      "supplements_review_complete": false,
+      "supplement_check": "REPLACE actual supplement inspection or evidence that none applies",
+      "access_gaps": ["REPLACE actual remaining gaps"]
+    }
+  ],
+  "search": {
+    "date": "YYYY-MM-DD",
+    "queries": ["REPLACE exact search strings"],
+    "sources_searched": ["REPLACE primary databases, publishers and registries actually checked"],
+    "limits": "REPLACE language, access, date and coverage restrictions"
+  },
+  "retention": "not_measured",
+  "candidate_decision": "REPLACE research implication; do not infer human readiness",
+  "completion": false
+}

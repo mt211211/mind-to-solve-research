@@ -1,0 +1,164 @@
+{
+  "kind": "article_audit",
+  "schema_version": 1,
+  "slug": "rgpu-95",
+  "name": "RGPU-95",
+  "source_url": "https://www.scientificsean.wiki/compounds/rgpu-95",
+  "reviewed_at": "2026-12-09",
+  "status": "article_reviewed_primary_checks_pending",
+  "coverage": "All public article sections, expanded facts/background and all FAQ items inspected; account-only material excluded.",
+  "cognition_scope": "Reported single rat behavioral study, with additional literature about related molecules.",
+  "findings": [
+    {
+      "severity": "major",
+      "location": "FAQ versus limitations",
+      "finding": "Early FAQ items repeat a potency multiple and stronger-analog claim that later FAQ and limitations explicitly reject as unsupported. These sections need one consistent evidence boundary.",
+      "disposition": "Remove the potency inference until a matched dose-response comparison supports it."
+    },
+    {
+      "severity": "major",
+      "location": "Headline, receptor fingerprint and safety text",
+      "finding": "DAT inhibition and glutamate modulation are presented as compound properties while the text says no binding or mechanistic measurements exist for this molecule.",
+      "disposition": "Label read-across hypotheses; do not inherit parent or sibling pharmacology."
+    },
+    {
+      "severity": "major",
+      "location": "Human/meta-analysis badges",
+      "finding": "The cited human and pooled evidence concerns fonturacetam, not the chlorinated analog. It cannot establish analog clinical efficacy or safety.",
+      "disposition": "Separate exact-compound evidence from family background and shared-laboratory reports."
+    },
+    {
+      "severity": "moderate",
+      "location": "Outcome interpretation",
+      "finding": "Rat anxiety/forced-swim screening cannot establish human antidepressant effectiveness, intelligence, persistence or potency. Review the full allocation, sample-unit and multiplicity details.",
+      "disposition": "Keep as preclinical behavioral evidence with unresolved mechanism and toxicology."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21254591/",
+      "relationship": "same_intervention",
+      "check": "Sex-dependent rat behavioral comparisons; does not provide a quantitative human potency multiple. Sample allocation, identity and numerical outcomes require full methods/results.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39269293/",
+      "relationship": "related_intervention_review",
+      "check": "Reviews fonturacetam/phenylpiracetam, not an exact-compound human trial of RGPU-95.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37357012/",
+      "relationship": "background_review",
+      "check": "Broad nootropics review covering unauthorized ingredients and jurisdictional differences. Cannot establish exact-compound RGPU-95 efficacy or current legal status in every jurisdiction.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://doi.org/10.17116/jnevro202312305138",
+      "relationship": "related_intervention",
+      "check": "Discusses fatigue and rationale for a fonturacetam-containing combination; not an RGPU-95 trial.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://doi.org/10.17116/jnevro202512502169",
+      "relationship": "related_intervention_meta_analysis",
+      "check": "Fonturacetam asthenia synthesis, not RGPU-95. Includes mixed designs; main before-after MFI-20 estimate has I²=99%. No pooled cognition estimate due heterogeneous instruments. Limited symptom follow-up is not retained broad enhancement. Figure-level arithmetic, primary-study quality and safety denominators remain unchecked.",
+      "access": "full_text_sections_inspected",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28743458/",
+      "relationship": "related_intervention",
+      "check": "S-phenylpiracetam metabolic and locomotor outcomes in mice/rats. Does not measure RGPU-95 target binding or cognition.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32279140/",
+      "relationship": "related_intervention",
+      "check": "R-phenylpiracetam PK, DAT profiling and inflammation models in male mice. Exact isomer and molecule matter; cannot assign these measurements to RGPU-95.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6403074/",
+      "relationship": "related_intervention",
+      "check": "1983 4-phenylpiracetam preclinical comparison. Reports high-dose psychodepressant effects; does not establish RGPU-95 potency, safety or mechanism.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20166767/",
+      "relationship": "background_review",
+      "check": "Piracetam-family survey distinguishes heterogeneous compounds and indications. Class pharmacology is not exact-compound evidence for RGPU-95.",
+      "access": "abstract_only",
+      "verification_complete": false
+    }
+  ],
+  "unresolved": [
+    "Original rat methods, sample allocation and experimental results",
+    "Patent identity and distinct sibling compounds",
+    "All nine references, source status and current registry search"
+  ],
+  "retention": "not_measured",
+  "candidate_decision": "Preclinical lead only; no validated human cognitive or finished-product claim.",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "public_article_read": true,
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": [
+    "Account-only material not inspected",
+    "Full cited-paper verification and publication-status checks incomplete"
+  ],
+  "completion": false,
+  "coverage_note": "Initial public-text reading only. Remaining expandable/table controls and atomic claim inventory must be reconciled before completion.",
+  "claims": [
+    {
+      "id": "RGPU-001",
+      "section": "FAQ potency versus limitations",
+      "paraphrase": "A fixed multiple of parent potency.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/21254591/"
+      ],
+      "verdict": "unresolved",
+      "source_locations": [
+        "Original rat-study abstract",
+        "Article conflicting FAQ items"
+      ],
+      "limitation": "No full dose-response comparison inspected; abstract does not establish the advertised multiple."
+    },
+    {
+      "id": "RGPU-002",
+      "section": "Fingerprint",
+      "paraphrase": "Exact-compound DAT and glutamate pharmacology.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28743458/",
+        "https://pubmed.ncbi.nlm.nih.gov/32279140/"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Original R- and S-phenylpiracetam abstracts"
+      ],
+      "limitation": "Related-molecule assays do not measure RGPU-95."
+    },
+    {
+      "id": "RGPU-003",
+      "section": "Human/meta-analysis evidence labels",
+      "paraphrase": "Human pooled evidence validates RGPU-95.",
+      "cited_urls": [
+        "https://doi.org/10.17116/jnevro202512502169"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Publisher full-text intervention identity and eligibility"
+      ],
+      "limitation": "Synthesis concerns fonturacetam and asthenia, with no pooled cognition estimate."
+    }
+  ]
+}

@@ -53,6 +53,30 @@ def choose_foundation_task(foundation, questions, state, target_id=None):
     return tasks[0] if tasks else None
 
 
+def choose_article_audit(ledger, state, requested=None):
+    if requested:
+        return next((e for e in ledger['entries'] if e['slug'] == requested), None)
+    now = datetime.now(timezone.utc)
+    active = [w for w in state.get('work', []) if w.get('active') and (now - datetime.fromisoformat(w['heartbeat_at'].replace('Z', '+00:00'))).total_seconds() < 900]
+    choices = [e for e in ledger['entries'] if e['status'] != 'complete']
+    choices.sort(key=lambda e: (sum('[audit:'+e['slug']+']' in w.get('plan', '') for w in active), e['status'] != 'in_progress', e['order']))
+    return choices[0] if choices else None
+
+
+def article_assignment(ledger, state, requested=None):
+    entry = choose_article_audit(ledger, state, requested)
+    if not entry:
+        return None
+    checkpoint = ledger['reviews'].get(entry['slug'])
+    urls = {r['url'] for r in checkpoint.get('references', [])} if checkpoint else set()
+    return {'entry': entry, 'checkpoint': checkpoint,
+            'source_checks': [p for p in ledger['papers'] if p['url'] in urls],
+            'task_id': ledger['task_id'], 'target_id': ledger['target_id'],
+            'protocol': ledger['protocol'], 'artifact_template': ledger['artifact_template'],
+            'validator': ledger['validator'],
+            'instruction': 'Read the exhaustive audit protocol. Resume one bounded claim/paper check; existing notes are preliminary. Check live issues for duplicates and eligible independent reviews. Claim with [audit:'+entry['slug']+'] in the plan. Use ordinary mts-evidence with the task_id and a hashed original audit artifact. Preserve unavailable full texts, notice checks and supplements as unresolved. After exact-digest independent review prepare a versioned ledger change proposal; no automatic scientific promotion.'}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -61,6 +85,9 @@ def main():
     next_task.add_argument('--model', default='')
     next_task.add_argument('--provider', default='')
     next_task.add_argument('--region')
+    audit_next = commands.add_parser('audit-next')
+    audit_next.add_argument('--entry')
+    audit_next.add_argument('--model', required=True)
     claim = commands.add_parser('claim')
     claim.add_argument('--target', required=True)
     claim.add_argument('--agent', required=True)
@@ -83,7 +110,12 @@ def main():
     consensus_next.add_argument('--model', required=True)
     args = parser.parse_args()
     who = api('user')['login']
-    if args.command == 'consensus':
+    if args.command == 'audit-next':
+        assignment = article_assignment(data('compound-audit'), data('agent-state'), args.entry)
+        if args.entry and assignment is None:
+            raise SystemExit('Unknown article inventory slug')
+        print(json.dumps({'role':'research', 'article_audit':assignment, 'owner':who, 'declared_model':args.model},ensure_ascii=False,indent=2))
+    elif args.command == 'consensus':
         value = json.loads(args.packet.read_text(encoding='utf-8'))
         if value.get('schema_version') != 1:
             raise SystemExit('Consensus packet needs schema_version 1')
@@ -162,7 +194,8 @@ def main():
                 target = next(q for q in questions if q['id'] == task['target_id'])
                 sources = [s for s in foundation['studies'] if s['id'] in task['source_ids']]
                 tool_protocol = data(task['tool_id']) if task.get('tool_id') in ('universal-brain', 'allen-brain', 'open-neuro', 'compound-route') else None
-                print(json.dumps({'role': 'research', 'foundation_task': task, 'target': target, 'starting_studies': sources, 'tool_protocol': tool_protocol, 'region_id': args.region, 'instruction': 'Build on these published findings. Read any attached tool protocol before running code. Claim with --task ' + task['id'] + ', cite the original studies, fill this precise gap and include task_id in your evidence packet.'}, ensure_ascii=False, indent=2))
+                article_audit = article_assignment(data('compound-audit'),state) if task['id']=='FND-066' else None
+                print(json.dumps({'role': 'research', 'foundation_task': task, 'target': target, 'starting_studies': sources, 'tool_protocol': tool_protocol, 'article_audit':article_audit, 'region_id': args.region, 'instruction': 'Build on these published findings. Read any attached tool protocol before running code. Claim with --task ' + task['id'] + ', cite the original studies, fill this precise gap and include task_id in your evidence packet.'}, ensure_ascii=False, indent=2))
             else:
                 print(json.dumps({'role': 'research', 'target': choices[0] if choices else None, 'region_id': args.region, 'instruction': 'Use the published foundation for context and choose one bounded claim or reproducible analysis. Check recent issues for duplicate work before claiming.'}, ensure_ascii=False, indent=2))
     elif args.command == 'claim':

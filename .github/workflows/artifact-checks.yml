@@ -27,4 +27,5 @@ jobs:
       - run: python tools/test_allen_brain.py
       - run: python tools/test_neuro_catalog.py
       - run: python tools/test_compound_route.py
+      - run: python tools/test_article_audit.py
       - run: python tools/export-research.py --check

@@ -1,0 +1,267 @@
+{
+  "kind": "article_audit",
+  "slug": "selank",
+  "source_url": "https://www.scientificsean.wiki/compounds/selank",
+  "status": "article_reviewed_primary_checks_pending",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "public_article_read": true,
+  "references": [
+    {
+      "title": "Selank, Peptide Analogue of Tuftsin, Protects Against Ethanol-Induced Memory Impairment by Regulating of BDNF Content in the Hippocampus and Prefrontal Cortex in Rats.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31625062/"
+    },
+    {
+      "title": "Changes in expression of the genes for chemokines, cytokines, and their receptors in response to selank and its fragments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21786679/"
+    },
+    {
+      "title": "Influence of long-term treatment with tuftsin analogue TP-7 on the anxiety-phobic states and body weight.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16963804/"
+    },
+    {
+      "title": "The characteristics of the anxiolytic action of taftsin and its analog TP-7 on behavior and serotonin metabolism in the brain of rats with chronic deprivation of serotoninergic system activity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8704608/"
+    },
+    {
+      "title": "Selank, a Peptide Analog of Tuftsin, Attenuates Aversive Signs of Morphine Withdrawal in Rats.",
+      "url": "https://doi.org/10.1007/s10517-022-05624-x"
+    },
+    {
+      "title": "The temporary dynamics of inflammation-related genes expression under tuftsin analog Selank action.",
+      "url": "https://doi.org/10.1016/j.molimm.2013.11.002"
+    },
+    {
+      "title": "Expression of inflammation-related genes in mouse spleen under tuftsin analog Selank.",
+      "url": "https://doi.org/10.1016/j.regpep.2011.05.001"
+    },
+    {
+      "title": "Selank Administration Affects the Expression of Some Genes Involved in GABAergic Neurotransmission.",
+      "url": "https://doi.org/10.3389/fphar.2016.00031"
+    },
+    {
+      "title": "[Transcriptome alteration in hippocampus under the treatment of tuftsin analog Selank].",
+      "url": "https://doi.org/10.7868/s0044467713030052"
+    },
+    {
+      "title": "GABA, Selank, and Olanzapine Affect the Expression of Genes Involved in GABAergic Neurotransmission in IMR-32 Cells.",
+      "url": "https://doi.org/10.3389/fphar.2017.00089"
+    },
+    {
+      "title": "Effect of Selank on Spontaneous Synaptic Activity of Rat Hippocampal CA1 Neurons.",
+      "url": "https://doi.org/10.1007/s10517-017-3676-3"
+    },
+    {
+      "title": "Functional Connectomic Approach to Studying Selank and Semax Effects.",
+      "url": "https://doi.org/10.1134/S001249662001007X"
+    },
+    {
+      "title": "Peptide-based Anxiolytics: The Molecular Aspects of Heptapeptide Selank Biological Activity.",
+      "url": "https://doi.org/10.2174/0929866525666180925144642"
+    },
+    {
+      "title": "Peptide Selank Enhances the Effect of Diazepam in Reducing Anxiety in Unpredictable Chronic Mild Stress Conditions in Rats.",
+      "url": "https://doi.org/10.1155/2017/5091027"
+    },
+    {
+      "title": "The optimizing action of the synthetic peptide Selank on a conditioned active avoidance reflex in rats.",
+      "url": "https://doi.org/10.1023/a:1024444321191"
+    },
+    {
+      "title": "[Effects of heptapeptide selank on genetically-based and situation-provoked symptoms of depression in behavior in WAG/Rij and Wistar rats, and in BALB/c mice].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18661785/"
+    },
+    {
+      "title": "[Experimental optimization of learning and memory processes by selank].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20919548/"
+    },
+    {
+      "title": "Peptides semax and selank affect the behavior of rats with 6-OHDA induced PD-like parkinsonism.",
+      "url": "https://doi.org/10.1134/S0012496617030048"
+    },
+    {
+      "title": "A new property of the synthetic anxiolytic Selank and its derivatives.",
+      "url": "https://doi.org/10.1023/b:dobs.0000039692.94366.2c"
+    },
+    {
+      "title": "The Influence of Selank on the Level of Cytokines Under the Conditions of \"Social\" Stress.",
+      "url": "https://doi.org/10.2174/1574884715666200704152810"
+    },
+    {
+      "title": "[COMPARISON OF PHARMACOLOGICAL EFFECTS OF HEPTAPEPTIDE SELANK AFTER INTRANASAL AND INTRAPERITONEAL ADMINISTRATION TO BALB/c AND C57BL/6 MICE.].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29787664/"
+    },
+    {
+      "title": "[Comparison of the effects of selank and tuftsin on the metabolism of serotonin in the brain of rats pretreated with PCPA].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19803361/"
+    },
+    {
+      "title": "[Evenly tritium-labeled peptides and their in vivo and in vitro biodegradation].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16637290/"
+    },
+    {
+      "title": "[A comparative analysis of distribution of glyprolines administered by various routes].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18695718/"
+    },
+    {
+      "title": "Intranasal administration of the peptide Selank regulates BDNF expression in the rat hippocampus in vivo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18841804/"
+    },
+    {
+      "title": "Effect of Selank on Morphological Parameters of Rat Liver in Chronic Foot-Shock Stress.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31243679/"
+    },
+    {
+      "title": "Effect of Selank on Functional State of Rat Hepatocytes under Conditions of Restraint Stress.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28853100/"
+    },
+    {
+      "title": "[Optimization of the treatment of anxiety disorders with selank].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26356395/"
+    },
+    {
+      "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11443939/"
+    },
+    {
+      "title": "The inhibitory effect of Selank on enkephalin-degrading enzymes as a possible mechanism of its anxiolytic activity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11550013/"
+    },
+    {
+      "title": "Effects of Selank on behavioral reactions and activities of plasma enkephalin-degrading enzymes in mice with different phenotypes of emotional and stress reactions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12432865/"
+    },
+    {
+      "title": "[Efficacy and possible mechanisms of action of a new peptide anxiolytic selank in the therapy of generalized anxiety disorders and neurasthenia]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18454096/"
+    },
+    {
+      "title": "[Peptidergic modulation of the hippocampus synaptic activity].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22390072/"
+    },
+    {
+      "title": "Screening of 109 neuropeptides on ASICs reveals no direct agonists and dynorphin A, YFMRFamide and endomorphin-1 as modulators.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30573735/"
+    },
+    {
+      "title": "Naloxone-blocked depriming effect of anxiolytic selank on apomorphine-induced behavioral manifestations of hyperfunction of dopamine system.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17415472/"
+    },
+    {
+      "title": "Selank and its metabolites maintain homeostasis in the gastric mucosa.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18019011/"
+    },
+    {
+      "title": "Effect of selank on cognitive processes after damage inflicted to the cerebral catecholamine system during early ontogeny.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18683497/"
+    },
+    {
+      "title": "[Immunomodulatory effects of selank in patients with anxiety-asthenic disorders].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18577961/"
+    },
+    {
+      "title": "State of Colon Microbiota in Rats during Chronic Restraint Stress and Selank Treatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31236882/"
+    },
+    {
+      "title": "[Leu-enkephalin homogeneously labeled with tritium in studying the Selank inhibiting effect on the enkephalin-degrading enzymes of human plasma].",
+      "url": "https://doi.org/10.1023/b:rubi.0000030126.09208.c3"
+    },
+    {
+      "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind",
+      "url": "https://doi.org/10.1002/dta.2717"
+    },
+    {
+      "title": "P-1114 - Rapid and slow response during treatment of generalized anxiety disorder with peptide anxiolytic selank",
+      "url": "https://doi.org/10.1016/s0924-9338(12)75281-1"
+    },
+    {
+      "title": "Sedative-Hypnotic Agents That Impact Gamma-Aminobutyric Acid Receptors: Focus on Flunitrazepam, Gamma-Hydroxybutyric Acid, Phenibut, and Selank",
+      "url": "https://doi.org/10.1002/jcph.1922"
+    },
+    {
+      "title": "Comparative study of the effect of heptapeptide TP-7 and its medicinal form on training, memory, and exploratory behavior of rats with intact and destroyed catecholaminergic systems",
+      "url": "https://doi.org/10.1007/bf02333963"
+    },
+    {
+      "title": "Tuftsin - Properties and Analogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28745220/"
+    },
+    {
+      "title": "Studying the Toxic Effects of Some Biologically Active Peptides on the Model of Mouse Embryonic Stem Cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29063333/"
+    },
+    {
+      "title": "Selank Inhibits Ethanol-Induced Hyperlocomotion and Manifestation of Behavioral Sensitization in DBA/2 Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27878720/"
+    },
+    {
+      "title": "Efficacy of peptide anxiolytic selank during modeling of withdrawal syndrome in rats with stable alcoholic motivation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24913576/"
+    },
+    {
+      "title": "The influence of Selank on the parameters of the hemostasis system, lipid profile, and blood sugar level in the course of experimental metabolic syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25371249/"
+    },
+    {
+      "title": "[Effect of selank on the main carboxypeptidases in the rat nervous tissue].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22827026/"
+    },
+    {
+      "title": "Transcriptomic response of rat hippocampus and spleen cells to single and chronic administration of the peptide selank.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20380151/"
+    },
+    {
+      "title": "Antiviral properties of structural fragments of the peptide Selank.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20506839/"
+    },
+    {
+      "title": "Use of Selank to correct measures of integrative brain activity and biogenic amine levels in adult rats resulting from antenatal hypoxia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18197389/"
+    },
+    {
+      "title": "[Compensatory and antiamnestic effects of heptapeptide Selank in monkeys].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18727417/"
+    },
+    {
+      "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15837162/"
+    },
+    {
+      "title": "Seasonal effects of Selank on the behavior of hibernating animals.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16848230/"
+    },
+    {
+      "title": "Selank and short peptides of the tuftsin family in the regulation of adaptive behavior in stress.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14969422/"
+    }
+  ],
+  "findings": [
+    {
+      "issue": "Population",
+      "note": "Anxiety-disorder outcomes and deficit-model rescue cannot establish retained broad cognition in healthy individuals."
+    },
+    {
+      "issue": "Internal inconsistency",
+      "note": "The article simultaneously describes clinical anxiety studies and a source asserting no completed clinical trials; distinguish registration, publication and trial quality."
+    },
+    {
+      "issue": "Safety inference",
+      "note": "Liver protection under experimental stress is not a comprehensive toxicity assessment; no adverse events in a small imaging study does not establish long-term safety."
+    },
+    {
+      "issue": "Interactions",
+      "note": "Radioligand interactions, animal co-treatment and clinical combination evidence require distinct grades."
+    }
+  ],
+  "completion": false,
+  "reviewed_at": "2026-12-09",
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": [
+    "Account-only material not inspected",
+    "Full cited-paper verification and publication-status checks incomplete"
+  ],
+  "coverage_note": "Initial public-text reading only. Remaining expandable/table controls and atomic claim inventory must be reconciled before completion."
+}

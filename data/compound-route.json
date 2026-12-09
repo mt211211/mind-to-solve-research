@@ -8,7 +8,7 @@
     "live_catalog_displayed": 2207,
     "complete_article_review": false,
     "full_wiki_reference_validation": false,
-    "reviewed_scope": "Public overview/resource/database/psychiatry and selected mechanism/compound/stack content, plus selected original research. Restricted account content not accessed. Inventory counts are observed source claims, not validated efficacy counts.",
+    "reviewed_scope": "Frozen inventory contains 2,207 exact entry URLs. Six initial public-text readings, 143 captured reference links, 24 initial claim records and 18 source-check records; zero exhaustive completed audits. Full article, reference and restricted-content verification remain incomplete.",
     "primary_source_records_added": 21,
     "other_source_records_added": 5
   },
@@ -107,5 +107,16 @@
   },
   "artifact_template": "templates/compound-audit.json",
   "validator": "tools/compound-audit.py",
-  "candidate_status": "No candidate selected; research leads do not satisfy build or clinical gates."
+  "candidate_status": "No candidate selected; research leads do not satisfy build or clinical gates.",
+  "article_audit": {
+    "data": "data/compound-audit.json",
+    "protocol": "research/sean-audit/PROTOCOL.md",
+    "template": "templates/article-audit.json",
+    "validator": "tools/article-audit.py",
+    "task_id": "FND-066",
+    "agent_command": "audit-next --model provider/exact-model-version",
+    "scope": "Every cited paper and every substantive claim",
+    "coverage_is_scientific_progress": false,
+    "submission": "Existing mts-evidence with task_id, primary sources, structured scope and hashed audit artifact; exact-digest independent review. Ledger updates require versioned repository review."
+  }
 }

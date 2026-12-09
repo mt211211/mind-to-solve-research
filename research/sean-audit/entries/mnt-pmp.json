@@ -1,0 +1,230 @@
+{
+  "kind": "article_audit",
+  "schema_version": 1,
+  "slug": "mnt-pmp",
+  "name": "MNT (pmp)",
+  "source_url": "https://www.scientificsean.wiki/compounds/mnt-pmp",
+  "reviewed_at": "2026-12-09",
+  "status": "article_reviewed_primary_checks_pending",
+  "coverage": "All public article sections including expanded facts, background and FAQ inspected; account-only material excluded.",
+  "cognition_scope": "Finished proprietary blend; cited studies concern ingredients, pathways or a different beverage.",
+  "findings": [
+    {
+      "severity": "major",
+      "location": "Route, formulation and supporting evidence",
+      "finding": "The facts list oral administration while overview/storage describe an injectable product. Those exposures cannot inherit each other's efficacy, kinetics or safety.",
+      "disposition": "Freeze exact product composition, route and version before any evidence transfer."
+    },
+    {
+      "severity": "major",
+      "location": "Human/trial badges and focus claims",
+      "finding": "Ingredient trials and a citicoline-caffeine beverage are presented alongside claims for the finished blend. This does not isolate citicoline or validate the advertised injectable combination.",
+      "disposition": "Classify all seven references by ingredient/formulation relationship; require finished-product controls."
+    },
+    {
+      "severity": "major",
+      "location": "Safety framing and timing facts",
+      "finding": "Reassuring safety language and onset/peak claims lack a demonstrated finished-product basis here. Injection-specific quality and compatibility require evidence beyond nutrient familiarity.",
+      "disposition": "Mark product safety, kinetics and retention unestablished; separate plausible interactions from measured ones."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28940638/",
+      "relationship": "ingredient",
+      "check": "Oral ingredient trial: 25 older adults, randomized double-blind crossover. Sex-stratified leg-flow benefit in men lost significance after baseline-pressure adjustment. No brain-perfusion or cognitive endpoint. Plasma NOx unchanged. Washout separates trial conditions; it does not demonstrate retained enhancement.",
+      "access": "full_text_sections_inspected",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27749691/",
+      "relationship": "background_review",
+      "check": "Review distinguishes acute substrate elevation from inconsistent acute NO and vasodilation responses. Does not test the finished injectable blend.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19284655/",
+      "relationship": "ingredient_mechanism",
+      "check": "Cultured umbilical-vein endothelial cells. Anti-inflammatory effects were independent of arginase inhibition and only partly attributable to S6K1. This is not a human dosing, vasodilation or blend-safety trial.",
+      "access": "full_text_sections_inspected",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25046515/",
+      "relationship": "different_combination",
+      "check": "60 healthy adults randomized to combination beverage or placebo; acute behavioral and EEG testing. No component arms, so citicoline-specific effects and synergy are unresolved. Sponsor: Nawgan Products. Some endpoints were null; conclusions and Table 1 disagree about Go/No-Go error type. Does not test MNT, injection or cessation durability.",
+      "access": "full_text_sections_inspected",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9105394/",
+      "relationship": "precursor_background",
+      "check": "Tyrosine dependence is conditional on neuronal state and stress/deficit contexts. Review also describes disruptive performance in treated schizophrenia. Does not establish N-acetyl-L-tyrosine equivalence, finished-product performance or broad benefit.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12399266/",
+      "relationship": "ingredient",
+      "check": "42 obese adults on a reduced-energy diet. Betaine lowered homocysteine without additional body-composition benefit; total and LDL cholesterol were higher than control. Biomarker reduction is not demonstrated cardiovascular outcome benefit or MNT safety.",
+      "access": "abstract_only",
+      "verification_complete": false
+    },
+    {
+      "url": "https://doi.org/10.1519/JSC.0000000000003426",
+      "relationship": "background_review",
+      "check": "Review of oral citrulline and exercise; acute vasodilation and perfusion evidence described as scarce and inconsistent. Not a clinical test of MNT or brain enhancement.",
+      "access": "abstract_only",
+      "verification_complete": false
+    }
+  ],
+  "unresolved": [
+    "Exact finished formula and administered route",
+    "All seven original references and publication statuses",
+    "Human combination, stability, sterility, compatibility and cessation evidence"
+  ],
+  "retention": "not_measured",
+  "candidate_decision": "Do not advance as an evidenced finished formulation. Ingredient research may remain useful.",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "public_article_read": true,
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": [
+    "Account-only material not inspected",
+    "Full cited-paper verification and publication-status checks incomplete"
+  ],
+  "completion": false,
+  "coverage_note": "Initial public-text reading only. Remaining expandable/table controls and atomic claim inventory must be reconciled before completion.",
+  "claims": [
+    {
+      "id": "MNT-001",
+      "section": "Key facts/overview/storage",
+      "paraphrase": "Route is oral versus injectable.",
+      "cited_urls": [],
+      "verdict": "unresolved",
+      "source_locations": [
+        "Article route fact versus overview and storage"
+      ],
+      "limitation": "Conflicting formulation descriptions; require exact product specification."
+    },
+    {
+      "id": "MNT-002",
+      "section": "Mechanism quantitative vascular claim",
+      "paraphrase": "Citrulline raises arginine and leg blood flow.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28940638/"
+      ],
+      "verdict": "partially_supported",
+      "source_locations": [
+        "PMC5999519 Methods, Table 3 and adjusted results"
+      ],
+      "limitation": "Older oral-ingredient cohort; flow benefit in men at higher workload, sensitive to baseline-pressure adjustment."
+    },
+    {
+      "id": "MNT-003",
+      "section": "Overview/mechanism/FAQ2",
+      "paraphrase": "Blend predictably increases nitric oxide and pump.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27749691/",
+        "https://pubmed.ncbi.nlm.nih.gov/19284655/"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "27749691 abstract",
+        "19284655 abstract and full-text results"
+      ],
+      "limitation": "Acute vascular effects inconsistent; cell anti-inflammation not dependent on arginase. Finished blend untested in these sources."
+    },
+    {
+      "id": "MNT-004",
+      "section": "Overview/mechanism/FAQ3",
+      "paraphrase": "Citicoline accounts for cognitive benefit.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25046515/"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "PMC4517431 experimental design and conclusions"
+      ],
+      "limitation": "Different beverage with caffeine and other active components; no component-isolation arms."
+    },
+    {
+      "id": "MNT-005",
+      "section": "Overview/mechanism/FAQ3",
+      "paraphrase": "NALT supports drive and stress cognition.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/9105394/"
+      ],
+      "verdict": "unresolved",
+      "source_locations": [
+        "9105394 abstract"
+      ],
+      "limitation": "Tyrosine-dependent context is not NALT equivalence or finished-formula performance."
+    },
+    {
+      "id": "MNT-006",
+      "section": "Mechanism methylation claim",
+      "paraphrase": "Lower homocysteine supports cardiovascular health.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/12399266/"
+      ],
+      "verdict": "partially_supported",
+      "source_locations": [
+        "12399266 abstract outcomes"
+      ],
+      "limitation": "Biomarker reduction measured; cardiovascular outcome benefit not tested. Higher LDL/total cholesterol also reported."
+    },
+    {
+      "id": "MNT-007",
+      "section": "Key facts",
+      "paraphrase": "Specified onset, peak and half-life apply.",
+      "cited_urls": [],
+      "verdict": "not_established",
+      "source_locations": [
+        "Article kinetic facts",
+        "Cited-source intervention identities"
+      ],
+      "limitation": "No finished-product PK verified; constituent predictions cannot define injected mixture exposure."
+    },
+    {
+      "id": "MNT-008",
+      "section": "Safety/FAQ4",
+      "paraphrase": "Product adverse effects and interaction risks.",
+      "cited_urls": [],
+      "verdict": "unresolved",
+      "source_locations": [
+        "Article safety and FAQ4"
+      ],
+      "limitation": "Separate plausible pharmacodynamics, ingredient reports and measured exact-formulation harms. No product adverse-event denominator verified."
+    },
+    {
+      "id": "MNT-009",
+      "section": "Fingerprint/affinity table",
+      "paraphrase": "Weak/moderate binding assigned to five pathways.",
+      "cited_urls": [],
+      "verdict": "not_established",
+      "source_locations": [
+        "Expanded article affinity table"
+      ],
+      "limitation": "Methylation and precursor supply are not measured receptor affinity; no numerical binding dataset supplied in table."
+    },
+    {
+      "id": "MNT-010",
+      "section": "Evidence ladder/safety badge",
+      "paraphrase": "Three randomized studies support this product.",
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28940638/",
+        "https://pubmed.ncbi.nlm.nih.gov/25046515/",
+        "https://pubmed.ncbi.nlm.nih.gov/12399266/"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Original trial intervention descriptions"
+      ],
+      "limitation": "Trials test ingredients or another combination, not finished MNT."
+    }
+  ]
+}

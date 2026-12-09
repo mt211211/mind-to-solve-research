@@ -1,0 +1,131 @@
+{
+  "kind": "article_audit",
+  "slug": "dihexa",
+  "source_url": "https://www.scientificsean.wiki/compounds/dihexa",
+  "status": "article_reviewed_primary_checks_pending",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "public_article_read": true,
+  "references": [
+    {
+      "title": "Evaluation of metabolically stabilized angiotensin IV analogs as procognitive/antidementia agents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23055539/"
+    },
+    {
+      "title": "PMID 34551989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34551989/"
+    },
+    {
+      "title": "The development of small molecule angiotensin IV analogs to treat Alzheimer's and Parkinson's diseases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25455861/"
+    },
+    {
+      "title": "AngIV-Analog Dihexa Rescues Cognitive Impairment and Recovers Memory in the APP/PS1 Mouse via the PI3K/AKT Signaling Pathway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34827486/"
+    },
+    {
+      "title": "Small-molecule-driven hepatocyte differentiation of human pluripotent stem cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25937370/"
+    },
+    {
+      "title": "Efficiently generate functional hepatic cells from human pluripotent stem cells by complete small-molecule strategy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35410439/"
+    },
+    {
+      "title": "Effects of an Angiotensin IV Analog on 3-Nitropropionic Acid-Induced Huntington's Disease-Like Symptoms in Rats.",
+      "url": "https://doi.org/10.3233/JHD-231507"
+    },
+    {
+      "title": "The procognitive and synaptogenic effects of angiotensin IV-derived peptides are dependent on activation of the hepatocyte growth factor/c-met system.",
+      "url": "https://doi.org/10.1124/jpet.114.218735"
+    },
+    {
+      "title": "PMID 40312093",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40312093/"
+    },
+    {
+      "title": "Cognitive benefits of angiotensin IV and angiotensin-(1-7): A systematic review of experimental studies.",
+      "url": "https://doi.org/10.1016/j.neubiorev.2018.05.005"
+    },
+    {
+      "title": "Stem cell, Granulocyte-Colony Stimulating Factor and/or Dihexa to promote limb function recovery in a rat sciatic nerve damage-repair model: Experimental animal studies.",
+      "url": "https://doi.org/10.1016/j.amsu.2021.102917"
+    },
+    {
+      "title": "Hepatocyte growth factor mimetic protects lateral line hair cells from aminoglycoside exposure.",
+      "url": "https://doi.org/10.3389/fncel.2015.00003"
+    },
+    {
+      "title": "The Brain Hepatocyte Growth Factor/c-Met Receptor System: A New Target for the Treatment of Alzheimer's Disease.",
+      "url": "https://doi.org/10.3233/JAD-142814"
+    },
+    {
+      "title": "Small-Molecule-Directed Hepatocyte-Like Cell Differentiation of Human Pluripotent Stem Cells.",
+      "url": "https://doi.org/10.1002/cpsc.13"
+    },
+    {
+      "title": "Therapeutic Peptides in Orthopaedics: Applications, Challenges, and Future Directions.",
+      "url": "https://doi.org/10.5435/JAAOSGlobal-D-25-00236"
+    },
+    {
+      "title": "Development of angiotensin IV analogs as hepatocyte growth factor/Met modifiers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22129598/"
+    },
+    {
+      "title": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the Positive Modulator of HGF/MET, Fosgonimeton, in Healthy Volunteers and Subjects with Alzheimer's Disease: Randomized, Placebo-Controlled, Double-Blind, Phase I Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35180125/"
+    },
+    {
+      "title": "Fosgonimeton, a Novel Positive Modulator of the HGF/MET System, Promotes Neurotrophic and Procognitive Effects in Models of Dementia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36538176/"
+    },
+    {
+      "title": "Retraction notice to \"The Procognitive and Synaptogenic Effects of Angiotensin IV-Derived Peptides Are Dependent on Activation of the Hepatocyte Growth Factor/c-Met System\" [J Pharmacol Exp Ther 351 (2014) 390-402].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40312093/"
+    },
+    {
+      "title": "Retraction notice to \"Development of Angiotensin IV Analogs as Hepatocyte Growth Factor/Met Modifiers\" [J Pharmacol Exp Ther 340 (2012) 539-548].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40312092/"
+    },
+    {
+      "title": "Fosgonimeton in mild-to-moderate Alzheimer's disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41393340/"
+    },
+    {
+      "title": "Mimics of the dimerization domain of hepatocyte growth factor exhibit anti-Met and anticancer activity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21859930/"
+    },
+    {
+      "title": "Retraction notice to \"Mimics of the Dimerization Domain of Hepatocyte Growth Factor Exhibit Anti-Met and Anticancer Activity\"",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40312094/"
+    }
+  ],
+  "findings": [
+    {
+      "issue": "Evidence status",
+      "note": "Foundational retractions and an expression of concern require claim-level lineage; later animal phenotypes do not rehabilitate withdrawn mechanism evidence."
+    },
+    {
+      "issue": "Translation",
+      "note": "Exact chemical identity, formulation and exposure bridge to fosgonimeton need primary verification before cross-compound inference."
+    },
+    {
+      "issue": "Chronology",
+      "note": "A 2023 mechanism report is described in relation to 2025 retractions; establish publication chronology."
+    },
+    {
+      "issue": "Durability",
+      "note": "No retained broad human cognitive enhancement established by the reviewed article."
+    }
+  ],
+  "completion": false,
+  "reviewed_at": "2026-12-09",
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": [
+    "Account-only material not inspected",
+    "Full cited-paper verification and publication-status checks incomplete"
+  ],
+  "coverage_note": "Initial public-text reading only. Remaining expandable/table controls and atomic claim inventory must be reconciled before completion."
+}

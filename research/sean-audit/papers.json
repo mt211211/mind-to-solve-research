@@ -1,0 +1,384 @@
+[
+  {
+    "url": "https://doi.org/10.1124/jpet.117.245050",
+    "pmid": "29298820",
+    "type": "original_experiment",
+    "access": "abstract_and_author_thesis_sections",
+    "examined": [
+      "PubMed abstract",
+      "RCSB 5YBF",
+      "Author thesis chapter 1: selected results, discussion and methods"
+    ],
+    "finding": "Supports cellular AMPA modulation and BDNF. Author reports poor ADME prevented further in-vivo validation, with data not shown. Thesis is not independent replication.",
+    "access_gaps": [
+      "Journal full text blocked by security verification; supplementary file inaccessible",
+      "Thesis chapter not inspected in full"
+    ],
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/29298820/",
+      "https://www.rcsb.org/structure/5YBF",
+      "https://api.lib.kyushu-u.ac.jp/opac_download_md/4060096/phar0645.pdf"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17504103/",
+    "doi": "10.2174/138945007780618490",
+    "type": "class_review",
+    "access": "abstract_only",
+    "finding": "Class-level physiological and behavioral review, not an HBT1 experiment. Publisher offers purchased full text; abstract checked.",
+    "primary_urls": [
+      "https://www.benthamscience.com/article/4127"
+    ],
+    "access_gaps": [
+      "Full review behind purchase access"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28940638/",
+    "doi": "10.1113/EP086587",
+    "type": "human_crossover_trial",
+    "access": "full_text_sections_inspected",
+    "finding": "Oral ingredient trial: 25 older adults, randomized double-blind crossover. Sex-stratified leg-flow benefit in men lost significance after baseline-pressure adjustment. No brain-perfusion or cognitive endpoint. Plasma NOx unchanged. Washout separates trial conditions; it does not demonstrate retained enhancement.",
+    "examined": [
+      "Abstract",
+      "Methods and statistics",
+      "Results Tables 1-3",
+      "Figure legends 1-2",
+      "Discussion and conclusions"
+    ],
+    "primary_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5999519/"
+    ],
+    "access_gaps": [
+      "Full figure inspection, registration concordance and publication notices pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27749691/",
+    "doi": "10.1097/MCO.0000000000000340",
+    "type": "ingredient_review",
+    "access": "abstract_only",
+    "finding": "Review distinguishes acute substrate elevation from inconsistent acute NO and vasodilation responses. Does not test the finished injectable blend.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27749691/"
+    ],
+    "access_gaps": [
+      "Full review not yet inspected"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19284655/",
+    "doi": "10.1186/1471-2261-9-12",
+    "type": "human_cell_experiment",
+    "access": "full_text_sections_inspected",
+    "finding": "Cultured umbilical-vein endothelial cells. Anti-inflammatory effects were independent of arginase inhibition and only partly attributable to S6K1. This is not a human dosing, vasodilation or blend-safety trial.",
+    "examined": [
+      "Abstract",
+      "Cell culture and reagents",
+      "RNA interference methods",
+      "Immunoblot methods and statistics",
+      "Results and Figure legends 1,3-6",
+      "Discussion excerpts"
+    ],
+    "primary_urls": [
+      "https://link.springer.com/article/10.1186/1471-2261-9-12"
+    ],
+    "access_gaps": [
+      "Figure images, remaining text and publication status pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25046515/",
+    "doi": "10.3109/09637486.2014.940286",
+    "type": "human_parallel_trial",
+    "access": "full_text_sections_inspected",
+    "finding": "60 healthy adults randomized to combination beverage or placebo; acute behavioral and EEG testing. No component arms, so citicoline-specific effects and synergy are unresolved. Sponsor: Nawgan Products. Some endpoints were null; conclusions and Table 1 disagree about Go/No-Go error type. Does not test MNT, injection or cessation durability.",
+    "examined": [
+      "Abstract",
+      "Methods",
+      "Table 1 and neuropsychological results",
+      "Table 2 and EEG results",
+      "Discussion and conclusions",
+      "Funding and disclosures"
+    ],
+    "primary_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4517431/"
+    ],
+    "access_gaps": [
+      "Remaining instrument descriptions, registration, multiplicity and publication-status checks"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9105394/",
+    "doi": "10.1016/s0006-2952(96)00774-5",
+    "type": "precursor_review",
+    "access": "abstract_only",
+    "finding": "Tyrosine dependence is conditional on neuronal state and stress/deficit contexts. Review also describes disruptive performance in treated schizophrenia. Does not establish N-acetyl-L-tyrosine equivalence, finished-product performance or broad benefit.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/9105394/"
+    ],
+    "access_gaps": [
+      "Full review not yet inspected"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12399266/",
+    "doi": "10.1093/ajcn/76.5.961",
+    "type": "human_parallel_trial",
+    "access": "abstract_only",
+    "finding": "42 obese adults on a reduced-energy diet. Betaine lowered homocysteine without additional body-composition benefit; total and LDL cholesterol were higher than control. Biomarker reduction is not demonstrated cardiovascular outcome benefit or MNT safety.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/12399266/"
+    ],
+    "access_gaps": [
+      "Full paper not yet inspected"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1519/JSC.0000000000003426",
+    "pmid": "31977835",
+    "type": "ingredient_review",
+    "access": "abstract_only",
+    "finding": "Review of oral citrulline and exercise; acute vasodilation and perfusion evidence described as scarce and inconsistent. Not a clinical test of MNT or brain enhancement.",
+    "primary_urls": [
+      "https://doi.org/10.1519/JSC.0000000000003426"
+    ],
+    "access_gaps": [
+      "Full review not yet inspected"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21254591/",
+    "type": "rat_behavior_experiment",
+    "access": "abstract_only",
+    "finding": "Sex-dependent rat behavioral comparisons; does not provide a quantitative human potency multiple. Sample allocation, identity and numerical outcomes require full methods/results.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/21254591/"
+    ],
+    "access_gaps": [
+      "Full Russian paper not retrieved"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39269293/",
+    "doi": "10.17116/jnevro202412408121",
+    "type": "related_intervention_review",
+    "access": "abstract_only",
+    "finding": "Reviews fonturacetam/phenylpiracetam, not an exact-compound human trial of RGPU-95.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39269293/"
+    ],
+    "access_gaps": [
+      "Full review pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37357012/",
+    "doi": "10.1002/dta.3529",
+    "type": "regulatory_and_pharmacology_review",
+    "access": "abstract_only",
+    "finding": "Broad nootropics review covering unauthorized ingredients and jurisdictional differences. Cannot establish exact-compound RGPU-95 efficacy or current legal status in every jurisdiction.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37357012/"
+    ],
+    "access_gaps": [
+      "Full review and current official-source reconciliation pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.17116/jnevro202312305138",
+    "pmid": "37315240",
+    "type": "clinical_background_discussion",
+    "access": "abstract_only",
+    "finding": "Discusses fatigue and rationale for a fonturacetam-containing combination; not an RGPU-95 trial.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37315240/"
+    ],
+    "access_gaps": [
+      "Full article pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.17116/jnevro202512502169",
+    "pmid": "40047835",
+    "type": "related_intervention_meta_analysis",
+    "access": "full_text_sections_inspected",
+    "finding": "Fonturacetam asthenia synthesis, not RGPU-95. Includes mixed designs; main before-after MFI-20 estimate has IÂ²=99%. No pooled cognition estimate due heterogeneous instruments. Limited symptom follow-up is not retained broad enhancement. Figure-level arithmetic, primary-study quality and safety denominators remain unchecked.",
+    "examined": [
+      "Abstract",
+      "Eligibility/search and statistics",
+      "Table 1",
+      "Results sections and Tables 2-3",
+      "Discussion/limitations",
+      "Reference list"
+    ],
+    "primary_urls": [
+      "https://www.mediasphera.ru/issues/zhurnal-nevrologii-i-psikhiatrii-im-s-s-korsakova/2025/2/1199772982025021069"
+    ],
+    "access_gaps": [
+      "Figure images, pooled-estimate reproduction and publication-status checks pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28743458/",
+    "doi": "10.1016/j.pbb.2017.07.009",
+    "type": "related_intervention_animal_experiment",
+    "access": "abstract_only",
+    "finding": "S-phenylpiracetam metabolic and locomotor outcomes in mice/rats. Does not measure RGPU-95 target binding or cognition.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28743458/"
+    ],
+    "access_gaps": [
+      "Full paper pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32279140/",
+    "doi": "10.1007/s10787-020-00705-7",
+    "type": "related_intervention_animal_experiment",
+    "access": "abstract_only",
+    "finding": "R-phenylpiracetam PK, DAT profiling and inflammation models in male mice. Exact isomer and molecule matter; cannot assign these measurements to RGPU-95.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32279140/"
+    ],
+    "access_gaps": [
+      "Full paper pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6403074/",
+    "type": "related_intervention_animal_experiment",
+    "access": "abstract_only",
+    "finding": "1983 4-phenylpiracetam preclinical comparison. Reports high-dose psychodepressant effects; does not establish RGPU-95 potency, safety or mechanism.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/6403074/"
+    ],
+    "access_gaps": [
+      "Full Russian paper pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20166767/",
+    "doi": "10.2165/11319230-000000000-00000",
+    "type": "class_review",
+    "access": "abstract_only",
+    "finding": "Piracetam-family survey distinguishes heterogeneous compounds and indications. Class pharmacology is not exact-compound evidence for RGPU-95.",
+    "primary_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20166767/"
+    ],
+    "access_gaps": [
+      "Full review pending"
+    ],
+    "full_review_complete": false,
+    "publication_status_check_complete": false,
+    "supplements_review_complete": false,
+    "checked_at": "2026-12-09",
+    "examined": [
+      "Abstract"
+    ]
+  }
+]

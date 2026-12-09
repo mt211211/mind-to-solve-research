@@ -1,0 +1,8838 @@
+{
+  "kind": "inventory",
+  "schema_version": 1,
+  "source_url": "https://www.scientificsean.wiki/compounds",
+  "captured_at": "2026-12-09",
+  "source_display_count": 2207,
+  "enumeration_method": "Expanded index through all 2,207 shown; reconciled 2,000-item locator cap using DOM tail extraction; exact hrefs preserved.",
+  "entries": [
+    {
+      "name": "HBT1",
+      "url": "/compounds/hbt1"
+    },
+    {
+      "name": "MNT (pmp)",
+      "url": "/compounds/mnt-pmp"
+    },
+    {
+      "name": "RGPU-95",
+      "url": "/compounds/rgpu-95"
+    },
+    {
+      "name": "Dihexa",
+      "url": "/compounds/dihexa"
+    },
+    {
+      "name": "Semax",
+      "url": "/compounds/semax"
+    },
+    {
+      "name": "Selank",
+      "url": "/compounds/selank"
+    },
+    {
+      "name": "Cerebrolysin",
+      "url": "/compounds/cerebrolysin"
+    },
+    {
+      "name": "P21",
+      "url": "/compounds/p21"
+    },
+    {
+      "name": "PE-22-28",
+      "url": "/compounds/pe-22-28"
+    },
+    {
+      "name": "Adamax",
+      "url": "/compounds/adamax"
+    },
+    {
+      "name": "Noopept",
+      "url": "/compounds/noopept"
+    },
+    {
+      "name": "Phenylpiracetam",
+      "url": "/compounds/phenylpiracetam"
+    },
+    {
+      "name": "522-054",
+      "url": "/compounds/522-054"
+    },
+    {
+      "name": "7,8-DHF",
+      "url": "/compounds/7-8-dhf"
+    },
+    {
+      "name": "ACD856",
+      "url": "/compounds/acd856"
+    },
+    {
+      "name": "Acetyl-L-Carnitine",
+      "url": "/compounds/acetyl-l-carnitine"
+    },
+    {
+      "name": "ACP-105",
+      "url": "/compounds/acp-105"
+    },
+    {
+      "name": "Adrafinil",
+      "url": "/compounds/adrafinil"
+    },
+    {
+      "name": "Agmatine",
+      "url": "/compounds/agmatine"
+    },
+    {
+      "name": "Alpha-GPC",
+      "url": "/compounds/alpha-gpc"
+    },
+    {
+      "name": "American Ginseng",
+      "url": "/compounds/american-ginseng"
+    },
+    {
+      "name": "Ampasse",
+      "url": "/compounds/ampasse"
+    },
+    {
+      "name": "Aniracetam",
+      "url": "/compounds/aniracetam"
+    },
+    {
+      "name": "Artichoke Extract",
+      "url": "/compounds/artichoke-extract"
+    },
+    {
+      "name": "Atomoxetine",
+      "url": "/compounds/atomoxetine"
+    },
+    {
+      "name": "Bacopa Monnieri",
+      "url": "/compounds/bacopa-monnieri"
+    },
+    {
+      "name": "Biotredin",
+      "url": "/compounds/biotredin"
+    },
+    {
+      "name": "BrainMax",
+      "url": "/compounds/brainmax"
+    },
+    {
+      "name": "Bupropion",
+      "url": "/compounds/bupropion"
+    },
+    {
+      "name": "Cacao Powder",
+      "url": "/compounds/cacao-powder"
+    },
+    {
+      "name": "Caffeine",
+      "url": "/compounds/caffeine"
+    },
+    {
+      "name": "Caffeine Sodium Benzoate",
+      "url": "/compounds/caffeine-sodium-benzoate"
+    },
+    {
+      "name": "Cerebramin",
+      "url": "/compounds/cerebramin"
+    },
+    {
+      "name": "Cerluten",
+      "url": "/compounds/cerluten"
+    },
+    {
+      "name": "Chlodantane",
+      "url": "/compounds/chlodantane"
+    },
+    {
+      "name": "Choline",
+      "url": "/compounds/choline"
+    },
+    {
+      "name": "Choline Bitartrate",
+      "url": "/compounds/choline-bitartrate"
+    },
+    {
+      "name": "CMS-121",
+      "url": "/compounds/cms-121"
+    },
+    {
+      "name": "Coluracetam",
+      "url": "/compounds/coluracetam"
+    },
+    {
+      "name": "Cortexin",
+      "url": "/compounds/cortexin"
+    },
+    {
+      "name": "Creatine",
+      "url": "/compounds/creatine"
+    },
+    {
+      "name": "Cytoflavin",
+      "url": "/compounds/cytoflavin"
+    },
+    {
+      "name": "DHA",
+      "url": "/compounds/dha"
+    },
+    {
+      "name": "DHEA",
+      "url": "/compounds/dhea"
+    },
+    {
+      "name": "Divaza",
+      "url": "/compounds/divaza"
+    },
+    {
+      "name": "DMAE",
+      "url": "/compounds/dmae"
+    },
+    {
+      "name": "Dynamine",
+      "url": "/compounds/dynamine"
+    },
+    {
+      "name": "EPObis",
+      "url": "/compounds/epobis"
+    },
+    {
+      "name": "Etifoxine",
+      "url": "/compounds/etifoxine"
+    },
+    {
+      "name": "Eutropoflavin",
+      "url": "/compounds/eutropoflavin"
+    },
+    {
+      "name": "Fisetin",
+      "url": "/compounds/fisetin"
+    },
+    {
+      "name": "Fladrafinil",
+      "url": "/compounds/fladrafinil"
+    },
+    {
+      "name": "Flmodafinil",
+      "url": "/compounds/flmodafinil"
+    },
+    {
+      "name": "Forskolin",
+      "url": "/compounds/forskolin"
+    },
+    {
+      "name": "Fursultiamine",
+      "url": "/compounds/fursultiamine"
+    },
+    {
+      "name": "Galantamine",
+      "url": "/compounds/galantamine"
+    },
+    {
+      "name": "Ginkgo Biloba",
+      "url": "/compounds/ginkgo-biloba"
+    },
+    {
+      "name": "Ginseng",
+      "url": "/compounds/ginseng"
+    },
+    {
+      "name": "Glycine",
+      "url": "/compounds/glycine"
+    },
+    {
+      "name": "Glycine + Gotu Kola + Ginkgo Biloba + B Vitamins",
+      "url": "/compounds/glycine-gotu-kola-ginkgo-biloba-b-vitamins"
+    },
+    {
+      "name": "Gotu Kola",
+      "url": "/compounds/gotu-kola"
+    },
+    {
+      "name": "GTS-21",
+      "url": "/compounds/gts-21"
+    },
+    {
+      "name": "Guarana",
+      "url": "/compounds/guarana"
+    },
+    {
+      "name": "Hopantenic Acid",
+      "url": "/compounds/hopantenic-acid"
+    },
+    {
+      "name": "Huperzine A",
+      "url": "/compounds/huperzine-a"
+    },
+    {
+      "name": "Hydrafinil",
+      "url": "/compounds/hydrafinil"
+    },
+    {
+      "name": "Ipidacrine",
+      "url": "/compounds/ipidacrine"
+    },
+    {
+      "name": "L-Serine",
+      "url": "/compounds/l-serine"
+    },
+    {
+      "name": "L-Theanine",
+      "url": "/compounds/l-theanine"
+    },
+    {
+      "name": "L-Tyrosine",
+      "url": "/compounds/l-tyrosine"
+    },
+    {
+      "name": "Lemairamin",
+      "url": "/compounds/lemairamin"
+    },
+    {
+      "name": "Lemon Balm",
+      "url": "/compounds/lemon-balm"
+    },
+    {
+      "name": "Magnesium L-Threonate",
+      "url": "/compounds/magnesium-l-threonate"
+    },
+    {
+      "name": "Magnesium N-Acetyl Taurinate",
+      "url": "/compounds/magnesium-n-acetyl-taurinate"
+    },
+    {
+      "name": "Maritupirdine",
+      "url": "/compounds/maritupirdine"
+    },
+    {
+      "name": "MCT Oil",
+      "url": "/compounds/mct-oil"
+    },
+    {
+      "name": "Mebicar",
+      "url": "/compounds/mebicar"
+    },
+    {
+      "name": "Memantine",
+      "url": "/compounds/memantine"
+    },
+    {
+      "name": "Methylcobalamin",
+      "url": "/compounds/methylcobalamin"
+    },
+    {
+      "name": "Modafiendz",
+      "url": "/compounds/modafiendz"
+    },
+    {
+      "name": "Modafinil + Armodafinil",
+      "url": "/compounds/modafinil-armodafinil"
+    },
+    {
+      "name": "N-Acetyl L-Tyrosine (NALT)",
+      "url": "/compounds/n-acetyl-l-tyrosine-nalt"
+    },
+    {
+      "name": "N-Acetyl Selank",
+      "url": "/compounds/n-acetyl-selank"
+    },
+    {
+      "name": "N-Acetyl Semax",
+      "url": "/compounds/n-acetyl-semax"
+    },
+    {
+      "name": "N-Methyl-Cyclazodone",
+      "url": "/compounds/n-methyl-cyclazodone"
+    },
+    {
+      "name": "N-PEP-12",
+      "url": "/compounds/n-pep-12"
+    },
+    {
+      "name": "NADH",
+      "url": "/compounds/nadh"
+    },
+    {
+      "name": "Neboglamine",
+      "url": "/compounds/neboglamine"
+    },
+    {
+      "name": "Neurotira",
+      "url": "/compounds/neurotira"
+    },
+    {
+      "name": "Nicergoline",
+      "url": "/compounds/nicergoline"
+    },
+    {
+      "name": "Nobiletin",
+      "url": "/compounds/nobiletin"
+    },
+    {
+      "name": "Nooglutyl",
+      "url": "/compounds/nooglutyl"
+    },
+    {
+      "name": "Orexin-A Fragment 17-33",
+      "url": "/compounds/orexin-a-fragment-17-33"
+    },
+    {
+      "name": "Oxiracetam",
+      "url": "/compounds/oxiracetam"
+    },
+    {
+      "name": "Paraxanthine",
+      "url": "/compounds/paraxanthine"
+    },
+    {
+      "name": "Peptide Complex Pro 02",
+      "url": "/compounds/peptide-complex-pro-02"
+    },
+    {
+      "name": "Phenylalanine",
+      "url": "/compounds/phenylalanine"
+    },
+    {
+      "name": "Phenylpiracetam Hydrazide",
+      "url": "/compounds/phenylpiracetam-hydrazide"
+    },
+    {
+      "name": "Phosphatidylcholine",
+      "url": "/compounds/phosphatidylcholine"
+    },
+    {
+      "name": "Phosphatidylserine",
+      "url": "/compounds/phosphatidylserine"
+    },
+    {
+      "name": "Piracetam + Cinnarizine",
+      "url": "/compounds/piracetam-cinnarizine"
+    },
+    {
+      "name": "Piritinol",
+      "url": "/compounds/piritinol"
+    },
+    {
+      "name": "PQQ",
+      "url": "/compounds/pqq"
+    },
+    {
+      "name": "Pregabalin",
+      "url": "/compounds/pregabalin"
+    },
+    {
+      "name": "Pregnenolone",
+      "url": "/compounds/pregnenolone"
+    },
+    {
+      "name": "Pterostilbene",
+      "url": "/compounds/pterostilbene"
+    },
+    {
+      "name": "Pyroglutamic Acid",
+      "url": "/compounds/pyroglutamic-acid"
+    },
+    {
+      "name": "Rasagiline",
+      "url": "/compounds/rasagiline"
+    },
+    {
+      "name": "Revilab SL 02",
+      "url": "/compounds/revilab-sl-02"
+    },
+    {
+      "name": "Rhodiola Rosea",
+      "url": "/compounds/rhodiola-rosea"
+    },
+    {
+      "name": "Rosemary Extract",
+      "url": "/compounds/rosemary-extract"
+    },
+    {
+      "name": "Sabroxy",
+      "url": "/compounds/sabroxy"
+    },
+    {
+      "name": "Sage",
+      "url": "/compounds/sage"
+    },
+    {
+      "name": "Salicin",
+      "url": "/compounds/salicin"
+    },
+    {
+      "name": "SAM-e",
+      "url": "/compounds/sam-e"
+    },
+    {
+      "name": "Santa Cruz Paleo Nootropic Caps",
+      "url": "/compounds/santa-cruz-paleo-nootropic-caps"
+    },
+    {
+      "name": "Sarcosine",
+      "url": "/compounds/sarcosine"
+    },
+    {
+      "name": "Selank + Semax",
+      "url": "/compounds/selank-semax"
+    },
+    {
+      "name": "Sipagladenant",
+      "url": "/compounds/sipagladenant"
+    },
+    {
+      "name": "Spermidine",
+      "url": "/compounds/spermidine"
+    },
+    {
+      "name": "Sulbutiamine",
+      "url": "/compounds/sulbutiamine"
+    },
+    {
+      "name": "Taltirelin",
+      "url": "/compounds/taltirelin"
+    },
+    {
+      "name": "Taurine",
+      "url": "/compounds/taurine"
+    },
+    {
+      "name": "Theacrine",
+      "url": "/compounds/theacrine"
+    },
+    {
+      "name": "Unifiram",
+      "url": "/compounds/unifiram"
+    },
+    {
+      "name": "Uridine",
+      "url": "/compounds/uridine"
+    },
+    {
+      "name": "Uridine Monophosphate",
+      "url": "/compounds/uridine-monophosphate"
+    },
+    {
+      "name": "Uridine Triacetate",
+      "url": "/compounds/uridine-triacetate"
+    },
+    {
+      "name": "Vinpocetine",
+      "url": "/compounds/vinpocetine"
+    },
+    {
+      "name": "Vinpocetine + Piracetam",
+      "url": "/compounds/vinpocetine-piracetam"
+    },
+    {
+      "name": "Nefiracetam",
+      "url": "/compounds/nefiracetam"
+    },
+    {
+      "name": "Fasoracetam",
+      "url": "/compounds/fasoracetam"
+    },
+    {
+      "name": "Pramiracetam",
+      "url": "/compounds/pramiracetam"
+    },
+    {
+      "name": "Piracetam",
+      "url": "/compounds/piracetam"
+    },
+    {
+      "name": "Sunifiram",
+      "url": "/compounds/sunifiram"
+    },
+    {
+      "name": "TAK-653",
+      "url": "/compounds/tak-653"
+    },
+    {
+      "name": "IDRA-21",
+      "url": "/compounds/idra-21"
+    },
+    {
+      "name": "Modafinil",
+      "url": "/compounds/modafinil"
+    },
+    {
+      "name": "Armodafinil",
+      "url": "/compounds/armodafinil"
+    },
+    {
+      "name": "CE-123",
+      "url": "/compounds/ce-123"
+    },
+    {
+      "name": "Bromantane",
+      "url": "/compounds/bromantane"
+    },
+    {
+      "name": "9-Me-BC",
+      "url": "/compounds/9-me-bc"
+    },
+    {
+      "name": "Thozalinone",
+      "url": "/compounds/thozalinone"
+    },
+    {
+      "name": "PPAP",
+      "url": "/compounds/ppap"
+    },
+    {
+      "name": "BPAP",
+      "url": "/compounds/bpap"
+    },
+    {
+      "name": "MPAP",
+      "url": "/compounds/mpap"
+    },
+    {
+      "name": "CDP-Choline",
+      "url": "/compounds/cdp-choline"
+    },
+    {
+      "name": "Donepezil",
+      "url": "/compounds/donepezil"
+    },
+    {
+      "name": "PRL-8-53",
+      "url": "/compounds/prl-8-53"
+    },
+    {
+      "name": "Methylene Blue",
+      "url": "/compounds/methylene-blue"
+    },
+    {
+      "name": "NSI-189",
+      "url": "/compounds/nsi-189"
+    },
+    {
+      "name": "J-147",
+      "url": "/compounds/j-147"
+    },
+    {
+      "name": "BPN14770",
+      "url": "/compounds/bpn14770"
+    },
+    {
+      "name": "ISRIB",
+      "url": "/compounds/isrib"
+    },
+    {
+      "name": "Tropisetron",
+      "url": "/compounds/tropisetron"
+    },
+    {
+      "name": "Selegiline",
+      "url": "/compounds/selegiline"
+    },
+    {
+      "name": "Lion's Mane",
+      "url": "/compounds/lion-s-mane"
+    },
+    {
+      "name": "Agomelatine",
+      "url": "/compounds/agomelatine"
+    },
+    {
+      "name": "Picamilon",
+      "url": "/compounds/picamilon"
+    },
+    {
+      "name": "Citicoline + Piracetam",
+      "url": "/compounds/citicoline-piracetam"
+    },
+    {
+      "name": "Losartan",
+      "url": "/compounds/losartan"
+    },
+    {
+      "name": "Nimodipine",
+      "url": "/compounds/nimodipine"
+    },
+    {
+      "name": "Tesofensine",
+      "url": "/compounds/tesofensine"
+    },
+    {
+      "name": "Pinealon",
+      "url": "/compounds/pinealon"
+    },
+    {
+      "name": "AF710B",
+      "url": "/compounds/af710b"
+    },
+    {
+      "name": "Amphetamine",
+      "url": "/compounds/amphetamine"
+    },
+    {
+      "name": "Dexmethylphenidate",
+      "url": "/compounds/dexmethylphenidate"
+    },
+    {
+      "name": "Dextroamphetamine",
+      "url": "/compounds/dextroamphetamine"
+    },
+    {
+      "name": "Lisdexamfetamine",
+      "url": "/compounds/lisdexamfetamine"
+    },
+    {
+      "name": "Methylphenidate",
+      "url": "/compounds/methylphenidate"
+    },
+    {
+      "name": "Serdexmethylphenidate",
+      "url": "/compounds/serdexmethylphenidate"
+    },
+    {
+      "name": "Viloxazine",
+      "url": "/compounds/viloxazine"
+    },
+    {
+      "name": "SKF 81297",
+      "url": "/compounds/skf-81297"
+    },
+    {
+      "name": "24(S)-Hydroxycholesterol",
+      "url": "/compounds/24-s-hydroxycholesterol"
+    },
+    {
+      "name": "3α-Androstanediol",
+      "url": "/compounds/3-androstanediol"
+    },
+    {
+      "name": "7,8,3'-Trihydroxyflavone",
+      "url": "/compounds/7-8-3-trihydroxyflavone"
+    },
+    {
+      "name": "A4 Amyloid Beta",
+      "url": "/compounds/a4-amyloid-beta"
+    },
+    {
+      "name": "ABT-089",
+      "url": "/compounds/abt-089"
+    },
+    {
+      "name": "ABT-126",
+      "url": "/compounds/abt-126"
+    },
+    {
+      "name": "ABT-239",
+      "url": "/compounds/abt-239"
+    },
+    {
+      "name": "AC-260584",
+      "url": "/compounds/ac-260584"
+    },
+    {
+      "name": "Adafenoxate",
+      "url": "/compounds/adafenoxate"
+    },
+    {
+      "name": "Adamantyl Carbonyl Proline",
+      "url": "/compounds/adamantyl-carbonyl-proline"
+    },
+    {
+      "name": "Adapromine",
+      "url": "/compounds/adapromine"
+    },
+    {
+      "name": "Allithiamine",
+      "url": "/compounds/allithiamine"
+    },
+    {
+      "name": "Aloracetam",
+      "url": "/compounds/aloracetam"
+    },
+    {
+      "name": "Alpha-Conotoxin MII",
+      "url": "/compounds/alpha-conotoxin-mii"
+    },
+    {
+      "name": "Alpha-Conotoxin PIA",
+      "url": "/compounds/alpha-conotoxin-pia"
+    },
+    {
+      "name": "Alpha-Conotoxin TxIB",
+      "url": "/compounds/alpha-conotoxin-txib"
+    },
+    {
+      "name": "Alpha-Pinene",
+      "url": "/compounds/alpha-pinene"
+    },
+    {
+      "name": "Alvameline",
+      "url": "/compounds/alvameline"
+    },
+    {
+      "name": "AMN082",
+      "url": "/compounds/amn082"
+    },
+    {
+      "name": "Amycenone",
+      "url": "/compounds/amycenone"
+    },
+    {
+      "name": "Apoaequorin",
+      "url": "/compounds/apoaequorin"
+    },
+    {
+      "name": "AQW051",
+      "url": "/compounds/aqw051"
+    },
+    {
+      "name": "Arecaidine",
+      "url": "/compounds/arecaidine"
+    },
+    {
+      "name": "Arecoline",
+      "url": "/compounds/arecoline"
+    },
+    {
+      "name": "ASP-4345",
+      "url": "/compounds/asp-4345"
+    },
+    {
+      "name": "ASP2905",
+      "url": "/compounds/asp2905"
+    },
+    {
+      "name": "AVL-3288",
+      "url": "/compounds/avl-3288"
+    },
+    {
+      "name": "AVN-322",
+      "url": "/compounds/avn-322"
+    },
+    {
+      "name": "AWD 52-39",
+      "url": "/compounds/awd-52-39"
+    },
+    {
+      "name": "Basimglurant",
+      "url": "/compounds/basimglurant"
+    },
+    {
+      "name": "Bavisant",
+      "url": "/compounds/bavisant"
+    },
+    {
+      "name": "Besipirdine",
+      "url": "/compounds/besipirdine"
+    },
+    {
+      "name": "Bifemelane",
+      "url": "/compounds/bifemelane"
+    },
+    {
+      "name": "Bilobalide",
+      "url": "/compounds/bilobalide"
+    },
+    {
+      "name": "Biochanin A",
+      "url": "/compounds/biochanin-a"
+    },
+    {
+      "name": "BnH-015B",
+      "url": "/compounds/bnh-015b"
+    },
+    {
+      "name": "Brivaracetam",
+      "url": "/compounds/brivaracetam"
+    },
+    {
+      "name": "Carbachol",
+      "url": "/compounds/carbachol"
+    },
+    {
+      "name": "CE-158",
+      "url": "/compounds/ce-158"
+    },
+    {
+      "name": "Cebaracetam",
+      "url": "/compounds/cebaracetam"
+    },
+    {
+      "name": "Celastrus Paniculatus",
+      "url": "/compounds/celastrus-paniculatus"
+    },
+    {
+      "name": "Centanafadine",
+      "url": "/compounds/centanafadine"
+    },
+    {
+      "name": "Cerebroprotein Hydrolysate",
+      "url": "/compounds/cerebroprotein-hydrolysate"
+    },
+    {
+      "name": "Cerlapirdine",
+      "url": "/compounds/cerlapirdine"
+    },
+    {
+      "name": "Cevimeline",
+      "url": "/compounds/cevimeline"
+    },
+    {
+      "name": "CF3CN",
+      "url": "/compounds/cf3cn"
+    },
+    {
+      "name": "Ciproxifan",
+      "url": "/compounds/ciproxifan"
+    },
+    {
+      "name": "Clitoria Ternatea",
+      "url": "/compounds/clitoria-ternatea"
+    },
+    {
+      "name": "Cocoa Flavanols",
+      "url": "/compounds/cocoa-flavanols"
+    },
+    {
+      "name": "Colivelin",
+      "url": "/compounds/colivelin"
+    },
+    {
+      "name": "Conessine",
+      "url": "/compounds/conessine"
+    },
+    {
+      "name": "Convolvulus Pluricaulis",
+      "url": "/compounds/convolvulus-pluricaulis"
+    },
+    {
+      "name": "Corallocin A",
+      "url": "/compounds/corallocin-a"
+    },
+    {
+      "name": "Corallocin B",
+      "url": "/compounds/corallocin-b"
+    },
+    {
+      "name": "Cutamesine",
+      "url": "/compounds/cutamesine"
+    },
+    {
+      "name": "CX-1739",
+      "url": "/compounds/cx-1739"
+    },
+    {
+      "name": "CX-516",
+      "url": "/compounds/cx-516"
+    },
+    {
+      "name": "CX-546",
+      "url": "/compounds/cx-546"
+    },
+    {
+      "name": "CX-614",
+      "url": "/compounds/cx-614"
+    },
+    {
+      "name": "CX-717",
+      "url": "/compounds/cx-717"
+    },
+    {
+      "name": "Cyclazodone",
+      "url": "/compounds/cyclazodone"
+    },
+    {
+      "name": "Cycloprolylglycine",
+      "url": "/compounds/cycloprolylglycine"
+    },
+    {
+      "name": "Cytidine",
+      "url": "/compounds/cytidine"
+    },
+    {
+      "name": "D-Cycloserine",
+      "url": "/compounds/d-cycloserine"
+    },
+    {
+      "name": "D-Serine",
+      "url": "/compounds/d-serine"
+    },
+    {
+      "name": "Declozindol",
+      "url": "/compounds/declozindol"
+    },
+    {
+      "name": "Deoxygedunin",
+      "url": "/compounds/deoxygedunin"
+    },
+    {
+      "name": "DHEA Sulfate",
+      "url": "/compounds/dhea-sulfate"
+    },
+    {
+      "name": "Dihydrexidine",
+      "url": "/compounds/dihydrexidine"
+    },
+    {
+      "name": "Dimiracetam",
+      "url": "/compounds/dimiracetam"
+    },
+    {
+      "name": "Dipraglurant",
+      "url": "/compounds/dipraglurant"
+    },
+    {
+      "name": "DNSP-11",
+      "url": "/compounds/dnsp-11"
+    },
+    {
+      "name": "Doliracetam",
+      "url": "/compounds/doliracetam"
+    },
+    {
+      "name": "Dopamantine",
+      "url": "/compounds/dopamantine"
+    },
+    {
+      "name": "Dupracetam",
+      "url": "/compounds/dupracetam"
+    },
+    {
+      "name": "E-6801",
+      "url": "/compounds/e-6801"
+    },
+    {
+      "name": "Ecklonia Cava",
+      "url": "/compounds/ecklonia-cava"
+    },
+    {
+      "name": "Eglumegad",
+      "url": "/compounds/eglumegad"
+    },
+    {
+      "name": "Elunetirom",
+      "url": "/compounds/elunetirom"
+    },
+    {
+      "name": "Emapunil",
+      "url": "/compounds/emapunil"
+    },
+    {
+      "name": "EMD-386088",
+      "url": "/compounds/emd-386088"
+    },
+    {
+      "name": "Emraclidine",
+      "url": "/compounds/emraclidine"
+    },
+    {
+      "name": "Encenicline",
+      "url": "/compounds/encenicline"
+    },
+    {
+      "name": "Epiandrosterone",
+      "url": "/compounds/epiandrosterone"
+    },
+    {
+      "name": "Eptastigmine",
+      "url": "/compounds/eptastigmine"
+    },
+    {
+      "name": "Erinacine A",
+      "url": "/compounds/erinacine-a"
+    },
+    {
+      "name": "Erinacine C",
+      "url": "/compounds/erinacine-c"
+    },
+    {
+      "name": "Erinacine P",
+      "url": "/compounds/erinacine-p"
+    },
+    {
+      "name": "Etazolate",
+      "url": "/compounds/etazolate"
+    },
+    {
+      "name": "Etiracetam",
+      "url": "/compounds/etiracetam"
+    },
+    {
+      "name": "Farampator",
+      "url": "/compounds/farampator"
+    },
+    {
+      "name": "Fencamfamine",
+      "url": "/compounds/fencamfamine"
+    },
+    {
+      "name": "Fenobam",
+      "url": "/compounds/fenobam"
+    },
+    {
+      "name": "Fenozolone",
+      "url": "/compounds/fenozolone"
+    },
+    {
+      "name": "FGL",
+      "url": "/compounds/fgl"
+    },
+    {
+      "name": "FK-960",
+      "url": "/compounds/fk-960"
+    },
+    {
+      "name": "Fluorene Myristate",
+      "url": "/compounds/fluorene-myristate"
+    },
+    {
+      "name": "Foliglurax",
+      "url": "/compounds/foliglurax"
+    },
+    {
+      "name": "Fosgonimeton",
+      "url": "/compounds/fosgonimeton"
+    },
+    {
+      "name": "Galanin(1-15)",
+      "url": "/compounds/galanin-1-15"
+    },
+    {
+      "name": "Galanin(2-11)",
+      "url": "/compounds/galanin-2-11"
+    },
+    {
+      "name": "Galmic",
+      "url": "/compounds/galmic"
+    },
+    {
+      "name": "Galnon",
+      "url": "/compounds/galnon"
+    },
+    {
+      "name": "Ginkgolide B",
+      "url": "/compounds/ginkgolide-b"
+    },
+    {
+      "name": "Ginsenoside Rg1",
+      "url": "/compounds/ginsenoside-rg1"
+    },
+    {
+      "name": "Ginsenosides",
+      "url": "/compounds/ginsenosides"
+    },
+    {
+      "name": "GSK1034702",
+      "url": "/compounds/gsk1034702"
+    },
+    {
+      "name": "GSK189254",
+      "url": "/compounds/gsk189254"
+    },
+    {
+      "name": "HA-966",
+      "url": "/compounds/ha-966"
+    },
+    {
+      "name": "Hemantane",
+      "url": "/compounds/hemantane"
+    },
+    {
+      "name": "HER-096",
+      "url": "/compounds/her-096"
+    },
+    {
+      "name": "Hericene A",
+      "url": "/compounds/hericene-a"
+    },
+    {
+      "name": "Hericenone C",
+      "url": "/compounds/hericenone-c"
+    },
+    {
+      "name": "Hericenone D",
+      "url": "/compounds/hericenone-d"
+    },
+    {
+      "name": "Homotaurine",
+      "url": "/compounds/homotaurine"
+    },
+    {
+      "name": "HT-0712",
+      "url": "/compounds/ht-0712"
+    },
+    {
+      "name": "HTL0018318",
+      "url": "/compounds/htl0018318"
+    },
+    {
+      "name": "Hydergine",
+      "url": "/compounds/hydergine"
+    },
+    {
+      "name": "Idalopirdine",
+      "url": "/compounds/idalopirdine"
+    },
+    {
+      "name": "IFB-088",
+      "url": "/compounds/ifb-088"
+    },
+    {
+      "name": "Indeloxazine",
+      "url": "/compounds/indeloxazine"
+    },
+    {
+      "name": "Intepirdine",
+      "url": "/compounds/intepirdine"
+    },
+    {
+      "name": "Intranasal Insulin",
+      "url": "/compounds/intranasal-insulin"
+    },
+    {
+      "name": "IPAP",
+      "url": "/compounds/ipap"
+    },
+    {
+      "name": "Irdabisant",
+      "url": "/compounds/irdabisant"
+    },
+    {
+      "name": "Ispronicline",
+      "url": "/compounds/ispronicline"
+    },
+    {
+      "name": "Istradefylline",
+      "url": "/compounds/istradefylline"
+    },
+    {
+      "name": "JJC8-088",
+      "url": "/compounds/jjc8-088"
+    },
+    {
+      "name": "JNJ-40411813",
+      "url": "/compounds/jnj-40411813"
+    },
+    {
+      "name": "Ketamine",
+      "url": "/compounds/ketamine"
+    },
+    {
+      "name": "Ketone Ester",
+      "url": "/compounds/ketone-ester"
+    },
+    {
+      "name": "L-Clausenamide",
+      "url": "/compounds/l-clausenamide"
+    },
+    {
+      "name": "L-DOPA",
+      "url": "/compounds/l-dopa"
+    },
+    {
+      "name": "L-Threonic Acid",
+      "url": "/compounds/l-threonic-acid"
+    },
+    {
+      "name": "Latrepirdine",
+      "url": "/compounds/latrepirdine"
+    },
+    {
+      "name": "Linopirdine",
+      "url": "/compounds/linopirdine"
+    },
+    {
+      "name": "Lisuride",
+      "url": "/compounds/lisuride"
+    },
+    {
+      "name": "LIT-001",
+      "url": "/compounds/lit-001"
+    },
+    {
+      "name": "Luteolin",
+      "url": "/compounds/luteolin"
+    },
+    {
+      "name": "LY2033298",
+      "url": "/compounds/ly2033298"
+    },
+    {
+      "name": "LY341495",
+      "url": "/compounds/ly341495"
+    },
+    {
+      "name": "LY379268",
+      "url": "/compounds/ly379268"
+    },
+    {
+      "name": "LY392098",
+      "url": "/compounds/ly392098"
+    },
+    {
+      "name": "LY404187",
+      "url": "/compounds/ly404187"
+    },
+    {
+      "name": "LY451646",
+      "url": "/compounds/ly451646"
+    },
+    {
+      "name": "LY503430",
+      "url": "/compounds/ly503430"
+    },
+    {
+      "name": "M617",
+      "url": "/compounds/m617"
+    },
+    {
+      "name": "Magnesium",
+      "url": "/compounds/magnesium"
+    },
+    {
+      "name": "MAP4343",
+      "url": "/compounds/map4343"
+    },
+    {
+      "name": "Masupirdine",
+      "url": "/compounds/masupirdine"
+    },
+    {
+      "name": "Mavoglurant",
+      "url": "/compounds/mavoglurant"
+    },
+    {
+      "name": "McN-A-343",
+      "url": "/compounds/mcn-a-343"
+    },
+    {
+      "name": "Meclofenoxate",
+      "url": "/compounds/meclofenoxate"
+    },
+    {
+      "name": "Mesocarb",
+      "url": "/compounds/mesocarb"
+    },
+    {
+      "name": "Metergoline",
+      "url": "/compounds/metergoline"
+    },
+    {
+      "name": "Methacholine",
+      "url": "/compounds/methacholine"
+    },
+    {
+      "name": "Methylphenylpiracetam",
+      "url": "/compounds/methylphenylpiracetam"
+    },
+    {
+      "name": "Metrifonate",
+      "url": "/compounds/metrifonate"
+    },
+    {
+      "name": "Mibampator",
+      "url": "/compounds/mibampator"
+    },
+    {
+      "name": "MIF-1 (Melanostatin)",
+      "url": "/compounds/mif-1-melanostatin"
+    },
+    {
+      "name": "Milameline",
+      "url": "/compounds/milameline"
+    },
+    {
+      "name": "MK-0777",
+      "url": "/compounds/mk-0777"
+    },
+    {
+      "name": "MK-7622",
+      "url": "/compounds/mk-7622"
+    },
+    {
+      "name": "Morphodrol",
+      "url": "/compounds/morphodrol"
+    },
+    {
+      "name": "MRZ-9547",
+      "url": "/compounds/mrz-9547"
+    },
+    {
+      "name": "Muscarine",
+      "url": "/compounds/muscarine"
+    },
+    {
+      "name": "Muscarinic Toxin 2",
+      "url": "/compounds/muscarinic-toxin-2"
+    },
+    {
+      "name": "Muscarinic Toxin 3",
+      "url": "/compounds/muscarinic-toxin-3"
+    },
+    {
+      "name": "N-Methyl-Cypenamine",
+      "url": "/compounds/n-methyl-cypenamine"
+    },
+    {
+      "name": "NAX 810-2",
+      "url": "/compounds/nax-810-2"
+    },
+    {
+      "name": "NAX-5055",
+      "url": "/compounds/nax-5055"
+    },
+    {
+      "name": "Nebracetam",
+      "url": "/compounds/nebracetam"
+    },
+    {
+      "name": "Neurotrophin-3",
+      "url": "/compounds/neurotrophin-3"
+    },
+    {
+      "name": "NGX267",
+      "url": "/compounds/ngx267"
+    },
+    {
+      "name": "Nicotine",
+      "url": "/compounds/nicotine"
+    },
+    {
+      "name": "Nle1-Angiotensin IV",
+      "url": "/compounds/nle1-angiotensin-iv"
+    },
+    {
+      "name": "NPAP",
+      "url": "/compounds/npap"
+    },
+    {
+      "name": "OPC-14523",
+      "url": "/compounds/opc-14523"
+    },
+    {
+      "name": "Orexin-A",
+      "url": "/compounds/orexin-a"
+    },
+    {
+      "name": "Orexin-B",
+      "url": "/compounds/orexin-b"
+    },
+    {
+      "name": "Org 26576",
+      "url": "/compounds/org-26576"
+    },
+    {
+      "name": "Oxotremorine",
+      "url": "/compounds/oxotremorine"
+    },
+    {
+      "name": "p-Fluoro-Deprenyl",
+      "url": "/compounds/p-fluoro-deprenyl"
+    },
+    {
+      "name": "P7C3",
+      "url": "/compounds/p7c3"
+    },
+    {
+      "name": "P7C3-A20",
+      "url": "/compounds/p7c3-a20"
+    },
+    {
+      "name": "PACAP",
+      "url": "/compounds/pacap"
+    },
+    {
+      "name": "PEPA",
+      "url": "/compounds/pepa"
+    },
+    {
+      "name": "PF-04958242",
+      "url": "/compounds/pf-04958242"
+    },
+    {
+      "name": "PF-04995274",
+      "url": "/compounds/pf-04995274"
+    },
+    {
+      "name": "PF-06827443",
+      "url": "/compounds/pf-06827443"
+    },
+    {
+      "name": "Pitolisant",
+      "url": "/compounds/pitolisant"
+    },
+    {
+      "name": "PNU-120596",
+      "url": "/compounds/pnu-120596"
+    },
+    {
+      "name": "Pomaglumetad methionil",
+      "url": "/compounds/pomaglumetad-methionil"
+    },
+    {
+      "name": "PQCA",
+      "url": "/compounds/pqca"
+    },
+    {
+      "name": "Pregnenolone Sulfate",
+      "url": "/compounds/pregnenolone-sulfate"
+    },
+    {
+      "name": "Propentofylline",
+      "url": "/compounds/propentofylline"
+    },
+    {
+      "name": "PT-1284",
+      "url": "/compounds/pt-1284"
+    },
+    {
+      "name": "R13",
+      "url": "/compounds/r13"
+    },
+    {
+      "name": "R7",
+      "url": "/compounds/r7"
+    },
+    {
+      "name": "Rapastinel (GLYX-13)",
+      "url": "/compounds/rapastinel-glyx-13"
+    },
+    {
+      "name": "Roflumilast",
+      "url": "/compounds/roflumilast"
+    },
+    {
+      "name": "Rolipram",
+      "url": "/compounds/rolipram"
+    },
+    {
+      "name": "Rolziracetam",
+      "url": "/compounds/rolziracetam"
+    },
+    {
+      "name": "RS-67333",
+      "url": "/compounds/rs-67333"
+    },
+    {
+      "name": "S 38093",
+      "url": "/compounds/s-38093"
+    },
+    {
+      "name": "S-18986",
+      "url": "/compounds/s-18986"
+    },
+    {
+      "name": "Sabcomeline",
+      "url": "/compounds/sabcomeline"
+    },
+    {
+      "name": "Sabeluzole",
+      "url": "/compounds/sabeluzole"
+    },
+    {
+      "name": "SAGE-718",
+      "url": "/compounds/sage-718"
+    },
+    {
+      "name": "Sapunifiram",
+      "url": "/compounds/sapunifiram"
+    },
+    {
+      "name": "SB-271046",
+      "url": "/compounds/sb-271046"
+    },
+    {
+      "name": "SB-399885",
+      "url": "/compounds/sb-399885"
+    },
+    {
+      "name": "Sialic Acid",
+      "url": "/compounds/sialic-acid"
+    },
+    {
+      "name": "SKF-38393",
+      "url": "/compounds/skf-38393"
+    },
+    {
+      "name": "SL65.0155",
+      "url": "/compounds/sl65-0155"
+    },
+    {
+      "name": "Solriamfetol",
+      "url": "/compounds/solriamfetol"
+    },
+    {
+      "name": "Souvenaid",
+      "url": "/compounds/souvenaid"
+    },
+    {
+      "name": "Suritozole",
+      "url": "/compounds/suritozole"
+    },
+    {
+      "name": "T-495",
+      "url": "/compounds/t-495"
+    },
+    {
+      "name": "T-588",
+      "url": "/compounds/t-588"
+    },
+    {
+      "name": "T-817MA",
+      "url": "/compounds/t-817ma"
+    },
+    {
+      "name": "T440",
+      "url": "/compounds/t440"
+    },
+    {
+      "name": "Tabernanthalog",
+      "url": "/compounds/tabernanthalog"
+    },
+    {
+      "name": "Tacrine",
+      "url": "/compounds/tacrine"
+    },
+    {
+      "name": "TAK-063",
+      "url": "/compounds/tak-063"
+    },
+    {
+      "name": "TAK-071",
+      "url": "/compounds/tak-071"
+    },
+    {
+      "name": "TAK-137",
+      "url": "/compounds/tak-137"
+    },
+    {
+      "name": "TAK-418",
+      "url": "/compounds/tak-418"
+    },
+    {
+      "name": "TAK-831",
+      "url": "/compounds/tak-831"
+    },
+    {
+      "name": "Talsaclidine",
+      "url": "/compounds/talsaclidine"
+    },
+    {
+      "name": "Tau Peptide",
+      "url": "/compounds/tau-peptide"
+    },
+    {
+      "name": "TC-5619",
+      "url": "/compounds/tc-5619"
+    },
+    {
+      "name": "TC299423",
+      "url": "/compounds/tc299423"
+    },
+    {
+      "name": "Teniloxazine",
+      "url": "/compounds/teniloxazine"
+    },
+    {
+      "name": "Theophylline",
+      "url": "/compounds/theophylline"
+    },
+    {
+      "name": "THN102",
+      "url": "/compounds/thn102"
+    },
+    {
+      "name": "Tisolagiline",
+      "url": "/compounds/tisolagiline"
+    },
+    {
+      "name": "Tolibut",
+      "url": "/compounds/tolibut"
+    },
+    {
+      "name": "Tremella",
+      "url": "/compounds/tremella"
+    },
+    {
+      "name": "Trimethadione",
+      "url": "/compounds/trimethadione"
+    },
+    {
+      "name": "Trofinetide",
+      "url": "/compounds/trofinetide"
+    },
+    {
+      "name": "Tryptamine",
+      "url": "/compounds/tryptamine"
+    },
+    {
+      "name": "Tulrampator",
+      "url": "/compounds/tulrampator"
+    },
+    {
+      "name": "Usmarapride",
+      "url": "/compounds/usmarapride"
+    },
+    {
+      "name": "Vasopressin",
+      "url": "/compounds/vasopressin"
+    },
+    {
+      "name": "Velnacrine",
+      "url": "/compounds/velnacrine"
+    },
+    {
+      "name": "Vesilute",
+      "url": "/compounds/vesilute"
+    },
+    {
+      "name": "Vinburnine",
+      "url": "/compounds/vinburnine"
+    },
+    {
+      "name": "Vincamine",
+      "url": "/compounds/vincamine"
+    },
+    {
+      "name": "Vorinostat",
+      "url": "/compounds/vorinostat"
+    },
+    {
+      "name": "VU0467154",
+      "url": "/compounds/vu0467154"
+    },
+    {
+      "name": "VU0486846",
+      "url": "/compounds/vu0486846"
+    },
+    {
+      "name": "VU319",
+      "url": "/compounds/vu319"
+    },
+    {
+      "name": "WAY-181187",
+      "url": "/compounds/way-181187"
+    },
+    {
+      "name": "Xaliproden",
+      "url": "/compounds/xaliproden"
+    },
+    {
+      "name": "Xanomeline",
+      "url": "/compounds/xanomeline"
+    },
+    {
+      "name": "Xelstrym",
+      "url": "/compounds/xelstrym"
+    },
+    {
+      "name": "Fingolimod",
+      "url": "/compounds/fingolimod"
+    },
+    {
+      "name": "Neotrofin",
+      "url": "/compounds/neotrofin"
+    },
+    {
+      "name": "DHED",
+      "url": "/compounds/dhed"
+    },
+    {
+      "name": "5-Amino/MIC",
+      "url": "/compounds/5-amino-mic"
+    },
+    {
+      "name": "Acetildenafil",
+      "url": "/compounds/acetildenafil"
+    },
+    {
+      "name": "BPC-157/KPV/GHK-Cu Transdermal Serum",
+      "url": "/compounds/bpc-157-kpv-ghk-cu-transdermal-serum"
+    },
+    {
+      "name": "CJC-1295 / Ipamorelin",
+      "url": "/compounds/cjc-1295-ipamorelin"
+    },
+    {
+      "name": "GHK-Cu + Methylene Blue Tallow Balm",
+      "url": "/compounds/ghk-cu-methylene-blue-tallow-balm"
+    },
+    {
+      "name": "GLOW",
+      "url": "/compounds/glow"
+    },
+    {
+      "name": "Herc (mtb)",
+      "url": "/compounds/herc-mtb"
+    },
+    {
+      "name": "JXL069",
+      "url": "/compounds/jxl069"
+    },
+    {
+      "name": "KLOW",
+      "url": "/compounds/klow"
+    },
+    {
+      "name": "LGD-4033 + YK-11",
+      "url": "/compounds/lgd-4033-yk-11"
+    },
+    {
+      "name": "Lipo MIC Prime",
+      "url": "/compounds/lipo-mic-prime"
+    },
+    {
+      "name": "Lipo-MIC + NAD+",
+      "url": "/compounds/lipo-mic-nad"
+    },
+    {
+      "name": "Lipo-Nex",
+      "url": "/compounds/lipo-nex"
+    },
+    {
+      "name": "N-Ethyl Tadalafil",
+      "url": "/compounds/n-ethyl-tadalafil"
+    },
+    {
+      "name": "N-Isopropyl Tadalafil",
+      "url": "/compounds/n-isopropyl-tadalafil"
+    },
+    {
+      "name": "N163-166 (MOD6)",
+      "url": "/compounds/n163-166-mod6"
+    },
+    {
+      "name": "Y-134",
+      "url": "/compounds/y-134"
+    },
+    {
+      "name": "1,3-DMAA",
+      "url": "/compounds/1-3-dmaa"
+    },
+    {
+      "name": "1,4-DMAA",
+      "url": "/compounds/1-4-dmaa"
+    },
+    {
+      "name": "3C-PEP",
+      "url": "/compounds/3c-pep"
+    },
+    {
+      "name": "4-Hydroxytamoxifen",
+      "url": "/compounds/4-hydroxytamoxifen"
+    },
+    {
+      "name": "5-HTP",
+      "url": "/compounds/5-htp"
+    },
+    {
+      "name": "Abiraterone Acetate",
+      "url": "/compounds/abiraterone-acetate"
+    },
+    {
+      "name": "AC-262536",
+      "url": "/compounds/ac-262536"
+    },
+    {
+      "name": "ACE-031",
+      "url": "/compounds/ace-031"
+    },
+    {
+      "name": "ACE-167",
+      "url": "/compounds/ace-167"
+    },
+    {
+      "name": "Acetazolamide",
+      "url": "/compounds/acetazolamide"
+    },
+    {
+      "name": "ACT-1",
+      "url": "/compounds/act-1"
+    },
+    {
+      "name": "Activated Charcoal",
+      "url": "/compounds/activated-charcoal"
+    },
+    {
+      "name": "Adrenochrome",
+      "url": "/compounds/adrenochrome"
+    },
+    {
+      "name": "Afobazole",
+      "url": "/compounds/afobazole"
+    },
+    {
+      "name": "Akkermansia",
+      "url": "/compounds/akkermansia"
+    },
+    {
+      "name": "ALA",
+      "url": "/compounds/ala"
+    },
+    {
+      "name": "Alagebrium",
+      "url": "/compounds/alagebrium"
+    },
+    {
+      "name": "Alfacalcidol",
+      "url": "/compounds/alfacalcidol"
+    },
+    {
+      "name": "Alimemazine",
+      "url": "/compounds/alimemazine"
+    },
+    {
+      "name": "Allohol",
+      "url": "/compounds/allohol"
+    },
+    {
+      "name": "Aminotadalafil",
+      "url": "/compounds/aminotadalafil"
+    },
+    {
+      "name": "Amisulpride",
+      "url": "/compounds/amisulpride"
+    },
+    {
+      "name": "Amlexanox",
+      "url": "/compounds/amlexanox"
+    },
+    {
+      "name": "Andarine",
+      "url": "/compounds/andarine"
+    },
+    {
+      "name": "Antibalder",
+      "url": "/compounds/antibalder"
+    },
+    {
+      "name": "AOD-9604",
+      "url": "/compounds/aod-9604"
+    },
+    {
+      "name": "Apigenin",
+      "url": "/compounds/apigenin"
+    },
+    {
+      "name": "Apple Cider Vinegar",
+      "url": "/compounds/apple-cider-vinegar"
+    },
+    {
+      "name": "Arginine",
+      "url": "/compounds/arginine"
+    },
+    {
+      "name": "Arimidex",
+      "url": "/compounds/arimidex"
+    },
+    {
+      "name": "Arimistane",
+      "url": "/compounds/arimistane"
+    },
+    {
+      "name": "Ashwagandha",
+      "url": "/compounds/ashwagandha"
+    },
+    {
+      "name": "Aspirin",
+      "url": "/compounds/aspirin"
+    },
+    {
+      "name": "Astaxanthin",
+      "url": "/compounds/astaxanthin"
+    },
+    {
+      "name": "ATP",
+      "url": "/compounds/atp"
+    },
+    {
+      "name": "ATPLEX",
+      "url": "/compounds/atplex"
+    },
+    {
+      "name": "Atropine",
+      "url": "/compounds/atropine"
+    },
+    {
+      "name": "Axitinib",
+      "url": "/compounds/axitinib"
+    },
+    {
+      "name": "Azathioprine",
+      "url": "/compounds/azathioprine"
+    },
+    {
+      "name": "Azoximer Bromide",
+      "url": "/compounds/azoximer-bromide"
+    },
+    {
+      "name": "B7-33",
+      "url": "/compounds/b7-33"
+    },
+    {
+      "name": "Baclofen",
+      "url": "/compounds/baclofen"
+    },
+    {
+      "name": "BAM15A",
+      "url": "/compounds/bam15a"
+    },
+    {
+      "name": "Banaba Leaf Extract",
+      "url": "/compounds/banaba-leaf-extract"
+    },
+    {
+      "name": "Benfotiamine",
+      "url": "/compounds/benfotiamine"
+    },
+    {
+      "name": "Berberine",
+      "url": "/compounds/berberine"
+    },
+    {
+      "name": "Beta-Alanine",
+      "url": "/compounds/beta-alanine"
+    },
+    {
+      "name": "Beta-Caryophyllene",
+      "url": "/compounds/beta-caryophyllene"
+    },
+    {
+      "name": "Betamethasone + Gentamicin + Clotrimazole",
+      "url": "/compounds/betamethasone-gentamicin-clotrimazole"
+    },
+    {
+      "name": "Bilastine",
+      "url": "/compounds/bilastine"
+    },
+    {
+      "name": "Bilberry Forte",
+      "url": "/compounds/bilberry-forte"
+    },
+    {
+      "name": "Biotin",
+      "url": "/compounds/biotin"
+    },
+    {
+      "name": "Biotinoyl GHK",
+      "url": "/compounds/biotinoyl-ghk"
+    },
+    {
+      "name": "Black Hoof Mushroom",
+      "url": "/compounds/black-hoof-mushroom"
+    },
+    {
+      "name": "Bonomarlot",
+      "url": "/compounds/bonomarlot"
+    },
+    {
+      "name": "Bonothyrk",
+      "url": "/compounds/bonothyrk"
+    },
+    {
+      "name": "Boron",
+      "url": "/compounds/boron"
+    },
+    {
+      "name": "Boswellia",
+      "url": "/compounds/boswellia"
+    },
+    {
+      "name": "Botulinum Toxin",
+      "url": "/compounds/botulinum-toxin"
+    },
+    {
+      "name": "BPC-157 and TB-500 blend",
+      "url": "/compounds/bpc-157-and-tb-500-blend"
+    },
+    {
+      "name": "Brinzolamide",
+      "url": "/compounds/brinzolamide"
+    },
+    {
+      "name": "Bromelain",
+      "url": "/compounds/bromelain"
+    },
+    {
+      "name": "Bronchalamin",
+      "url": "/compounds/bronchalamin"
+    },
+    {
+      "name": "Broncho-Munal",
+      "url": "/compounds/broncho-munal"
+    },
+    {
+      "name": "Bupivacaine",
+      "url": "/compounds/bupivacaine"
+    },
+    {
+      "name": "Butyric Acid",
+      "url": "/compounds/butyric-acid"
+    },
+    {
+      "name": "Cagrilintide",
+      "url": "/compounds/cagrilintide"
+    },
+    {
+      "name": "Cagrisema",
+      "url": "/compounds/cagrisema"
+    },
+    {
+      "name": "Calcipotriol",
+      "url": "/compounds/calcipotriol"
+    },
+    {
+      "name": "Calcium Chloride",
+      "url": "/compounds/calcium-chloride"
+    },
+    {
+      "name": "Capromorelin",
+      "url": "/compounds/capromorelin"
+    },
+    {
+      "name": "Captopril",
+      "url": "/compounds/captopril"
+    },
+    {
+      "name": "Cardiogen",
+      "url": "/compounds/cardiogen"
+    },
+    {
+      "name": "Cariprazine",
+      "url": "/compounds/cariprazine"
+    },
+    {
+      "name": "Carnosic Acid",
+      "url": "/compounds/carnosic-acid"
+    },
+    {
+      "name": "Carnosine",
+      "url": "/compounds/carnosine"
+    },
+    {
+      "name": "CBL-514",
+      "url": "/compounds/cbl-514"
+    },
+    {
+      "name": "Cefotaxime",
+      "url": "/compounds/cefotaxime"
+    },
+    {
+      "name": "Cetirizine",
+      "url": "/compounds/cetirizine"
+    },
+    {
+      "name": "Chaga Mushroom",
+      "url": "/compounds/chaga-mushroom"
+    },
+    {
+      "name": "Chamomile",
+      "url": "/compounds/chamomile"
+    },
+    {
+      "name": "Charg'd",
+      "url": "/compounds/charg-d"
+    },
+    {
+      "name": "Chelohart",
+      "url": "/compounds/chelohart"
+    },
+    {
+      "name": "Chitomur",
+      "url": "/compounds/chitomur"
+    },
+    {
+      "name": "Chlorophyll",
+      "url": "/compounds/chlorophyll"
+    },
+    {
+      "name": "Chloropyramine",
+      "url": "/compounds/chloropyramine"
+    },
+    {
+      "name": "Chlorprothixene",
+      "url": "/compounds/chlorprothixene"
+    },
+    {
+      "name": "Chondroitin",
+      "url": "/compounds/chondroitin"
+    },
+    {
+      "name": "Chonluten",
+      "url": "/compounds/chonluten"
+    },
+    {
+      "name": "Chromium Picolinate",
+      "url": "/compounds/chromium-picolinate"
+    },
+    {
+      "name": "Chrysin",
+      "url": "/compounds/chrysin"
+    },
+    {
+      "name": "Ciclosporin",
+      "url": "/compounds/ciclosporin"
+    },
+    {
+      "name": "Cinnamon",
+      "url": "/compounds/cinnamon"
+    },
+    {
+      "name": "Cinnamon Extract",
+      "url": "/compounds/cinnamon-extract"
+    },
+    {
+      "name": "CinSulin",
+      "url": "/compounds/cinsulin"
+    },
+    {
+      "name": "Cistanche",
+      "url": "/compounds/cistanche"
+    },
+    {
+      "name": "Citramon P",
+      "url": "/compounds/citramon-p"
+    },
+    {
+      "name": "Citrulline",
+      "url": "/compounds/citrulline"
+    },
+    {
+      "name": "Citrus Bergamot",
+      "url": "/compounds/citrus-bergamot"
+    },
+    {
+      "name": "CJC-1295",
+      "url": "/compounds/cjc-1295"
+    },
+    {
+      "name": "CJC-1295 no DAC and Ipamorelin blend",
+      "url": "/compounds/cjc-1295-no-dac-and-ipamorelin-blend"
+    },
+    {
+      "name": "CL-316243",
+      "url": "/compounds/cl-316243"
+    },
+    {
+      "name": "CLA",
+      "url": "/compounds/cla"
+    },
+    {
+      "name": "Clemastine",
+      "url": "/compounds/clemastine"
+    },
+    {
+      "name": "Clobetasol propionate",
+      "url": "/compounds/clobetasol-propionate"
+    },
+    {
+      "name": "Clomipramine",
+      "url": "/compounds/clomipramine"
+    },
+    {
+      "name": "Colchicine",
+      "url": "/compounds/colchicine"
+    },
+    {
+      "name": "CoQ10",
+      "url": "/compounds/coq10"
+    },
+    {
+      "name": "Cordyceps",
+      "url": "/compounds/cordyceps"
+    },
+    {
+      "name": "Coriander",
+      "url": "/compounds/coriander"
+    },
+    {
+      "name": "Corvalol",
+      "url": "/compounds/corvalol"
+    },
+    {
+      "name": "Cranberry",
+      "url": "/compounds/cranberry"
+    },
+    {
+      "name": "Crystagen",
+      "url": "/compounds/crystagen"
+    },
+    {
+      "name": "Cyanamide",
+      "url": "/compounds/cyanamide"
+    },
+    {
+      "name": "Cyanidin",
+      "url": "/compounds/cyanidin"
+    },
+    {
+      "name": "Cyproterone Acetate",
+      "url": "/compounds/cyproterone-acetate"
+    },
+    {
+      "name": "Cytisine",
+      "url": "/compounds/cytisine"
+    },
+    {
+      "name": "D-Aspartic Acid",
+      "url": "/compounds/d-aspartic-acid"
+    },
+    {
+      "name": "D-Mannose",
+      "url": "/compounds/d-mannose"
+    },
+    {
+      "name": "D-Ribose",
+      "url": "/compounds/d-ribose"
+    },
+    {
+      "name": "DADA",
+      "url": "/compounds/dada"
+    },
+    {
+      "name": "Derinat",
+      "url": "/compounds/derinat"
+    },
+    {
+      "name": "Dermorphin",
+      "url": "/compounds/dermorphin"
+    },
+    {
+      "name": "Desloratadine",
+      "url": "/compounds/desloratadine"
+    },
+    {
+      "name": "Dexamethasone + Neomycin + Polymyxin B",
+      "url": "/compounds/dexamethasone-neomycin-polymyxin-b"
+    },
+    {
+      "name": "Dextrose",
+      "url": "/compounds/dextrose"
+    },
+    {
+      "name": "Diclofenac",
+      "url": "/compounds/diclofenac"
+    },
+    {
+      "name": "Dihydroberberine",
+      "url": "/compounds/dihydroberberine"
+    },
+    {
+      "name": "Dihydromyricetin",
+      "url": "/compounds/dihydromyricetin"
+    },
+    {
+      "name": "DIM",
+      "url": "/compounds/dim"
+    },
+    {
+      "name": "Diphtheria and Tetanus Toxoid (adsorbed)",
+      "url": "/compounds/diphtheria-and-tetanus-toxoid-adsorbed"
+    },
+    {
+      "name": "DMSO",
+      "url": "/compounds/dmso"
+    },
+    {
+      "name": "Dong Quai",
+      "url": "/compounds/dong-quai"
+    },
+    {
+      "name": "Dorzolamide",
+      "url": "/compounds/dorzolamide"
+    },
+    {
+      "name": "Doxazosin",
+      "url": "/compounds/doxazosin"
+    },
+    {
+      "name": "Dragon Fruit",
+      "url": "/compounds/dragon-fruit"
+    },
+    {
+      "name": "Drotaverine",
+      "url": "/compounds/drotaverine"
+    },
+    {
+      "name": "Dulaglutide",
+      "url": "/compounds/dulaglutide"
+    },
+    {
+      "name": "Dutasteride",
+      "url": "/compounds/dutasteride"
+    },
+    {
+      "name": "Ebastine",
+      "url": "/compounds/ebastine"
+    },
+    {
+      "name": "Ecdysterone",
+      "url": "/compounds/ecdysterone"
+    },
+    {
+      "name": "Echinacea",
+      "url": "/compounds/echinacea"
+    },
+    {
+      "name": "EGCG (Green Tea Extract)",
+      "url": "/compounds/egcg-green-tea-extract"
+    },
+    {
+      "name": "Elderberry",
+      "url": "/compounds/elderberry"
+    },
+    {
+      "name": "Eloralintide",
+      "url": "/compounds/eloralintide"
+    },
+    {
+      "name": "Eltrombopag",
+      "url": "/compounds/eltrombopag"
+    },
+    {
+      "name": "EMLA Cream",
+      "url": "/compounds/emla-cream"
+    },
+    {
+      "name": "Emodin",
+      "url": "/compounds/emodin"
+    },
+    {
+      "name": "Emoxypine",
+      "url": "/compounds/emoxypine"
+    },
+    {
+      "name": "Empagliflozin",
+      "url": "/compounds/empagliflozin"
+    },
+    {
+      "name": "Enclomiphene",
+      "url": "/compounds/enclomiphene"
+    },
+    {
+      "name": "Endoluten",
+      "url": "/compounds/endoluten"
+    },
+    {
+      "name": "Endoxifen",
+      "url": "/compounds/endoxifen"
+    },
+    {
+      "name": "Entecavir",
+      "url": "/compounds/entecavir"
+    },
+    {
+      "name": "Enzalutamide",
+      "url": "/compounds/enzalutamide"
+    },
+    {
+      "name": "EPA",
+      "url": "/compounds/epa"
+    },
+    {
+      "name": "Epicatechin",
+      "url": "/compounds/epicatechin"
+    },
+    {
+      "name": "Epiphamin",
+      "url": "/compounds/epiphamin"
+    },
+    {
+      "name": "Ergothioneine",
+      "url": "/compounds/ergothioneine"
+    },
+    {
+      "name": "Erythromycin",
+      "url": "/compounds/erythromycin"
+    },
+    {
+      "name": "Erythropoietin",
+      "url": "/compounds/erythropoietin"
+    },
+    {
+      "name": "Escitalopram",
+      "url": "/compounds/escitalopram"
+    },
+    {
+      "name": "Essential Phospholipids",
+      "url": "/compounds/essential-phospholipids"
+    },
+    {
+      "name": "Ethanol",
+      "url": "/compounds/ethanol"
+    },
+    {
+      "name": "Etoricoxib",
+      "url": "/compounds/etoricoxib"
+    },
+    {
+      "name": "Evening Primrose",
+      "url": "/compounds/evening-primrose"
+    },
+    {
+      "name": "Exomitin",
+      "url": "/compounds/exomitin"
+    },
+    {
+      "name": "Fadogia Agrestis",
+      "url": "/compounds/fadogia-agrestis"
+    },
+    {
+      "name": "Famciclovir",
+      "url": "/compounds/famciclovir"
+    },
+    {
+      "name": "Fenbendazole",
+      "url": "/compounds/fenbendazole"
+    },
+    {
+      "name": "Fenugreek",
+      "url": "/compounds/fenugreek"
+    },
+    {
+      "name": "Fish Oil",
+      "url": "/compounds/fish-oil"
+    },
+    {
+      "name": "Flecainide",
+      "url": "/compounds/flecainide"
+    },
+    {
+      "name": "Fluoxetine",
+      "url": "/compounds/fluoxetine"
+    },
+    {
+      "name": "Flupirtine",
+      "url": "/compounds/flupirtine"
+    },
+    {
+      "name": "Fluvoxamine",
+      "url": "/compounds/fluvoxamine"
+    },
+    {
+      "name": "Follistatin 344",
+      "url": "/compounds/follistatin-344"
+    },
+    {
+      "name": "Fosfogliv",
+      "url": "/compounds/fosfogliv"
+    },
+    {
+      "name": "Framycetin + Gramicidin + Dexamethasone",
+      "url": "/compounds/framycetin-gramicidin-dexamethasone"
+    },
+    {
+      "name": "Fucoxanthin",
+      "url": "/compounds/fucoxanthin"
+    },
+    {
+      "name": "GABA",
+      "url": "/compounds/gaba"
+    },
+    {
+      "name": "Gabapentin",
+      "url": "/compounds/gabapentin"
+    },
+    {
+      "name": "Gamma-Tocopherol",
+      "url": "/compounds/gamma-tocopherol"
+    },
+    {
+      "name": "Garlic Extract",
+      "url": "/compounds/garlic-extract"
+    },
+    {
+      "name": "Genferon",
+      "url": "/compounds/genferon"
+    },
+    {
+      "name": "Gepatamin",
+      "url": "/compounds/gepatamin"
+    },
+    {
+      "name": "GHRP-2",
+      "url": "/compounds/ghrp-2"
+    },
+    {
+      "name": "GHRP-6",
+      "url": "/compounds/ghrp-6"
+    },
+    {
+      "name": "Ginger",
+      "url": "/compounds/ginger"
+    },
+    {
+      "name": "Glandokort",
+      "url": "/compounds/glandokort"
+    },
+    {
+      "name": "Glucosamine",
+      "url": "/compounds/glucosamine"
+    },
+    {
+      "name": "Glucosaminylmuramyl Dipeptide",
+      "url": "/compounds/glucosaminylmuramyl-dipeptide"
+    },
+    {
+      "name": "Glucose (Hypertonic Injection)",
+      "url": "/compounds/glucose-hypertonic-injection"
+    },
+    {
+      "name": "Glutamine",
+      "url": "/compounds/glutamine"
+    },
+    {
+      "name": "Glutathione",
+      "url": "/compounds/glutathione"
+    },
+    {
+      "name": "Glycerol",
+      "url": "/compounds/glycerol"
+    },
+    {
+      "name": "Gonadorelin",
+      "url": "/compounds/gonadorelin"
+    },
+    {
+      "name": "Gotratix",
+      "url": "/compounds/gotratix"
+    },
+    {
+      "name": "GPL Femme",
+      "url": "/compounds/gpl-femme"
+    },
+    {
+      "name": "GPL Man",
+      "url": "/compounds/gpl-man"
+    },
+    {
+      "name": "Grape Seed Extract",
+      "url": "/compounds/grape-seed-extract"
+    },
+    {
+      "name": "Grippferon",
+      "url": "/compounds/grippferon"
+    },
+    {
+      "name": "GSK-2881078",
+      "url": "/compounds/gsk-2881078"
+    },
+    {
+      "name": "GW-0742",
+      "url": "/compounds/gw-0742"
+    },
+    {
+      "name": "Gymnema Sylvestre",
+      "url": "/compounds/gymnema-sylvestre"
+    },
+    {
+      "name": "HCG",
+      "url": "/compounds/hcg"
+    },
+    {
+      "name": "HDAP2",
+      "url": "/compounds/hdap2"
+    },
+    {
+      "name": "Hepa-Health",
+      "url": "/compounds/hepa-health"
+    },
+    {
+      "name": "Hesperidin",
+      "url": "/compounds/hesperidin"
+    },
+    {
+      "name": "Hexarelin",
+      "url": "/compounds/hexarelin"
+    },
+    {
+      "name": "HGH",
+      "url": "/compounds/hgh"
+    },
+    {
+      "name": "HGH Fragment 176-191",
+      "url": "/compounds/hgh-fragment-176-191"
+    },
+    {
+      "name": "HMB",
+      "url": "/compounds/hmb"
+    },
+    {
+      "name": "HMG",
+      "url": "/compounds/hmg"
+    },
+    {
+      "name": "Hondramin",
+      "url": "/compounds/hondramin"
+    },
+    {
+      "name": "Honokiol",
+      "url": "/compounds/honokiol"
+    },
+    {
+      "name": "Horny Goat Weed (Epimedium)",
+      "url": "/compounds/horny-goat-weed-epimedium"
+    },
+    {
+      "name": "HSN Blend",
+      "url": "/compounds/hsn-blend"
+    },
+    {
+      "name": "Humanin",
+      "url": "/compounds/humanin"
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "url": "/compounds/hyaluronic-acid"
+    },
+    {
+      "name": "Hyaluronidase",
+      "url": "/compounds/hyaluronidase"
+    },
+    {
+      "name": "Hydrocortisone (Topical)",
+      "url": "/compounds/hydrocortisone-topical"
+    },
+    {
+      "name": "Hydroxyprogesterone Caproate",
+      "url": "/compounds/hydroxyprogesterone-caproate"
+    },
+    {
+      "name": "Hypoxen",
+      "url": "/compounds/hypoxen"
+    },
+    {
+      "name": "Idebenone",
+      "url": "/compounds/idebenone"
+    },
+    {
+      "name": "IGF-1 DES",
+      "url": "/compounds/igf-1-des"
+    },
+    {
+      "name": "IGF-1 LR3",
+      "url": "/compounds/igf-1-lr3"
+    },
+    {
+      "name": "Imudon",
+      "url": "/compounds/imudon"
+    },
+    {
+      "name": "Imunofan",
+      "url": "/compounds/imunofan"
+    },
+    {
+      "name": "Indolepropionamide",
+      "url": "/compounds/indolepropionamide"
+    },
+    {
+      "name": "Inosine",
+      "url": "/compounds/inosine"
+    },
+    {
+      "name": "Inosine pranobex",
+      "url": "/compounds/inosine-pranobex"
+    },
+    {
+      "name": "Insulin Detemir",
+      "url": "/compounds/insulin-detemir"
+    },
+    {
+      "name": "Interferon alfa-2b",
+      "url": "/compounds/interferon-alfa-2b"
+    },
+    {
+      "name": "Interferon Alfa-2b + Diphenhydramine",
+      "url": "/compounds/interferon-alfa-2b-diphenhydramine"
+    },
+    {
+      "name": "Interferon Gamma",
+      "url": "/compounds/interferon-gamma"
+    },
+    {
+      "name": "IP6 (Inositol Hexaphosphate)",
+      "url": "/compounds/ip6-inositol-hexaphosphate"
+    },
+    {
+      "name": "Ipamorelin",
+      "url": "/compounds/ipamorelin"
+    },
+    {
+      "name": "Iron",
+      "url": "/compounds/iron"
+    },
+    {
+      "name": "Iron Bisglycinate",
+      "url": "/compounds/iron-bisglycinate"
+    },
+    {
+      "name": "Isoliquiritigenin",
+      "url": "/compounds/isoliquiritigenin"
+    },
+    {
+      "name": "Isotretinoin",
+      "url": "/compounds/isotretinoin"
+    },
+    {
+      "name": "Itopride",
+      "url": "/compounds/itopride"
+    },
+    {
+      "name": "Itraconazole",
+      "url": "/compounds/itraconazole"
+    },
+    {
+      "name": "Ivermectin",
+      "url": "/compounds/ivermectin"
+    },
+    {
+      "name": "Kava",
+      "url": "/compounds/kava"
+    },
+    {
+      "name": "Kisspeptin",
+      "url": "/compounds/kisspeptin"
+    },
+    {
+      "name": "Koramin",
+      "url": "/compounds/koramin"
+    },
+    {
+      "name": "KY-19382",
+      "url": "/compounds/ky-19382"
+    },
+    {
+      "name": "L-Histidine",
+      "url": "/compounds/l-histidine"
+    },
+    {
+      "name": "L-Methylfolate",
+      "url": "/compounds/l-methylfolate"
+    },
+    {
+      "name": "L-Threonine",
+      "url": "/compounds/l-threonine"
+    },
+    {
+      "name": "Lactoferrin",
+      "url": "/compounds/lactoferrin"
+    },
+    {
+      "name": "Larazotide",
+      "url": "/compounds/larazotide"
+    },
+    {
+      "name": "Lenalidomide",
+      "url": "/compounds/lenalidomide"
+    },
+    {
+      "name": "Lenvatinib",
+      "url": "/compounds/lenvatinib"
+    },
+    {
+      "name": "Leucine",
+      "url": "/compounds/leucine"
+    },
+    {
+      "name": "Levocarnitine",
+      "url": "/compounds/levocarnitine"
+    },
+    {
+      "name": "Levocetirizine",
+      "url": "/compounds/levocetirizine"
+    },
+    {
+      "name": "Levocetirizine + Montelukast",
+      "url": "/compounds/levocetirizine-montelukast"
+    },
+    {
+      "name": "LGD-2226",
+      "url": "/compounds/lgd-2226"
+    },
+    {
+      "name": "LGD-4033",
+      "url": "/compounds/lgd-4033"
+    },
+    {
+      "name": "Libidon",
+      "url": "/compounds/libidon"
+    },
+    {
+      "name": "Lidocaine 5% Medicated Plaster",
+      "url": "/compounds/lidocaine-5-medicated-plaster"
+    },
+    {
+      "name": "Lipo-C XL",
+      "url": "/compounds/lipo-c-xl"
+    },
+    {
+      "name": "Liposomal Vitamin C",
+      "url": "/compounds/liposomal-vitamin-c"
+    },
+    {
+      "name": "Liraglutide",
+      "url": "/compounds/liraglutide"
+    },
+    {
+      "name": "Lithium Carbonate",
+      "url": "/compounds/lithium-carbonate"
+    },
+    {
+      "name": "Lithium Orotate",
+      "url": "/compounds/lithium-orotate"
+    },
+    {
+      "name": "Livagen",
+      "url": "/compounds/livagen"
+    },
+    {
+      "name": "Loratadine",
+      "url": "/compounds/loratadine"
+    },
+    {
+      "name": "Lovelas Forte",
+      "url": "/compounds/lovelas-forte"
+    },
+    {
+      "name": "Lutein",
+      "url": "/compounds/lutein"
+    },
+    {
+      "name": "Lycopene",
+      "url": "/compounds/lycopene"
+    },
+    {
+      "name": "Lysine",
+      "url": "/compounds/lysine"
+    },
+    {
+      "name": "Maca",
+      "url": "/compounds/maca"
+    },
+    {
+      "name": "Magnesium Acetate",
+      "url": "/compounds/magnesium-acetate"
+    },
+    {
+      "name": "Magnesium Chloride",
+      "url": "/compounds/magnesium-chloride"
+    },
+    {
+      "name": "Magnesium Citrate",
+      "url": "/compounds/magnesium-citrate"
+    },
+    {
+      "name": "Magnesium Glycerophosphate",
+      "url": "/compounds/magnesium-glycerophosphate"
+    },
+    {
+      "name": "Magnesium Glycinate",
+      "url": "/compounds/magnesium-glycinate"
+    },
+    {
+      "name": "Magnesium Malate",
+      "url": "/compounds/magnesium-malate"
+    },
+    {
+      "name": "Magnesium Orotate",
+      "url": "/compounds/magnesium-orotate"
+    },
+    {
+      "name": "Magnesium Oxide",
+      "url": "/compounds/magnesium-oxide"
+    },
+    {
+      "name": "Magnesium Pidolate",
+      "url": "/compounds/magnesium-pidolate"
+    },
+    {
+      "name": "Magnesium Sulfate",
+      "url": "/compounds/magnesium-sulfate"
+    },
+    {
+      "name": "Magnesium Taurate",
+      "url": "/compounds/magnesium-taurate"
+    },
+    {
+      "name": "Magnolia Bark",
+      "url": "/compounds/magnolia-bark"
+    },
+    {
+      "name": "Maitake",
+      "url": "/compounds/maitake"
+    },
+    {
+      "name": "Maltodextrin",
+      "url": "/compounds/maltodextrin"
+    },
+    {
+      "name": "Matrine",
+      "url": "/compounds/matrine"
+    },
+    {
+      "name": "Matrixyl",
+      "url": "/compounds/matrixyl"
+    },
+    {
+      "name": "Mazdutide",
+      "url": "/compounds/mazdutide"
+    },
+    {
+      "name": "Meglumine acridonacetate",
+      "url": "/compounds/meglumine-acridonacetate"
+    },
+    {
+      "name": "Melatonin",
+      "url": "/compounds/melatonin"
+    },
+    {
+      "name": "Menaquinone-7",
+      "url": "/compounds/menaquinone-7"
+    },
+    {
+      "name": "Metadoxine",
+      "url": "/compounds/metadoxine"
+    },
+    {
+      "name": "Metamizole",
+      "url": "/compounds/metamizole"
+    },
+    {
+      "name": "Methylprednisolone aceponate",
+      "url": "/compounds/methylprednisolone-aceponate"
+    },
+    {
+      "name": "Methyluracil",
+      "url": "/compounds/methyluracil"
+    },
+    {
+      "name": "MGF",
+      "url": "/compounds/mgf"
+    },
+    {
+      "name": "MID-35",
+      "url": "/compounds/mid-35"
+    },
+    {
+      "name": "Midecamycin",
+      "url": "/compounds/midecamycin"
+    },
+    {
+      "name": "Milk Thistle",
+      "url": "/compounds/milk-thistle"
+    },
+    {
+      "name": "Mirabegron",
+      "url": "/compounds/mirabegron"
+    },
+    {
+      "name": "Mirodenafil",
+      "url": "/compounds/mirodenafil"
+    },
+    {
+      "name": "Mitochonic Acid 5",
+      "url": "/compounds/mitochonic-acid-5"
+    },
+    {
+      "name": "MitoQ",
+      "url": "/compounds/mitoq"
+    },
+    {
+      "name": "MitoVitan",
+      "url": "/compounds/mitovitan"
+    },
+    {
+      "name": "MitoVitan Active",
+      "url": "/compounds/mitovitan-active"
+    },
+    {
+      "name": "MK-777",
+      "url": "/compounds/mk-777"
+    },
+    {
+      "name": "MKP",
+      "url": "/compounds/mkp"
+    },
+    {
+      "name": "Modified GRF 1-29",
+      "url": "/compounds/modified-grf-1-29"
+    },
+    {
+      "name": "Molybdenum",
+      "url": "/compounds/molybdenum"
+    },
+    {
+      "name": "Monolaurin",
+      "url": "/compounds/monolaurin"
+    },
+    {
+      "name": "Moringa",
+      "url": "/compounds/moringa"
+    },
+    {
+      "name": "MSM",
+      "url": "/compounds/msm"
+    },
+    {
+      "name": "MT-1",
+      "url": "/compounds/mt-1"
+    },
+    {
+      "name": "Mucuna Pruriens",
+      "url": "/compounds/mucuna-pruriens"
+    },
+    {
+      "name": "Mullein",
+      "url": "/compounds/mullein"
+    },
+    {
+      "name": "Myrrh",
+      "url": "/compounds/myrrh"
+    },
+    {
+      "name": "N-Acetyl Glucosamine",
+      "url": "/compounds/n-acetyl-glucosamine"
+    },
+    {
+      "name": "NA-R-ALA",
+      "url": "/compounds/na-r-ala"
+    },
+    {
+      "name": "NAC",
+      "url": "/compounds/nac"
+    },
+    {
+      "name": "NACET",
+      "url": "/compounds/nacet"
+    },
+    {
+      "name": "Naloxone",
+      "url": "/compounds/naloxone"
+    },
+    {
+      "name": "Nattokinase",
+      "url": "/compounds/nattokinase"
+    },
+    {
+      "name": "Nemifitide",
+      "url": "/compounds/nemifitide"
+    },
+    {
+      "name": "Neurobion",
+      "url": "/compounds/neurobion"
+    },
+    {
+      "name": "Nigella Sativa",
+      "url": "/compounds/nigella-sativa"
+    },
+    {
+      "name": "Nimesulide",
+      "url": "/compounds/nimesulide"
+    },
+    {
+      "name": "Nitroxoline",
+      "url": "/compounds/nitroxoline"
+    },
+    {
+      "name": "NMN",
+      "url": "/compounds/nmn"
+    },
+    {
+      "name": "NMNH",
+      "url": "/compounds/nmnh"
+    },
+    {
+      "name": "Noctira",
+      "url": "/compounds/noctira"
+    },
+    {
+      "name": "Norfloxacin",
+      "url": "/compounds/norfloxacin"
+    },
+    {
+      "name": "Nortadalafil",
+      "url": "/compounds/nortadalafil"
+    },
+    {
+      "name": "Nortriptyline",
+      "url": "/compounds/nortriptyline"
+    },
+    {
+      "name": "NR",
+      "url": "/compounds/nr"
+    },
+    {
+      "name": "Nystatin",
+      "url": "/compounds/nystatin"
+    },
+    {
+      "name": "Oleamide",
+      "url": "/compounds/oleamide"
+    },
+    {
+      "name": "Oleoylethanolamide",
+      "url": "/compounds/oleoylethanolamide"
+    },
+    {
+      "name": "Olopatadine",
+      "url": "/compounds/olopatadine"
+    },
+    {
+      "name": "Ophtalamin",
+      "url": "/compounds/ophtalamin"
+    },
+    {
+      "name": "Orforglipron",
+      "url": "/compounds/orforglipron"
+    },
+    {
+      "name": "Ornithine",
+      "url": "/compounds/ornithine"
+    },
+    {
+      "name": "Ostarine",
+      "url": "/compounds/ostarine"
+    },
+    {
+      "name": "OTR-AC",
+      "url": "/compounds/otr-ac"
+    },
+    {
+      "name": "Ovagen",
+      "url": "/compounds/ovagen"
+    },
+    {
+      "name": "Ovariamin",
+      "url": "/compounds/ovariamin"
+    },
+    {
+      "name": "Ox Bile",
+      "url": "/compounds/ox-bile"
+    },
+    {
+      "name": "Oxaliplatin",
+      "url": "/compounds/oxaliplatin"
+    },
+    {
+      "name": "Oxytocin",
+      "url": "/compounds/oxytocin"
+    },
+    {
+      "name": "Paclitaxel",
+      "url": "/compounds/paclitaxel"
+    },
+    {
+      "name": "Palbociclib",
+      "url": "/compounds/palbociclib"
+    },
+    {
+      "name": "Palmitoylethanolamide",
+      "url": "/compounds/palmitoylethanolamide"
+    },
+    {
+      "name": "Pancramin",
+      "url": "/compounds/pancramin"
+    },
+    {
+      "name": "Pancreatin",
+      "url": "/compounds/pancreatin"
+    },
+    {
+      "name": "Pantothenic Acid",
+      "url": "/compounds/pantothenic-acid"
+    },
+    {
+      "name": "Papaverine",
+      "url": "/compounds/papaverine"
+    },
+    {
+      "name": "Paroxetine",
+      "url": "/compounds/paroxetine"
+    },
+    {
+      "name": "Passionflower",
+      "url": "/compounds/passionflower"
+    },
+    {
+      "name": "PEEL'd",
+      "url": "/compounds/peel-d"
+    },
+    {
+      "name": "PEG-400",
+      "url": "/compounds/peg-400"
+    },
+    {
+      "name": "PEG-MGF",
+      "url": "/compounds/peg-mgf"
+    },
+    {
+      "name": "Pentalgin",
+      "url": "/compounds/pentalgin"
+    },
+    {
+      "name": "Pentalgin Neo",
+      "url": "/compounds/pentalgin-neo"
+    },
+    {
+      "name": "Peptide Complex Pro 01",
+      "url": "/compounds/peptide-complex-pro-01"
+    },
+    {
+      "name": "Peptide Complex Pro 03",
+      "url": "/compounds/peptide-complex-pro-03"
+    },
+    {
+      "name": "Peptide Complex Pro 04",
+      "url": "/compounds/peptide-complex-pro-04"
+    },
+    {
+      "name": "Peptide Complex Pro 05",
+      "url": "/compounds/peptide-complex-pro-05"
+    },
+    {
+      "name": "Peptide Complex Pro 06",
+      "url": "/compounds/peptide-complex-pro-06"
+    },
+    {
+      "name": "Peptide Complex Pro 07",
+      "url": "/compounds/peptide-complex-pro-07"
+    },
+    {
+      "name": "Peptide Complex Pro 08",
+      "url": "/compounds/peptide-complex-pro-08"
+    },
+    {
+      "name": "Peptide Complex Pro 09",
+      "url": "/compounds/peptide-complex-pro-09"
+    },
+    {
+      "name": "Peptide Complex Pro 10",
+      "url": "/compounds/peptide-complex-pro-10"
+    },
+    {
+      "name": "Peptide Complex Pro 11",
+      "url": "/compounds/peptide-complex-pro-11"
+    },
+    {
+      "name": "Peptide Complex Pro 12",
+      "url": "/compounds/peptide-complex-pro-12"
+    },
+    {
+      "name": "Peptide Complex Pro 13",
+      "url": "/compounds/peptide-complex-pro-13"
+    },
+    {
+      "name": "Peptide Complex Pro 14",
+      "url": "/compounds/peptide-complex-pro-14"
+    },
+    {
+      "name": "Phenylephrine",
+      "url": "/compounds/phenylephrine"
+    },
+    {
+      "name": "Phenylethylamine",
+      "url": "/compounds/phenylethylamine"
+    },
+    {
+      "name": "Phoenix Blend",
+      "url": "/compounds/phoenix-blend"
+    },
+    {
+      "name": "Phoenixin-20",
+      "url": "/compounds/phoenixin-20"
+    },
+    {
+      "name": "Pielotax",
+      "url": "/compounds/pielotax"
+    },
+    {
+      "name": "Piperine",
+      "url": "/compounds/piperine"
+    },
+    {
+      "name": "Pipofezine",
+      "url": "/compounds/pipofezine"
+    },
+    {
+      "name": "Pirlindole",
+      "url": "/compounds/pirlindole"
+    },
+    {
+      "name": "Piroxicam",
+      "url": "/compounds/piroxicam"
+    },
+    {
+      "name": "PNC-27",
+      "url": "/compounds/pnc-27"
+    },
+    {
+      "name": "Polyethylene Glycol 400 + Propylene Glycol",
+      "url": "/compounds/polyethylene-glycol-400-propylene-glycol"
+    },
+    {
+      "name": "Pomegranate Extract",
+      "url": "/compounds/pomegranate-extract"
+    },
+    {
+      "name": "Poria Mushroom",
+      "url": "/compounds/poria-mushroom"
+    },
+    {
+      "name": "Potassium Chloride",
+      "url": "/compounds/potassium-chloride"
+    },
+    {
+      "name": "Potassium Iodide",
+      "url": "/compounds/potassium-iodide"
+    },
+    {
+      "name": "Procaine",
+      "url": "/compounds/procaine"
+    },
+    {
+      "name": "Propofol",
+      "url": "/compounds/propofol"
+    },
+    {
+      "name": "Proroxan",
+      "url": "/compounds/proroxan"
+    },
+    {
+      "name": "Prostalamin",
+      "url": "/compounds/prostalamin"
+    },
+    {
+      "name": "Prostatilen",
+      "url": "/compounds/prostatilen"
+    },
+    {
+      "name": "Proxymetacaine",
+      "url": "/compounds/proxymetacaine"
+    },
+    {
+      "name": "Prucalopride",
+      "url": "/compounds/prucalopride"
+    },
+    {
+      "name": "PT-141",
+      "url": "/compounds/pt-141"
+    },
+    {
+      "name": "Pumptira",
+      "url": "/compounds/pumptira"
+    },
+    {
+      "name": "Pygeum",
+      "url": "/compounds/pygeum"
+    },
+    {
+      "name": "Pyridoxal-5-Phosphate",
+      "url": "/compounds/pyridoxal-5-phosphate"
+    },
+    {
+      "name": "Quercetin",
+      "url": "/compounds/quercetin"
+    },
+    {
+      "name": "Quifenadine",
+      "url": "/compounds/quifenadine"
+    },
+    {
+      "name": "R-Alpha Lipoic Acid",
+      "url": "/compounds/r-alpha-lipoic-acid"
+    },
+    {
+      "name": "R-Alpha Lipoic Acid with Biotin",
+      "url": "/compounds/r-alpha-lipoic-acid-with-biotin"
+    },
+    {
+      "name": "RAD-150",
+      "url": "/compounds/rad-150"
+    },
+    {
+      "name": "Rapamycin",
+      "url": "/compounds/rapamycin"
+    },
+    {
+      "name": "Red Yeast Rice",
+      "url": "/compounds/red-yeast-rice"
+    },
+    {
+      "name": "Reishi",
+      "url": "/compounds/reishi"
+    },
+    {
+      "name": "Renisamin",
+      "url": "/compounds/renisamin"
+    },
+    {
+      "name": "Resveratrol",
+      "url": "/compounds/resveratrol"
+    },
+    {
+      "name": "Retinalamin",
+      "url": "/compounds/retinalamin"
+    },
+    {
+      "name": "Retinol",
+      "url": "/compounds/retinol"
+    },
+    {
+      "name": "Revilab Anti-A.G.E.",
+      "url": "/compounds/revilab-anti-a-g-e"
+    },
+    {
+      "name": "Revilab SL 01",
+      "url": "/compounds/revilab-sl-01"
+    },
+    {
+      "name": "Revilab SL 03",
+      "url": "/compounds/revilab-sl-03"
+    },
+    {
+      "name": "Revilab SL 04",
+      "url": "/compounds/revilab-sl-04"
+    },
+    {
+      "name": "Revilab SL 05",
+      "url": "/compounds/revilab-sl-05"
+    },
+    {
+      "name": "Revilab SL 06",
+      "url": "/compounds/revilab-sl-06"
+    },
+    {
+      "name": "Revilab SL 07",
+      "url": "/compounds/revilab-sl-07"
+    },
+    {
+      "name": "Revilab SL 08",
+      "url": "/compounds/revilab-sl-08"
+    },
+    {
+      "name": "Revilab SL 09",
+      "url": "/compounds/revilab-sl-09"
+    },
+    {
+      "name": "Revilab SL 10",
+      "url": "/compounds/revilab-sl-10"
+    },
+    {
+      "name": "Rhodiola Crenulata",
+      "url": "/compounds/rhodiola-crenulata"
+    },
+    {
+      "name": "Riamilovir",
+      "url": "/compounds/riamilovir"
+    },
+    {
+      "name": "Ribavirin",
+      "url": "/compounds/ribavirin"
+    },
+    {
+      "name": "Rilmenidine",
+      "url": "/compounds/rilmenidine"
+    },
+    {
+      "name": "Rimantadine",
+      "url": "/compounds/rimantadine"
+    },
+    {
+      "name": "Risperidone",
+      "url": "/compounds/risperidone"
+    },
+    {
+      "name": "Ropivacaine",
+      "url": "/compounds/ropivacaine"
+    },
+    {
+      "name": "Roxadustat",
+      "url": "/compounds/roxadustat"
+    },
+    {
+      "name": "S-23",
+      "url": "/compounds/s-23"
+    },
+    {
+      "name": "S-Acetyl Glutathione",
+      "url": "/compounds/s-acetyl-glutathione"
+    },
+    {
+      "name": "S-Phenylacetyl Glutathione",
+      "url": "/compounds/s-phenylacetyl-glutathione"
+    },
+    {
+      "name": "Saccharomyces Boulardii",
+      "url": "/compounds/saccharomyces-boulardii"
+    },
+    {
+      "name": "Saffron",
+      "url": "/compounds/saffron"
+    },
+    {
+      "name": "Salidrosol",
+      "url": "/compounds/salidrosol"
+    },
+    {
+      "name": "Samprost",
+      "url": "/compounds/samprost"
+    },
+    {
+      "name": "Sceletium Tortuosum",
+      "url": "/compounds/sceletium-tortuosum"
+    },
+    {
+      "name": "Scutellaria",
+      "url": "/compounds/scutellaria"
+    },
+    {
+      "name": "Sea Moss",
+      "url": "/compounds/sea-moss"
+    },
+    {
+      "name": "Selenium",
+      "url": "/compounds/selenium"
+    },
+    {
+      "name": "Semaglutide",
+      "url": "/compounds/semaglutide"
+    },
+    {
+      "name": "Sermorelin",
+      "url": "/compounds/sermorelin"
+    },
+    {
+      "name": "Sertraline",
+      "url": "/compounds/sertraline"
+    },
+    {
+      "name": "Shiitake",
+      "url": "/compounds/shiitake"
+    },
+    {
+      "name": "Shilajit",
+      "url": "/compounds/shilajit"
+    },
+    {
+      "name": "Sibutramine",
+      "url": "/compounds/sibutramine"
+    },
+    {
+      "name": "Sigumir",
+      "url": "/compounds/sigumir"
+    },
+    {
+      "name": "Sildenafil",
+      "url": "/compounds/sildenafil"
+    },
+    {
+      "name": "SkQ1",
+      "url": "/compounds/skq1"
+    },
+    {
+      "name": "SM-04554",
+      "url": "/compounds/sm-04554"
+    },
+    {
+      "name": "Sobetirome",
+      "url": "/compounds/sobetirome"
+    },
+    {
+      "name": "Sodium Bicarbonate",
+      "url": "/compounds/sodium-bicarbonate"
+    },
+    {
+      "name": "Sodium Thiosulfate",
+      "url": "/compounds/sodium-thiosulfate"
+    },
+    {
+      "name": "Sorafenib",
+      "url": "/compounds/sorafenib"
+    },
+    {
+      "name": "Spermstrong",
+      "url": "/compounds/spermstrong"
+    },
+    {
+      "name": "SR-9009",
+      "url": "/compounds/sr-9009"
+    },
+    {
+      "name": "SR-9011",
+      "url": "/compounds/sr-9011"
+    },
+    {
+      "name": "SS-31",
+      "url": "/compounds/ss-31"
+    },
+    {
+      "name": "Stamakort",
+      "url": "/compounds/stamakort"
+    },
+    {
+      "name": "Staphylococcal Toxoid",
+      "url": "/compounds/staphylococcal-toxoid"
+    },
+    {
+      "name": "Strontium Citrate",
+      "url": "/compounds/strontium-citrate"
+    },
+    {
+      "name": "Sucrosomial Magnesium",
+      "url": "/compounds/sucrosomial-magnesium"
+    },
+    {
+      "name": "Sulfacetamide",
+      "url": "/compounds/sulfacetamide"
+    },
+    {
+      "name": "Sulforaphane",
+      "url": "/compounds/sulforaphane"
+    },
+    {
+      "name": "Sulodexide",
+      "url": "/compounds/sulodexide"
+    },
+    {
+      "name": "Sulpiride",
+      "url": "/compounds/sulpiride"
+    },
+    {
+      "name": "Sunitinib",
+      "url": "/compounds/sunitinib"
+    },
+    {
+      "name": "Superoxide Dismutase",
+      "url": "/compounds/superoxide-dismutase"
+    },
+    {
+      "name": "Suprefort",
+      "url": "/compounds/suprefort"
+    },
+    {
+      "name": "Suprenamin",
+      "url": "/compounds/suprenamin"
+    },
+    {
+      "name": "Svetinorm",
+      "url": "/compounds/svetinorm"
+    },
+    {
+      "name": "T2",
+      "url": "/compounds/t2"
+    },
+    {
+      "name": "TAC (TERT activator compound)",
+      "url": "/compounds/tac-tert-activator-compound"
+    },
+    {
+      "name": "Tamoxifen",
+      "url": "/compounds/tamoxifen"
+    },
+    {
+      "name": "Tart Cherry Extract",
+      "url": "/compounds/tart-cherry-extract"
+    },
+    {
+      "name": "Taxorest",
+      "url": "/compounds/taxorest"
+    },
+    {
+      "name": "TB-500",
+      "url": "/compounds/tb-500"
+    },
+    {
+      "name": "TB-500 Fragment 17-23",
+      "url": "/compounds/tb-500-fragment-17-23"
+    },
+    {
+      "name": "Tenofovir Disoproxil Fumarate",
+      "url": "/compounds/tenofovir-disoproxil-fumarate"
+    },
+    {
+      "name": "Tenofovir Disoproxil Fumarate + Emtricitabine + Efavirenz",
+      "url": "/compounds/tenofovir-disoproxil-fumarate-emtricitabine-efavirenz"
+    },
+    {
+      "name": "Tenoten",
+      "url": "/compounds/tenoten"
+    },
+    {
+      "name": "Teoritin",
+      "url": "/compounds/teoritin"
+    },
+    {
+      "name": "Tesamorelin",
+      "url": "/compounds/tesamorelin"
+    },
+    {
+      "name": "Testalamin",
+      "url": "/compounds/testalamin"
+    },
+    {
+      "name": "Testogenon",
+      "url": "/compounds/testogenon"
+    },
+    {
+      "name": "Testoluten",
+      "url": "/compounds/testoluten"
+    },
+    {
+      "name": "Tetrahydromagnolol",
+      "url": "/compounds/tetrahydromagnolol"
+    },
+    {
+      "name": "Tetrahydropalmatine",
+      "url": "/compounds/tetrahydropalmatine"
+    },
+    {
+      "name": "Theobromine",
+      "url": "/compounds/theobromine"
+    },
+    {
+      "name": "Thymalin",
+      "url": "/compounds/thymalin"
+    },
+    {
+      "name": "Thymosin Alpha-1",
+      "url": "/compounds/thymosin-alpha-1"
+    },
+    {
+      "name": "Thymulin",
+      "url": "/compounds/thymulin"
+    },
+    {
+      "name": "Thyreogen",
+      "url": "/compounds/thyreogen"
+    },
+    {
+      "name": "Tiapride",
+      "url": "/compounds/tiapride"
+    },
+    {
+      "name": "Tiger Milk Mushroom",
+      "url": "/compounds/tiger-milk-mushroom"
+    },
+    {
+      "name": "Tilorone",
+      "url": "/compounds/tilorone"
+    },
+    {
+      "name": "Timolol",
+      "url": "/compounds/timolol"
+    },
+    {
+      "name": "Timusamin",
+      "url": "/compounds/timusamin"
+    },
+    {
+      "name": "Tiramin",
+      "url": "/compounds/tiramin"
+    },
+    {
+      "name": "TMG",
+      "url": "/compounds/tmg"
+    },
+    {
+      "name": "TND-1128",
+      "url": "/compounds/tnd-1128"
+    },
+    {
+      "name": "Tobramycin",
+      "url": "/compounds/tobramycin"
+    },
+    {
+      "name": "Tobramycin + Dexamethasone",
+      "url": "/compounds/tobramycin-dexamethasone"
+    },
+    {
+      "name": "Tolperisone",
+      "url": "/compounds/tolperisone"
+    },
+    {
+      "name": "Tongkat Ali",
+      "url": "/compounds/tongkat-ali"
+    },
+    {
+      "name": "Topilutamide",
+      "url": "/compounds/topilutamide"
+    },
+    {
+      "name": "Toremifene",
+      "url": "/compounds/toremifene"
+    },
+    {
+      "name": "TP-508",
+      "url": "/compounds/tp-508"
+    },
+    {
+      "name": "Tranylcypromine",
+      "url": "/compounds/tranylcypromine"
+    },
+    {
+      "name": "Travoprost",
+      "url": "/compounds/travoprost"
+    },
+    {
+      "name": "Trazodone",
+      "url": "/compounds/trazodone"
+    },
+    {
+      "name": "Trehalose + Sodium Hyaluronate",
+      "url": "/compounds/trehalose-sodium-hyaluronate"
+    },
+    {
+      "name": "Trekrezan",
+      "url": "/compounds/trekrezan"
+    },
+    {
+      "name": "Tributyrin",
+      "url": "/compounds/tributyrin"
+    },
+    {
+      "name": "Trigonelline",
+      "url": "/compounds/trigonelline"
+    },
+    {
+      "name": "Trimebutine",
+      "url": "/compounds/trimebutine"
+    },
+    {
+      "name": "Trimetazidine",
+      "url": "/compounds/trimetazidine"
+    },
+    {
+      "name": "Tryptophan",
+      "url": "/compounds/tryptophan"
+    },
+    {
+      "name": "TUDCA",
+      "url": "/compounds/tudca"
+    },
+    {
+      "name": "Turkesterone",
+      "url": "/compounds/turkesterone"
+    },
+    {
+      "name": "Turkey Tail Mushroom",
+      "url": "/compounds/turkey-tail-mushroom"
+    },
+    {
+      "name": "Turmeric (Curcumin)",
+      "url": "/compounds/turmeric-curcumin"
+    },
+    {
+      "name": "UDCA",
+      "url": "/compounds/udca"
+    },
+    {
+      "name": "Umifenovir",
+      "url": "/compounds/umifenovir"
+    },
+    {
+      "name": "Unithiol",
+      "url": "/compounds/unithiol"
+    },
+    {
+      "name": "Unithiol + Calcium Pantothenate",
+      "url": "/compounds/unithiol-calcium-pantothenate"
+    },
+    {
+      "name": "Urea 30% ointment",
+      "url": "/compounds/urea-30-ointment"
+    },
+    {
+      "name": "Uro-Vaxom",
+      "url": "/compounds/uro-vaxom"
+    },
+    {
+      "name": "Urolithin A",
+      "url": "/compounds/urolithin-a"
+    },
+    {
+      "name": "Ursolic Acid",
+      "url": "/compounds/ursolic-acid"
+    },
+    {
+      "name": "Valerian Root",
+      "url": "/compounds/valerian-root"
+    },
+    {
+      "name": "Validol",
+      "url": "/compounds/validol"
+    },
+    {
+      "name": "Vasalamin",
+      "url": "/compounds/vasalamin"
+    },
+    {
+      "name": "Ventfort",
+      "url": "/compounds/ventfort"
+    },
+    {
+      "name": "Ventramin",
+      "url": "/compounds/ventramin"
+    },
+    {
+      "name": "Vesugen",
+      "url": "/compounds/vesugen"
+    },
+    {
+      "name": "VIP",
+      "url": "/compounds/vip"
+    },
+    {
+      "name": "Visoluten",
+      "url": "/compounds/visoluten"
+    },
+    {
+      "name": "Vitagerpavac",
+      "url": "/compounds/vitagerpavac"
+    },
+    {
+      "name": "Vitamin B Complex",
+      "url": "/compounds/vitamin-b-complex"
+    },
+    {
+      "name": "Vitamin B1 (Thiamine)",
+      "url": "/compounds/vitamin-b1-thiamine"
+    },
+    {
+      "name": "Vitamin B2 (Riboflavin)",
+      "url": "/compounds/vitamin-b2-riboflavin"
+    },
+    {
+      "name": "Vitamin B3 (Niacin)",
+      "url": "/compounds/vitamin-b3-niacin"
+    },
+    {
+      "name": "Vitamin B6 (Pyridoxine)",
+      "url": "/compounds/vitamin-b6-pyridoxine"
+    },
+    {
+      "name": "Vitamin B8 (Inositol)",
+      "url": "/compounds/vitamin-b8-inositol"
+    },
+    {
+      "name": "Vitamin C",
+      "url": "/compounds/vitamin-c"
+    },
+    {
+      "name": "Vitamin D3",
+      "url": "/compounds/vitamin-d3"
+    },
+    {
+      "name": "Vitamin E",
+      "url": "/compounds/vitamin-e"
+    },
+    {
+      "name": "Vitamin K",
+      "url": "/compounds/vitamin-k"
+    },
+    {
+      "name": "Vladonix",
+      "url": "/compounds/vladonix"
+    },
+    {
+      "name": "Voriconazole",
+      "url": "/compounds/voriconazole"
+    },
+    {
+      "name": "Vortioxetine",
+      "url": "/compounds/vortioxetine"
+    },
+    {
+      "name": "WAY-316606",
+      "url": "/compounds/way-316606"
+    },
+    {
+      "name": "Wolverine Stack",
+      "url": "/compounds/wolverine-stack"
+    },
+    {
+      "name": "Xylometazoline",
+      "url": "/compounds/xylometazoline"
+    },
+    {
+      "name": "Yeast Extract",
+      "url": "/compounds/yeast-extract"
+    },
+    {
+      "name": "Yohimbine",
+      "url": "/compounds/yohimbine"
+    },
+    {
+      "name": "Zeaxanthin",
+      "url": "/compounds/zeaxanthin"
+    },
+    {
+      "name": "Zhenoluten",
+      "url": "/compounds/zhenoluten"
+    },
+    {
+      "name": "Zinc",
+      "url": "/compounds/zinc"
+    },
+    {
+      "name": "Zinc Bisglycinate",
+      "url": "/compounds/zinc-bisglycinate"
+    },
+    {
+      "name": "Zinc L-Carnosine",
+      "url": "/compounds/zinc-l-carnosine"
+    },
+    {
+      "name": "Zinc Picolinate",
+      "url": "/compounds/zinc-picolinate"
+    },
+    {
+      "name": "Ziprasidone",
+      "url": "/compounds/ziprasidone"
+    },
+    {
+      "name": "Zuclopenthixol",
+      "url": "/compounds/zuclopenthixol"
+    },
+    {
+      "name": "Compound 7P",
+      "url": "/compounds/compound-7p"
+    },
+    {
+      "name": "SANA",
+      "url": "/compounds/sana"
+    },
+    {
+      "name": "Phenibut",
+      "url": "/compounds/phenibut"
+    },
+    {
+      "name": "DSIP",
+      "url": "/compounds/dsip"
+    },
+    {
+      "name": "Seltorexant",
+      "url": "/compounds/seltorexant"
+    },
+    {
+      "name": "SLU-PP-915",
+      "url": "/compounds/slu-pp-915"
+    },
+    {
+      "name": "Lemborexant",
+      "url": "/compounds/lemborexant"
+    },
+    {
+      "name": "GB-115",
+      "url": "/compounds/gb-115"
+    },
+    {
+      "name": "Acarbose",
+      "url": "/compounds/acarbose"
+    },
+    {
+      "name": "Aciclovir",
+      "url": "/compounds/aciclovir"
+    },
+    {
+      "name": "Adapalene",
+      "url": "/compounds/adapalene"
+    },
+    {
+      "name": "Adapalene + Benzoyl Peroxide",
+      "url": "/compounds/adapalene-benzoyl-peroxide"
+    },
+    {
+      "name": "Adrenaline (Epinephrine)",
+      "url": "/compounds/adrenaline-epinephrine"
+    },
+    {
+      "name": "Albendazole",
+      "url": "/compounds/albendazole"
+    },
+    {
+      "name": "Alfuzosin",
+      "url": "/compounds/alfuzosin"
+    },
+    {
+      "name": "Allopurinol",
+      "url": "/compounds/allopurinol"
+    },
+    {
+      "name": "Alprostadil",
+      "url": "/compounds/alprostadil"
+    },
+    {
+      "name": "Amantadine",
+      "url": "/compounds/amantadine"
+    },
+    {
+      "name": "Amiodarone",
+      "url": "/compounds/amiodarone"
+    },
+    {
+      "name": "Amitriptyline",
+      "url": "/compounds/amitriptyline"
+    },
+    {
+      "name": "Amlodipine",
+      "url": "/compounds/amlodipine"
+    },
+    {
+      "name": "Ammonium Lactate",
+      "url": "/compounds/ammonium-lactate"
+    },
+    {
+      "name": "Amoxicillin",
+      "url": "/compounds/amoxicillin"
+    },
+    {
+      "name": "Amoxicillin + Clavulanate",
+      "url": "/compounds/amoxicillin-clavulanate"
+    },
+    {
+      "name": "Apixaban",
+      "url": "/compounds/apixaban"
+    },
+    {
+      "name": "Aprepitant",
+      "url": "/compounds/aprepitant"
+    },
+    {
+      "name": "Aripiprazole",
+      "url": "/compounds/aripiprazole"
+    },
+    {
+      "name": "Aspirin + Atorvastatin",
+      "url": "/compounds/aspirin-atorvastatin"
+    },
+    {
+      "name": "Atenolol",
+      "url": "/compounds/atenolol"
+    },
+    {
+      "name": "Atorvastatin",
+      "url": "/compounds/atorvastatin"
+    },
+    {
+      "name": "Avanafil",
+      "url": "/compounds/avanafil"
+    },
+    {
+      "name": "Avanafil + Dapoxetine",
+      "url": "/compounds/avanafil-dapoxetine"
+    },
+    {
+      "name": "Azelaic Acid",
+      "url": "/compounds/azelaic-acid"
+    },
+    {
+      "name": "Azelastine + Fluticasone Propionate",
+      "url": "/compounds/azelastine-fluticasone-propionate"
+    },
+    {
+      "name": "Azithromycin",
+      "url": "/compounds/azithromycin"
+    },
+    {
+      "name": "Bacitracin Zinc + Neomycin + Polymyxin B",
+      "url": "/compounds/bacitracin-zinc-neomycin-polymyxin-b"
+    },
+    {
+      "name": "Bempedoic Acid",
+      "url": "/compounds/bempedoic-acid"
+    },
+    {
+      "name": "Bempedoic Acid + Ezetimibe",
+      "url": "/compounds/bempedoic-acid-ezetimibe"
+    },
+    {
+      "name": "Benidipine",
+      "url": "/compounds/benidipine"
+    },
+    {
+      "name": "Betahistine",
+      "url": "/compounds/betahistine"
+    },
+    {
+      "name": "Betamethasone",
+      "url": "/compounds/betamethasone"
+    },
+    {
+      "name": "Bethanechol",
+      "url": "/compounds/bethanechol"
+    },
+    {
+      "name": "Bicalutamide",
+      "url": "/compounds/bicalutamide"
+    },
+    {
+      "name": "Bimatoprost",
+      "url": "/compounds/bimatoprost"
+    },
+    {
+      "name": "Bisoprolol",
+      "url": "/compounds/bisoprolol"
+    },
+    {
+      "name": "Brimonidine",
+      "url": "/compounds/brimonidine"
+    },
+    {
+      "name": "Bromocriptine",
+      "url": "/compounds/bromocriptine"
+    },
+    {
+      "name": "Budesonide + Formoterol",
+      "url": "/compounds/budesonide-formoterol"
+    },
+    {
+      "name": "Buspirone",
+      "url": "/compounds/buspirone"
+    },
+    {
+      "name": "Cabergoline",
+      "url": "/compounds/cabergoline"
+    },
+    {
+      "name": "Calcitriol",
+      "url": "/compounds/calcitriol"
+    },
+    {
+      "name": "Calcium Carbonate + Vitamin D3",
+      "url": "/compounds/calcium-carbonate-vitamin-d3"
+    },
+    {
+      "name": "Canagliflozin",
+      "url": "/compounds/canagliflozin"
+    },
+    {
+      "name": "Candesartan",
+      "url": "/compounds/candesartan"
+    },
+    {
+      "name": "Carisoprodol",
+      "url": "/compounds/carisoprodol"
+    },
+    {
+      "name": "Carvedilol",
+      "url": "/compounds/carvedilol"
+    },
+    {
+      "name": "Cefixime",
+      "url": "/compounds/cefixime"
+    },
+    {
+      "name": "Cefpodoxime",
+      "url": "/compounds/cefpodoxime"
+    },
+    {
+      "name": "Ceftriaxone",
+      "url": "/compounds/ceftriaxone"
+    },
+    {
+      "name": "Celecoxib",
+      "url": "/compounds/celecoxib"
+    },
+    {
+      "name": "Cephalexin",
+      "url": "/compounds/cephalexin"
+    },
+    {
+      "name": "Choriogonadotropin Alfa",
+      "url": "/compounds/choriogonadotropin-alfa"
+    },
+    {
+      "name": "Cilnidipine",
+      "url": "/compounds/cilnidipine"
+    },
+    {
+      "name": "Cilostazol",
+      "url": "/compounds/cilostazol"
+    },
+    {
+      "name": "Ciprofloxacin",
+      "url": "/compounds/ciprofloxacin"
+    },
+    {
+      "name": "Clarithromycin",
+      "url": "/compounds/clarithromycin"
+    },
+    {
+      "name": "Clindamycin",
+      "url": "/compounds/clindamycin"
+    },
+    {
+      "name": "Clomifene Citrate",
+      "url": "/compounds/clomifene-citrate"
+    },
+    {
+      "name": "Clonidine",
+      "url": "/compounds/clonidine"
+    },
+    {
+      "name": "Clopidogrel",
+      "url": "/compounds/clopidogrel"
+    },
+    {
+      "name": "Clopidogrel + Aspirin",
+      "url": "/compounds/clopidogrel-aspirin"
+    },
+    {
+      "name": "Conjugated Estrogens",
+      "url": "/compounds/conjugated-estrogens"
+    },
+    {
+      "name": "Cyanocobalamin",
+      "url": "/compounds/cyanocobalamin"
+    },
+    {
+      "name": "Cyclobenzaprine",
+      "url": "/compounds/cyclobenzaprine"
+    },
+    {
+      "name": "Cyproheptadine",
+      "url": "/compounds/cyproheptadine"
+    },
+    {
+      "name": "Cyproterone Acetate + Ethinylestradiol",
+      "url": "/compounds/cyproterone-acetate-ethinylestradiol"
+    },
+    {
+      "name": "Danazol",
+      "url": "/compounds/danazol"
+    },
+    {
+      "name": "Dapagliflozin",
+      "url": "/compounds/dapagliflozin"
+    },
+    {
+      "name": "Deoxycholic Acid",
+      "url": "/compounds/deoxycholic-acid"
+    },
+    {
+      "name": "Dexamethasone",
+      "url": "/compounds/dexamethasone"
+    },
+    {
+      "name": "Disulfiram",
+      "url": "/compounds/disulfiram"
+    },
+    {
+      "name": "Doxycycline",
+      "url": "/compounds/doxycycline"
+    },
+    {
+      "name": "Duloxetine",
+      "url": "/compounds/duloxetine"
+    },
+    {
+      "name": "Eflornithine",
+      "url": "/compounds/eflornithine"
+    },
+    {
+      "name": "Elagolix",
+      "url": "/compounds/elagolix"
+    },
+    {
+      "name": "Emtricitabine + Tenofovir Alafenamide",
+      "url": "/compounds/emtricitabine-tenofovir-alafenamide"
+    },
+    {
+      "name": "Enalapril",
+      "url": "/compounds/enalapril"
+    },
+    {
+      "name": "Enoxaparin",
+      "url": "/compounds/enoxaparin"
+    },
+    {
+      "name": "Epoetin Alfa",
+      "url": "/compounds/epoetin-alfa"
+    },
+    {
+      "name": "Esomeprazole",
+      "url": "/compounds/esomeprazole"
+    },
+    {
+      "name": "Estradiol",
+      "url": "/compounds/estradiol"
+    },
+    {
+      "name": "Estradiol Valerate",
+      "url": "/compounds/estradiol-valerate"
+    },
+    {
+      "name": "Estriol",
+      "url": "/compounds/estriol"
+    },
+    {
+      "name": "Evolocumab",
+      "url": "/compounds/evolocumab"
+    },
+    {
+      "name": "Exemestane",
+      "url": "/compounds/exemestane"
+    },
+    {
+      "name": "Fenofibrate",
+      "url": "/compounds/fenofibrate"
+    },
+    {
+      "name": "Finerenone",
+      "url": "/compounds/finerenone"
+    },
+    {
+      "name": "Flibanserin",
+      "url": "/compounds/flibanserin"
+    },
+    {
+      "name": "Fluconazole",
+      "url": "/compounds/fluconazole"
+    },
+    {
+      "name": "Fludrocortisone",
+      "url": "/compounds/fludrocortisone"
+    },
+    {
+      "name": "Fluticasone Furoate + Azelastine",
+      "url": "/compounds/fluticasone-furoate-azelastine"
+    },
+    {
+      "name": "Follitropin Alfa",
+      "url": "/compounds/follitropin-alfa"
+    },
+    {
+      "name": "Fosfomycin",
+      "url": "/compounds/fosfomycin"
+    },
+    {
+      "name": "Fulvestrant",
+      "url": "/compounds/fulvestrant"
+    },
+    {
+      "name": "Furosemide + Amiloride",
+      "url": "/compounds/furosemide-amiloride"
+    },
+    {
+      "name": "Glimepiride + Metformin",
+      "url": "/compounds/glimepiride-metformin"
+    },
+    {
+      "name": "Glutathione + Kojic Acid",
+      "url": "/compounds/glutathione-kojic-acid"
+    },
+    {
+      "name": "Glutathione + Kojic Acid + Glycolic Acid",
+      "url": "/compounds/glutathione-kojic-acid-glycolic-acid"
+    },
+    {
+      "name": "Glycolic Acid",
+      "url": "/compounds/glycolic-acid"
+    },
+    {
+      "name": "Glycopyrrolate",
+      "url": "/compounds/glycopyrrolate"
+    },
+    {
+      "name": "Human Placenta Extract",
+      "url": "/compounds/human-placenta-extract"
+    },
+    {
+      "name": "Hydrocortisone Acetate",
+      "url": "/compounds/hydrocortisone-acetate"
+    },
+    {
+      "name": "Hydroquinone",
+      "url": "/compounds/hydroquinone"
+    },
+    {
+      "name": "Hydroquinone + Octinoxate + Oxybenzone",
+      "url": "/compounds/hydroquinone-octinoxate-oxybenzone"
+    },
+    {
+      "name": "Hydroquinone + Tretinoin + Fluocinolone Acetonide",
+      "url": "/compounds/hydroquinone-tretinoin-fluocinolone-acetonide"
+    },
+    {
+      "name": "Hydroquinone + Tretinoin + Mometasone",
+      "url": "/compounds/hydroquinone-tretinoin-mometasone"
+    },
+    {
+      "name": "Hydroxychloroquine Sulfate",
+      "url": "/compounds/hydroxychloroquine-sulfate"
+    },
+    {
+      "name": "Hydroxyzine",
+      "url": "/compounds/hydroxyzine"
+    },
+    {
+      "name": "Ibuprofen",
+      "url": "/compounds/ibuprofen"
+    },
+    {
+      "name": "Icosapent Ethyl",
+      "url": "/compounds/icosapent-ethyl"
+    },
+    {
+      "name": "Imiquimod",
+      "url": "/compounds/imiquimod"
+    },
+    {
+      "name": "Indomethacin",
+      "url": "/compounds/indomethacin"
+    },
+    {
+      "name": "Insulin Aspart",
+      "url": "/compounds/insulin-aspart"
+    },
+    {
+      "name": "Insulin Glargine",
+      "url": "/compounds/insulin-glargine"
+    },
+    {
+      "name": "Insulin Human (30/70 Biphasic)",
+      "url": "/compounds/insulin-human-30-70-biphasic"
+    },
+    {
+      "name": "Insulin Human (Regular)",
+      "url": "/compounds/insulin-human-regular"
+    },
+    {
+      "name": "Insulin Isophane (NPH)",
+      "url": "/compounds/insulin-isophane-nph"
+    },
+    {
+      "name": "Insulin Lispro",
+      "url": "/compounds/insulin-lispro"
+    },
+    {
+      "name": "Ivabradine",
+      "url": "/compounds/ivabradine"
+    },
+    {
+      "name": "Ketoconazole",
+      "url": "/compounds/ketoconazole"
+    },
+    {
+      "name": "Ketorolac",
+      "url": "/compounds/ketorolac"
+    },
+    {
+      "name": "Ketotifen",
+      "url": "/compounds/ketotifen"
+    },
+    {
+      "name": "Lactulose",
+      "url": "/compounds/lactulose"
+    },
+    {
+      "name": "Lamotrigine",
+      "url": "/compounds/lamotrigine"
+    },
+    {
+      "name": "Letrozole",
+      "url": "/compounds/letrozole"
+    },
+    {
+      "name": "Leucovorin Calcium",
+      "url": "/compounds/leucovorin-calcium"
+    },
+    {
+      "name": "Levodopa + Carbidopa",
+      "url": "/compounds/levodopa-carbidopa"
+    },
+    {
+      "name": "Levofloxacin",
+      "url": "/compounds/levofloxacin"
+    },
+    {
+      "name": "Levosalbutamol",
+      "url": "/compounds/levosalbutamol"
+    },
+    {
+      "name": "Lidocaine",
+      "url": "/compounds/lidocaine"
+    },
+    {
+      "name": "Lisinopril",
+      "url": "/compounds/lisinopril"
+    },
+    {
+      "name": "Lisinopril + Hydrochlorothiazide",
+      "url": "/compounds/lisinopril-hydrochlorothiazide"
+    },
+    {
+      "name": "Losartan + Hydrochlorothiazide",
+      "url": "/compounds/losartan-hydrochlorothiazide"
+    },
+    {
+      "name": "Mebendazole",
+      "url": "/compounds/mebendazole"
+    },
+    {
+      "name": "Megestrol Acetate",
+      "url": "/compounds/megestrol-acetate"
+    },
+    {
+      "name": "Meloxicam",
+      "url": "/compounds/meloxicam"
+    },
+    {
+      "name": "Mesalamine",
+      "url": "/compounds/mesalamine"
+    },
+    {
+      "name": "Methimazole",
+      "url": "/compounds/methimazole"
+    },
+    {
+      "name": "Methocarbamol",
+      "url": "/compounds/methocarbamol"
+    },
+    {
+      "name": "Methotrexate",
+      "url": "/compounds/methotrexate"
+    },
+    {
+      "name": "Methylprednisolone",
+      "url": "/compounds/methylprednisolone"
+    },
+    {
+      "name": "Metoclopramide",
+      "url": "/compounds/metoclopramide"
+    },
+    {
+      "name": "Metoprolol",
+      "url": "/compounds/metoprolol"
+    },
+    {
+      "name": "Metoprolol Succinate",
+      "url": "/compounds/metoprolol-succinate"
+    },
+    {
+      "name": "Metronidazole",
+      "url": "/compounds/metronidazole"
+    },
+    {
+      "name": "Midodrine",
+      "url": "/compounds/midodrine"
+    },
+    {
+      "name": "Minocycline",
+      "url": "/compounds/minocycline"
+    },
+    {
+      "name": "Minoxidil + Aminexil",
+      "url": "/compounds/minoxidil-aminexil"
+    },
+    {
+      "name": "Minoxidil + Finasteride",
+      "url": "/compounds/minoxidil-finasteride"
+    },
+    {
+      "name": "Mirtazapine",
+      "url": "/compounds/mirtazapine"
+    },
+    {
+      "name": "Mometasone Furoate",
+      "url": "/compounds/mometasone-furoate"
+    },
+    {
+      "name": "Montelukast",
+      "url": "/compounds/montelukast"
+    },
+    {
+      "name": "Mosapride",
+      "url": "/compounds/mosapride"
+    },
+    {
+      "name": "Moxifloxacin",
+      "url": "/compounds/moxifloxacin"
+    },
+    {
+      "name": "Mupirocin",
+      "url": "/compounds/mupirocin"
+    },
+    {
+      "name": "Nitazoxanide",
+      "url": "/compounds/nitazoxanide"
+    },
+    {
+      "name": "Nitric Oxide",
+      "url": "/compounds/nitric-oxide"
+    },
+    {
+      "name": "Nitrofurantoin",
+      "url": "/compounds/nitrofurantoin"
+    },
+    {
+      "name": "Nitroglycerin",
+      "url": "/compounds/nitroglycerin"
+    },
+    {
+      "name": "Oclacitinib",
+      "url": "/compounds/oclacitinib"
+    },
+    {
+      "name": "Ofloxacin",
+      "url": "/compounds/ofloxacin"
+    },
+    {
+      "name": "Olanzapine",
+      "url": "/compounds/olanzapine"
+    },
+    {
+      "name": "Olmesartan + Amlodipine + Hydrochlorothiazide",
+      "url": "/compounds/olmesartan-amlodipine-hydrochlorothiazide"
+    },
+    {
+      "name": "Olmesartan Medoxomil",
+      "url": "/compounds/olmesartan-medoxomil"
+    },
+    {
+      "name": "Olmesartan Medoxomil + Azelnidipine",
+      "url": "/compounds/olmesartan-medoxomil-azelnidipine"
+    },
+    {
+      "name": "Olmesartan Medoxomil + Hydrochlorothiazide",
+      "url": "/compounds/olmesartan-medoxomil-hydrochlorothiazide"
+    },
+    {
+      "name": "Olmesartan Medoxomil + Metoprolol",
+      "url": "/compounds/olmesartan-medoxomil-metoprolol"
+    },
+    {
+      "name": "Omega-3 Fatty Acids",
+      "url": "/compounds/omega-3-fatty-acids"
+    },
+    {
+      "name": "Omeprazole",
+      "url": "/compounds/omeprazole"
+    },
+    {
+      "name": "Ondansetron",
+      "url": "/compounds/ondansetron"
+    },
+    {
+      "name": "Orlistat",
+      "url": "/compounds/orlistat"
+    },
+    {
+      "name": "Oseltamivir",
+      "url": "/compounds/oseltamivir"
+    },
+    {
+      "name": "Oxybutynin",
+      "url": "/compounds/oxybutynin"
+    },
+    {
+      "name": "Oxymetazoline",
+      "url": "/compounds/oxymetazoline"
+    },
+    {
+      "name": "Pantoprazole",
+      "url": "/compounds/pantoprazole"
+    },
+    {
+      "name": "Paracetamol",
+      "url": "/compounds/paracetamol"
+    },
+    {
+      "name": "Penicillin G",
+      "url": "/compounds/penicillin-g"
+    },
+    {
+      "name": "Pentosan Polysulfate Sodium",
+      "url": "/compounds/pentosan-polysulfate-sodium"
+    },
+    {
+      "name": "Pentoxifylline",
+      "url": "/compounds/pentoxifylline"
+    },
+    {
+      "name": "Phenazopyridine",
+      "url": "/compounds/phenazopyridine"
+    },
+    {
+      "name": "Pilocarpine",
+      "url": "/compounds/pilocarpine"
+    },
+    {
+      "name": "Pimecrolimus",
+      "url": "/compounds/pimecrolimus"
+    },
+    {
+      "name": "Pioglitazone",
+      "url": "/compounds/pioglitazone"
+    },
+    {
+      "name": "Pioglitazone + Metformin",
+      "url": "/compounds/pioglitazone-metformin"
+    },
+    {
+      "name": "Pirfenidone",
+      "url": "/compounds/pirfenidone"
+    },
+    {
+      "name": "Pramipexole",
+      "url": "/compounds/pramipexole"
+    },
+    {
+      "name": "Praziquantel",
+      "url": "/compounds/praziquantel"
+    },
+    {
+      "name": "Prazosin",
+      "url": "/compounds/prazosin"
+    },
+    {
+      "name": "Prednisolone",
+      "url": "/compounds/prednisolone"
+    },
+    {
+      "name": "Pregabalin + Nortriptyline + Methylcobalamin",
+      "url": "/compounds/pregabalin-nortriptyline-methylcobalamin"
+    },
+    {
+      "name": "Primidone",
+      "url": "/compounds/primidone"
+    },
+    {
+      "name": "Progesterone",
+      "url": "/compounds/progesterone"
+    },
+    {
+      "name": "Promethazine",
+      "url": "/compounds/promethazine"
+    },
+    {
+      "name": "Quetiapine",
+      "url": "/compounds/quetiapine"
+    },
+    {
+      "name": "Rabeprazole + Domperidone",
+      "url": "/compounds/rabeprazole-domperidone"
+    },
+    {
+      "name": "Raloxifene",
+      "url": "/compounds/raloxifene"
+    },
+    {
+      "name": "Ramipril",
+      "url": "/compounds/ramipril"
+    },
+    {
+      "name": "Ramosetron",
+      "url": "/compounds/ramosetron"
+    },
+    {
+      "name": "Ranitidine",
+      "url": "/compounds/ranitidine"
+    },
+    {
+      "name": "Rifaximin",
+      "url": "/compounds/rifaximin"
+    },
+    {
+      "name": "Riociguat",
+      "url": "/compounds/riociguat"
+    },
+    {
+      "name": "Risedronate Sodium",
+      "url": "/compounds/risedronate-sodium"
+    },
+    {
+      "name": "Rivaroxaban",
+      "url": "/compounds/rivaroxaban"
+    },
+    {
+      "name": "Rizatriptan",
+      "url": "/compounds/rizatriptan"
+    },
+    {
+      "name": "Ropinirole",
+      "url": "/compounds/ropinirole"
+    },
+    {
+      "name": "Salbutamol",
+      "url": "/compounds/salbutamol"
+    },
+    {
+      "name": "Salicylic Acid",
+      "url": "/compounds/salicylic-acid"
+    },
+    {
+      "name": "Saroglitazar",
+      "url": "/compounds/saroglitazar"
+    },
+    {
+      "name": "Sevelamer",
+      "url": "/compounds/sevelamer"
+    },
+    {
+      "name": "Sildenafil + Dapoxetine",
+      "url": "/compounds/sildenafil-dapoxetine"
+    },
+    {
+      "name": "Sildenafil + Duloxetine",
+      "url": "/compounds/sildenafil-duloxetine"
+    },
+    {
+      "name": "Sildenafil + Fluoxetine",
+      "url": "/compounds/sildenafil-fluoxetine"
+    },
+    {
+      "name": "Sildenafil + Tadalafil",
+      "url": "/compounds/sildenafil-tadalafil"
+    },
+    {
+      "name": "Silodosin",
+      "url": "/compounds/silodosin"
+    },
+    {
+      "name": "Sitagliptin",
+      "url": "/compounds/sitagliptin"
+    },
+    {
+      "name": "Sodium Tetradecyl Sulphate",
+      "url": "/compounds/sodium-tetradecyl-sulphate"
+    },
+    {
+      "name": "Sodium Valproate",
+      "url": "/compounds/sodium-valproate"
+    },
+    {
+      "name": "Sodium Valproate + Valproic Acid",
+      "url": "/compounds/sodium-valproate-valproic-acid"
+    },
+    {
+      "name": "Spironolactone",
+      "url": "/compounds/spironolactone"
+    },
+    {
+      "name": "Sulfamethoxazole + Trimethoprim",
+      "url": "/compounds/sulfamethoxazole-trimethoprim"
+    },
+    {
+      "name": "Sumatriptan",
+      "url": "/compounds/sumatriptan"
+    },
+    {
+      "name": "Tacrolimus",
+      "url": "/compounds/tacrolimus"
+    },
+    {
+      "name": "Tadalafil + Dapoxetine",
+      "url": "/compounds/tadalafil-dapoxetine"
+    },
+    {
+      "name": "Tamsulosin",
+      "url": "/compounds/tamsulosin"
+    },
+    {
+      "name": "Tazarotene",
+      "url": "/compounds/tazarotene"
+    },
+    {
+      "name": "Telmisartan + Cilnidipine + Chlorthalidone",
+      "url": "/compounds/telmisartan-cilnidipine-chlorthalidone"
+    },
+    {
+      "name": "Telmisartan + Nebivolol",
+      "url": "/compounds/telmisartan-nebivolol"
+    },
+    {
+      "name": "Tenofovir Disoproxil Fumarate + Emtricitabine",
+      "url": "/compounds/tenofovir-disoproxil-fumarate-emtricitabine"
+    },
+    {
+      "name": "Terazosin",
+      "url": "/compounds/terazosin"
+    },
+    {
+      "name": "Terbinafine",
+      "url": "/compounds/terbinafine"
+    },
+    {
+      "name": "Tetracycline",
+      "url": "/compounds/tetracycline"
+    },
+    {
+      "name": "Tianeptine",
+      "url": "/compounds/tianeptine"
+    },
+    {
+      "name": "Tirzepatide",
+      "url": "/compounds/tirzepatide"
+    },
+    {
+      "name": "Tizanidine",
+      "url": "/compounds/tizanidine"
+    },
+    {
+      "name": "Tofacitinib",
+      "url": "/compounds/tofacitinib"
+    },
+    {
+      "name": "Tofisopam",
+      "url": "/compounds/tofisopam"
+    },
+    {
+      "name": "Topiramate",
+      "url": "/compounds/topiramate"
+    },
+    {
+      "name": "Torsemide",
+      "url": "/compounds/torsemide"
+    },
+    {
+      "name": "Tranexamic Acid",
+      "url": "/compounds/tranexamic-acid"
+    },
+    {
+      "name": "Triamcinolone",
+      "url": "/compounds/triamcinolone"
+    },
+    {
+      "name": "Triamcinolone Acetonide",
+      "url": "/compounds/triamcinolone-acetonide"
+    },
+    {
+      "name": "Udenafil",
+      "url": "/compounds/udenafil"
+    },
+    {
+      "name": "Urofollitropin",
+      "url": "/compounds/urofollitropin"
+    },
+    {
+      "name": "Valacyclovir",
+      "url": "/compounds/valacyclovir"
+    },
+    {
+      "name": "Valsartan",
+      "url": "/compounds/valsartan"
+    },
+    {
+      "name": "Vardenafil",
+      "url": "/compounds/vardenafil"
+    },
+    {
+      "name": "Vardenafil + Dapoxetine",
+      "url": "/compounds/vardenafil-dapoxetine"
+    },
+    {
+      "name": "Venlafaxine",
+      "url": "/compounds/venlafaxine"
+    },
+    {
+      "name": "Verapamil",
+      "url": "/compounds/verapamil"
+    },
+    {
+      "name": "Voglibose",
+      "url": "/compounds/voglibose"
+    },
+    {
+      "name": "Warfarin",
+      "url": "/compounds/warfarin"
+    },
+    {
+      "name": "Zinc Oxide (Sunscreen)",
+      "url": "/compounds/zinc-oxide-sunscreen"
+    },
+    {
+      "name": "Retatrutide",
+      "url": "/compounds/retatrutide"
+    },
+    {
+      "name": "Survodutide",
+      "url": "/compounds/survodutide"
+    },
+    {
+      "name": "5-Amino-1MQ",
+      "url": "/compounds/5-amino-1mq"
+    },
+    {
+      "name": "BAM15",
+      "url": "/compounds/bam15"
+    },
+    {
+      "name": "Clenbuterol",
+      "url": "/compounds/clenbuterol"
+    },
+    {
+      "name": "L-Carnitine",
+      "url": "/compounds/l-carnitine"
+    },
+    {
+      "name": "Metformin",
+      "url": "/compounds/metformin"
+    },
+    {
+      "name": "ATX-304",
+      "url": "/compounds/atx-304"
+    },
+    {
+      "name": "AICAR",
+      "url": "/compounds/aicar"
+    },
+    {
+      "name": "MOTS-c",
+      "url": "/compounds/mots-c"
+    },
+    {
+      "name": "RAD-140",
+      "url": "/compounds/rad-140"
+    },
+    {
+      "name": "YK-11",
+      "url": "/compounds/yk-11"
+    },
+    {
+      "name": "Cardarine",
+      "url": "/compounds/cardarine"
+    },
+    {
+      "name": "SLU-PP-332",
+      "url": "/compounds/slu-pp-332"
+    },
+    {
+      "name": "MK-677",
+      "url": "/compounds/mk-677"
+    },
+    {
+      "name": "ITPP",
+      "url": "/compounds/itpp"
+    },
+    {
+      "name": "Meldonium",
+      "url": "/compounds/meldonium"
+    },
+    {
+      "name": "Bemethyl",
+      "url": "/compounds/bemethyl"
+    },
+    {
+      "name": "DMG",
+      "url": "/compounds/dmg"
+    },
+    {
+      "name": "BPC-157",
+      "url": "/compounds/bpc-157"
+    },
+    {
+      "name": "KPV",
+      "url": "/compounds/kpv"
+    },
+    {
+      "name": "ARA-290",
+      "url": "/compounds/ara-290"
+    },
+    {
+      "name": "LL-37",
+      "url": "/compounds/ll-37"
+    },
+    {
+      "name": "Epithalon",
+      "url": "/compounds/epithalon"
+    },
+    {
+      "name": "Cortagen",
+      "url": "/compounds/cortagen"
+    },
+    {
+      "name": "Vilon",
+      "url": "/compounds/vilon"
+    },
+    {
+      "name": "Thymagen",
+      "url": "/compounds/thymagen"
+    },
+    {
+      "name": "Cartalax",
+      "url": "/compounds/cartalax"
+    },
+    {
+      "name": "NAD+",
+      "url": "/compounds/nad"
+    },
+    {
+      "name": "FOXO4-DRI",
+      "url": "/compounds/foxo4-dri"
+    },
+    {
+      "name": "GHK-Cu",
+      "url": "/compounds/ghk-cu"
+    },
+    {
+      "name": "AHK-Cu",
+      "url": "/compounds/ahk-cu"
+    },
+    {
+      "name": "SNAP-8",
+      "url": "/compounds/snap-8"
+    },
+    {
+      "name": "Tretinoin",
+      "url": "/compounds/tretinoin"
+    },
+    {
+      "name": "MT-2",
+      "url": "/compounds/mt-2"
+    },
+    {
+      "name": "RU-58841",
+      "url": "/compounds/ru-58841"
+    },
+    {
+      "name": "Finasteride",
+      "url": "/compounds/finasteride"
+    },
+    {
+      "name": "Pyrilutamide",
+      "url": "/compounds/pyrilutamide"
+    },
+    {
+      "name": "CB-03-01",
+      "url": "/compounds/cb-03-01"
+    },
+    {
+      "name": "Minoxidil",
+      "url": "/compounds/minoxidil"
+    },
+    {
+      "name": "Tadalafil",
+      "url": "/compounds/tadalafil"
+    },
+    {
+      "name": "Dapoxetine",
+      "url": "/compounds/dapoxetine"
+    },
+    {
+      "name": "Telmisartan",
+      "url": "/compounds/telmisartan"
+    },
+    {
+      "name": "Nebivolol",
+      "url": "/compounds/nebivolol"
+    },
+    {
+      "name": "Propranolol",
+      "url": "/compounds/propranolol"
+    },
+    {
+      "name": "Eplerenone",
+      "url": "/compounds/eplerenone"
+    },
+    {
+      "name": "HCTZ",
+      "url": "/compounds/hctz"
+    },
+    {
+      "name": "Furosemide",
+      "url": "/compounds/furosemide"
+    },
+    {
+      "name": "Pitavastatin",
+      "url": "/compounds/pitavastatin"
+    },
+    {
+      "name": "Rosuvastatin",
+      "url": "/compounds/rosuvastatin"
+    },
+    {
+      "name": "Ezetimibe",
+      "url": "/compounds/ezetimibe"
+    },
+    {
+      "name": "Naltrexone",
+      "url": "/compounds/naltrexone"
+    },
+    {
+      "name": "T3",
+      "url": "/compounds/t3"
+    },
+    {
+      "name": "T4",
+      "url": "/compounds/t4"
+    },
+    {
+      "name": "Guanfacine",
+      "url": "/compounds/guanfacine"
+    },
+    {
+      "name": "Methamphetamine",
+      "url": "/compounds/methamphetamine"
+    },
+    {
+      "name": "RAD-140 + YK-11",
+      "url": "/compounds/rad-140-yk-11"
+    },
+    {
+      "name": "(2R,6R)-Hydroxynorketamine",
+      "url": "/compounds/2r-6r-hydroxynorketamine"
+    },
+    {
+      "name": "1-MNA",
+      "url": "/compounds/1-mna"
+    },
+    {
+      "name": "1,3-Butanediol",
+      "url": "/compounds/1-3-butanediol"
+    },
+    {
+      "name": "17α-Allyl-19-nortestosterone",
+      "url": "/compounds/17-allyl-19-nortestosterone"
+    },
+    {
+      "name": "1B-LSD",
+      "url": "/compounds/1b-lsd"
+    },
+    {
+      "name": "1cP-AL-LAD",
+      "url": "/compounds/1cp-al-lad"
+    },
+    {
+      "name": "1cP-LSD",
+      "url": "/compounds/1cp-lsd"
+    },
+    {
+      "name": "1cP-MiPLA",
+      "url": "/compounds/1cp-mipla"
+    },
+    {
+      "name": "1P-ETH-LAD",
+      "url": "/compounds/1p-eth-lad"
+    },
+    {
+      "name": "1P-LSD",
+      "url": "/compounds/1p-lsd"
+    },
+    {
+      "name": "1V-LSD",
+      "url": "/compounds/1v-lsd"
+    },
+    {
+      "name": "2-Aminoindane",
+      "url": "/compounds/2-aminoindane"
+    },
+    {
+      "name": "2-Arachidonoylglycerol",
+      "url": "/compounds/2-arachidonoylglycerol"
+    },
+    {
+      "name": "2-FA",
+      "url": "/compounds/2-fa"
+    },
+    {
+      "name": "2-FEA",
+      "url": "/compounds/2-fea"
+    },
+    {
+      "name": "2-Fluorodeschloroketamine",
+      "url": "/compounds/2-fluorodeschloroketamine"
+    },
+    {
+      "name": "2-FMA",
+      "url": "/compounds/2-fma"
+    },
+    {
+      "name": "2,5-DMA",
+      "url": "/compounds/2-5-dma"
+    },
+    {
+      "name": "25B-NBOH",
+      "url": "/compounds/25b-nboh"
+    },
+    {
+      "name": "25B-NBOMe",
+      "url": "/compounds/25b-nbome"
+    },
+    {
+      "name": "25C-NBOH",
+      "url": "/compounds/25c-nboh"
+    },
+    {
+      "name": "25C-NBOMe",
+      "url": "/compounds/25c-nbome"
+    },
+    {
+      "name": "25D-NBOMe",
+      "url": "/compounds/25d-nbome"
+    },
+    {
+      "name": "25E-NBOH",
+      "url": "/compounds/25e-nboh"
+    },
+    {
+      "name": "25I-NBOH",
+      "url": "/compounds/25i-nboh"
+    },
+    {
+      "name": "25I-NBOMe",
+      "url": "/compounds/25i-nbome"
+    },
+    {
+      "name": "25N-NBOMe",
+      "url": "/compounds/25n-nbome"
+    },
+    {
+      "name": "2C-B",
+      "url": "/compounds/2c-b"
+    },
+    {
+      "name": "2C-B-FLY",
+      "url": "/compounds/2c-b-fly"
+    },
+    {
+      "name": "2C-C",
+      "url": "/compounds/2c-c"
+    },
+    {
+      "name": "2C-D",
+      "url": "/compounds/2c-d"
+    },
+    {
+      "name": "2C-E",
+      "url": "/compounds/2c-e"
+    },
+    {
+      "name": "2C-H",
+      "url": "/compounds/2c-h"
+    },
+    {
+      "name": "2C-I",
+      "url": "/compounds/2c-i"
+    },
+    {
+      "name": "2C-P",
+      "url": "/compounds/2c-p"
+    },
+    {
+      "name": "2C-T",
+      "url": "/compounds/2c-t"
+    },
+    {
+      "name": "2C-T-2",
+      "url": "/compounds/2c-t-2"
+    },
+    {
+      "name": "2C-T-21",
+      "url": "/compounds/2c-t-21"
+    },
+    {
+      "name": "2C-T-7",
+      "url": "/compounds/2c-t-7"
+    },
+    {
+      "name": "2M2B",
+      "url": "/compounds/2m2b"
+    },
+    {
+      "name": "3-Cl-PCP",
+      "url": "/compounds/3-cl-pcp"
+    },
+    {
+      "name": "3-FA",
+      "url": "/compounds/3-fa"
+    },
+    {
+      "name": "3-FEA",
+      "url": "/compounds/3-fea"
+    },
+    {
+      "name": "3-FMA",
+      "url": "/compounds/3-fma"
+    },
+    {
+      "name": "3-FPM",
+      "url": "/compounds/3-fpm"
+    },
+    {
+      "name": "3-HO-PCE",
+      "url": "/compounds/3-ho-pce"
+    },
+    {
+      "name": "3-HO-PCP",
+      "url": "/compounds/3-ho-pcp"
+    },
+    {
+      "name": "3-MeO-PCE",
+      "url": "/compounds/3-meo-pce"
+    },
+    {
+      "name": "3-MeO-PCMo",
+      "url": "/compounds/3-meo-pcmo"
+    },
+    {
+      "name": "3-MeO-PCP",
+      "url": "/compounds/3-meo-pcp"
+    },
+    {
+      "name": "3-MMC",
+      "url": "/compounds/3-mmc"
+    },
+    {
+      "name": "3,4-CTMP",
+      "url": "/compounds/3-4-ctmp"
+    },
+    {
+      "name": "3C-E",
+      "url": "/compounds/3c-e"
+    },
+    {
+      "name": "3C-P",
+      "url": "/compounds/3c-p"
+    },
+    {
+      "name": "4-AcO-DET",
+      "url": "/compounds/4-aco-det"
+    },
+    {
+      "name": "4-AcO-DiPT",
+      "url": "/compounds/4-aco-dipt"
+    },
+    {
+      "name": "4-AcO-DMT",
+      "url": "/compounds/4-aco-dmt"
+    },
+    {
+      "name": "4-AcO-MET",
+      "url": "/compounds/4-aco-met"
+    },
+    {
+      "name": "4-AcO-MiPT",
+      "url": "/compounds/4-aco-mipt"
+    },
+    {
+      "name": "4-FA",
+      "url": "/compounds/4-fa"
+    },
+    {
+      "name": "4-FMA",
+      "url": "/compounds/4-fma"
+    },
+    {
+      "name": "4-HO-DET",
+      "url": "/compounds/4-ho-det"
+    },
+    {
+      "name": "4-HO-DiPT",
+      "url": "/compounds/4-ho-dipt"
+    },
+    {
+      "name": "4-HO-DPT",
+      "url": "/compounds/4-ho-dpt"
+    },
+    {
+      "name": "4-HO-EPT",
+      "url": "/compounds/4-ho-ept"
+    },
+    {
+      "name": "4-HO-MET",
+      "url": "/compounds/4-ho-met"
+    },
+    {
+      "name": "4-HO-MiPT",
+      "url": "/compounds/4-ho-mipt"
+    },
+    {
+      "name": "4-HO-MPT",
+      "url": "/compounds/4-ho-mpt"
+    },
+    {
+      "name": "4-Hydroxyamphetamine",
+      "url": "/compounds/4-hydroxyamphetamine"
+    },
+    {
+      "name": "4-MeO-PCP",
+      "url": "/compounds/4-meo-pcp"
+    },
+    {
+      "name": "4-Methylpregabalin",
+      "url": "/compounds/4-methylpregabalin"
+    },
+    {
+      "name": "4-PMPD",
+      "url": "/compounds/4-pmpd"
+    },
+    {
+      "name": "4F-EPH",
+      "url": "/compounds/4f-eph"
+    },
+    {
+      "name": "4F-MPH",
+      "url": "/compounds/4f-mph"
+    },
+    {
+      "name": "5-alpha-Hydroxy-Laxogenin",
+      "url": "/compounds/5-alpha-hydroxy-laxogenin"
+    },
+    {
+      "name": "5-APB",
+      "url": "/compounds/5-apb"
+    },
+    {
+      "name": "5-MAPB",
+      "url": "/compounds/5-mapb"
+    },
+    {
+      "name": "5-MeO-DALT",
+      "url": "/compounds/5-meo-dalt"
+    },
+    {
+      "name": "5-MeO-DiBF",
+      "url": "/compounds/5-meo-dibf"
+    },
+    {
+      "name": "5-MeO-DiPT",
+      "url": "/compounds/5-meo-dipt"
+    },
+    {
+      "name": "5-MeO-DMT",
+      "url": "/compounds/5-meo-dmt"
+    },
+    {
+      "name": "5-MeO-MiPT",
+      "url": "/compounds/5-meo-mipt"
+    },
+    {
+      "name": "5α-Dihydroprogesterone",
+      "url": "/compounds/5-dihydroprogesterone"
+    },
+    {
+      "name": "6-APB",
+      "url": "/compounds/6-apb"
+    },
+    {
+      "name": "6-APDB",
+      "url": "/compounds/6-apdb"
+    },
+    {
+      "name": "6-Ketoprogesterone",
+      "url": "/compounds/6-ketoprogesterone"
+    },
+    {
+      "name": "6-Paradol",
+      "url": "/compounds/6-paradol"
+    },
+    {
+      "name": "7-Hydroxymitragynine",
+      "url": "/compounds/7-hydroxymitragynine"
+    },
+    {
+      "name": "8-Chlorotheophylline",
+      "url": "/compounds/8-chlorotheophylline"
+    },
+    {
+      "name": "A-PHP",
+      "url": "/compounds/a-php"
+    },
+    {
+      "name": "A-PVP",
+      "url": "/compounds/a-pvp"
+    },
+    {
+      "name": "Abaloparatide",
+      "url": "/compounds/abaloparatide"
+    },
+    {
+      "name": "AC-90179",
+      "url": "/compounds/ac-90179"
+    },
+    {
+      "name": "Acaprazine",
+      "url": "/compounds/acaprazine"
+    },
+    {
+      "name": "Acediasulfone",
+      "url": "/compounds/acediasulfone"
+    },
+    {
+      "name": "Acefluranol",
+      "url": "/compounds/acefluranol"
+    },
+    {
+      "name": "Acepromazine",
+      "url": "/compounds/acepromazine"
+    },
+    {
+      "name": "Acetergamine",
+      "url": "/compounds/acetergamine"
+    },
+    {
+      "name": "Acetophenazine",
+      "url": "/compounds/acetophenazine"
+    },
+    {
+      "name": "Acetylfentanyl",
+      "url": "/compounds/acetylfentanyl"
+    },
+    {
+      "name": "Acipimox",
+      "url": "/compounds/acipimox"
+    },
+    {
+      "name": "Acivicin",
+      "url": "/compounds/acivicin"
+    },
+    {
+      "name": "Acyline",
+      "url": "/compounds/acyline"
+    },
+    {
+      "name": "Adarigiline",
+      "url": "/compounds/adarigiline"
+    },
+    {
+      "name": "Adatanserin",
+      "url": "/compounds/adatanserin"
+    },
+    {
+      "name": "Adecatumumab",
+      "url": "/compounds/adecatumumab"
+    },
+    {
+      "name": "Adiponectin",
+      "url": "/compounds/adiponectin"
+    },
+    {
+      "name": "Adipotide",
+      "url": "/compounds/adipotide"
+    },
+    {
+      "name": "ADL-5747",
+      "url": "/compounds/adl-5747"
+    },
+    {
+      "name": "Adrogolide",
+      "url": "/compounds/adrogolide"
+    },
+    {
+      "name": "ADX71441",
+      "url": "/compounds/adx71441"
+    },
+    {
+      "name": "Agaricus Blazei",
+      "url": "/compounds/agaricus-blazei"
+    },
+    {
+      "name": "Agarikon Mushroom",
+      "url": "/compounds/agarikon-mushroom"
+    },
+    {
+      "name": "AGN-1135",
+      "url": "/compounds/agn-1135"
+    },
+    {
+      "name": "AL-LAD",
+      "url": "/compounds/al-lad"
+    },
+    {
+      "name": "Alaproclate",
+      "url": "/compounds/alaproclate"
+    },
+    {
+      "name": "Albiglutide",
+      "url": "/compounds/albiglutide"
+    },
+    {
+      "name": "ALD-52",
+      "url": "/compounds/ald-52"
+    },
+    {
+      "name": "Aleglitazar",
+      "url": "/compounds/aleglitazar"
+    },
+    {
+      "name": "Alentemol",
+      "url": "/compounds/alentemol"
+    },
+    {
+      "name": "Aleph-1",
+      "url": "/compounds/aleph-1"
+    },
+    {
+      "name": "Alestramustine",
+      "url": "/compounds/alestramustine"
+    },
+    {
+      "name": "Alfaxalone",
+      "url": "/compounds/alfaxalone"
+    },
+    {
+      "name": "Alfetamine",
+      "url": "/compounds/alfetamine"
+    },
+    {
+      "name": "Algestone",
+      "url": "/compounds/algestone"
+    },
+    {
+      "name": "Algestone acetonide",
+      "url": "/compounds/algestone-acetonide"
+    },
+    {
+      "name": "Alifedrine",
+      "url": "/compounds/alifedrine"
+    },
+    {
+      "name": "Alisertib",
+      "url": "/compounds/alisertib"
+    },
+    {
+      "name": "Allopregnanolone",
+      "url": "/compounds/allopregnanolone"
+    },
+    {
+      "name": "Allotetrahydrocorticosterone",
+      "url": "/compounds/allotetrahydrocorticosterone"
+    },
+    {
+      "name": "Allyl Isothiocyanate",
+      "url": "/compounds/allyl-isothiocyanate"
+    },
+    {
+      "name": "Allylescaline",
+      "url": "/compounds/allylescaline"
+    },
+    {
+      "name": "Allyltestosterone",
+      "url": "/compounds/allyltestosterone"
+    },
+    {
+      "name": "Almestrone",
+      "url": "/compounds/almestrone"
+    },
+    {
+      "name": "Almorexant",
+      "url": "/compounds/almorexant"
+    },
+    {
+      "name": "Alniditan",
+      "url": "/compounds/alniditan"
+    },
+    {
+      "name": "Aloe Vera",
+      "url": "/compounds/aloe-vera"
+    },
+    {
+      "name": "Alovudine",
+      "url": "/compounds/alovudine"
+    },
+    {
+      "name": "Alpertine",
+      "url": "/compounds/alpertine"
+    },
+    {
+      "name": "Alpha-Estradiol",
+      "url": "/compounds/alpha-estradiol"
+    },
+    {
+      "name": "Alpha-Ketoglutarate (AKG)",
+      "url": "/compounds/alpha-ketoglutarate-akg"
+    },
+    {
+      "name": "Alpha-Mannans",
+      "url": "/compounds/alpha-mannans"
+    },
+    {
+      "name": "Alphadolone",
+      "url": "/compounds/alphadolone"
+    },
+    {
+      "name": "Alprazolam",
+      "url": "/compounds/alprazolam"
+    },
+    {
+      "name": "AM3506",
+      "url": "/compounds/am3506"
+    },
+    {
+      "name": "Amfecloral",
+      "url": "/compounds/amfecloral"
+    },
+    {
+      "name": "Amfonelic Acid",
+      "url": "/compounds/amfonelic-acid"
+    },
+    {
+      "name": "AMG 747 (Tilapertin)",
+      "url": "/compounds/amg-747-tilapertin"
+    },
+    {
+      "name": "Amibegron",
+      "url": "/compounds/amibegron"
+    },
+    {
+      "name": "Amineptine",
+      "url": "/compounds/amineptine"
+    },
+    {
+      "name": "Amoxapine",
+      "url": "/compounds/amoxapine"
+    },
+    {
+      "name": "AMT",
+      "url": "/compounds/amt"
+    },
+    {
+      "name": "Amylase",
+      "url": "/compounds/amylase"
+    },
+    {
+      "name": "AN6001",
+      "url": "/compounds/an6001"
+    },
+    {
+      "name": "Anandamide",
+      "url": "/compounds/anandamide"
+    },
+    {
+      "name": "Andrographis",
+      "url": "/compounds/andrographis"
+    },
+    {
+      "name": "Androstadienol",
+      "url": "/compounds/androstadienol"
+    },
+    {
+      "name": "Androstadienone",
+      "url": "/compounds/androstadienone"
+    },
+    {
+      "name": "Androstenediol",
+      "url": "/compounds/androstenediol"
+    },
+    {
+      "name": "Androstenol",
+      "url": "/compounds/androstenol"
+    },
+    {
+      "name": "Androstenone",
+      "url": "/compounds/androstenone"
+    },
+    {
+      "name": "Anserine",
+      "url": "/compounds/anserine"
+    },
+    {
+      "name": "Apimostinel",
+      "url": "/compounds/apimostinel"
+    },
+    {
+      "name": "Apremilast",
+      "url": "/compounds/apremilast"
+    },
+    {
+      "name": "Aptiganel",
+      "url": "/compounds/aptiganel"
+    },
+    {
+      "name": "Arcarine",
+      "url": "/compounds/arcarine"
+    },
+    {
+      "name": "Argireline",
+      "url": "/compounds/argireline"
+    },
+    {
+      "name": "Ariadne",
+      "url": "/compounds/ariadne"
+    },
+    {
+      "name": "Arketamine",
+      "url": "/compounds/arketamine"
+    },
+    {
+      "name": "ART27-13",
+      "url": "/compounds/art27-13"
+    },
+    {
+      "name": "Artemisinin",
+      "url": "/compounds/artemisinin"
+    },
+    {
+      "name": "Arzoxifene",
+      "url": "/compounds/arzoxifene"
+    },
+    {
+      "name": "AS-601811",
+      "url": "/compounds/as-601811"
+    },
+    {
+      "name": "ASC41",
+      "url": "/compounds/asc41"
+    },
+    {
+      "name": "Asenapine",
+      "url": "/compounds/asenapine"
+    },
+    {
+      "name": "Ashitaba",
+      "url": "/compounds/ashitaba"
+    },
+    {
+      "name": "Asimadoline",
+      "url": "/compounds/asimadoline"
+    },
+    {
+      "name": "Astra2959",
+      "url": "/compounds/astra2959"
+    },
+    {
+      "name": "Astragaloside IV",
+      "url": "/compounds/astragaloside-iv"
+    },
+    {
+      "name": "Astragalus",
+      "url": "/compounds/astragalus"
+    },
+    {
+      "name": "Astragalus Polysaccharides",
+      "url": "/compounds/astragalus-polysaccharides"
+    },
+    {
+      "name": "Atagabalin",
+      "url": "/compounds/atagabalin"
+    },
+    {
+      "name": "Atevirdine",
+      "url": "/compounds/atevirdine"
+    },
+    {
+      "name": "ATH-1105",
+      "url": "/compounds/ath-1105"
+    },
+    {
+      "name": "ATHX-105",
+      "url": "/compounds/athx-105"
+    },
+    {
+      "name": "Atibeprone",
+      "url": "/compounds/atibeprone"
+    },
+    {
+      "name": "Aticaprant",
+      "url": "/compounds/aticaprant"
+    },
+    {
+      "name": "Atiprosin",
+      "url": "/compounds/atiprosin"
+    },
+    {
+      "name": "ATR-258",
+      "url": "/compounds/atr-258"
+    },
+    {
+      "name": "Atrimustine",
+      "url": "/compounds/atrimustine"
+    },
+    {
+      "name": "Atropa belladonna",
+      "url": "/compounds/atropa-belladonna"
+    },
+    {
+      "name": "Atropine (ophthalmic)",
+      "url": "/compounds/atropine-ophthalmic"
+    },
+    {
+      "name": "ATX-GD-59",
+      "url": "/compounds/atx-gd-59"
+    },
+    {
+      "name": "AUT-00063",
+      "url": "/compounds/aut-00063"
+    },
+    {
+      "name": "AV-101",
+      "url": "/compounds/av-101"
+    },
+    {
+      "name": "Avasimibe",
+      "url": "/compounds/avasimibe"
+    },
+    {
+      "name": "Axomadol",
+      "url": "/compounds/axomadol"
+    },
+    {
+      "name": "Ayahuasca",
+      "url": "/compounds/ayahuasca"
+    },
+    {
+      "name": "AZD-1134",
+      "url": "/compounds/azd-1134"
+    },
+    {
+      "name": "AZD-2327",
+      "url": "/compounds/azd-2327"
+    },
+    {
+      "name": "AZD-3783",
+      "url": "/compounds/azd-3783"
+    },
+    {
+      "name": "AZD-7268",
+      "url": "/compounds/azd-7268"
+    },
+    {
+      "name": "Azepindole",
+      "url": "/compounds/azepindole"
+    },
+    {
+      "name": "Azipramine",
+      "url": "/compounds/azipramine"
+    },
+    {
+      "name": "B-193",
+      "url": "/compounds/b-193"
+    },
+    {
+      "name": "Bafetinib",
+      "url": "/compounds/bafetinib"
+    },
+    {
+      "name": "Baicalein",
+      "url": "/compounds/baicalein"
+    },
+    {
+      "name": "Baicalin",
+      "url": "/compounds/baicalin"
+    },
+    {
+      "name": "Bamaluzole",
+      "url": "/compounds/bamaluzole"
+    },
+    {
+      "name": "Banisteriopsis caapi",
+      "url": "/compounds/banisteriopsis-caapi"
+    },
+    {
+      "name": "Barusiban",
+      "url": "/compounds/barusiban"
+    },
+    {
+      "name": "BAY 60-7550",
+      "url": "/compounds/bay-60-7550"
+    },
+    {
+      "name": "BCAAs",
+      "url": "/compounds/bcaas"
+    },
+    {
+      "name": "Beetroot Extract",
+      "url": "/compounds/beetroot-extract"
+    },
+    {
+      "name": "Belinostat",
+      "url": "/compounds/belinostat"
+    },
+    {
+      "name": "Benperidol",
+      "url": "/compounds/benperidol"
+    },
+    {
+      "name": "Benztropine",
+      "url": "/compounds/benztropine"
+    },
+    {
+      "name": "Beta-Carotene",
+      "url": "/compounds/beta-carotene"
+    },
+    {
+      "name": "Beta-Glucans",
+      "url": "/compounds/beta-glucans"
+    },
+    {
+      "name": "Beta-Sitosterol",
+      "url": "/compounds/beta-sitosterol"
+    },
+    {
+      "name": "Betaine HCl",
+      "url": "/compounds/betaine-hcl"
+    },
+    {
+      "name": "Bevacizumab",
+      "url": "/compounds/bevacizumab"
+    },
+    {
+      "name": "BIA 10-2474",
+      "url": "/compounds/bia-10-2474"
+    },
+    {
+      "name": "Bifeprunox",
+      "url": "/compounds/bifeprunox"
+    },
+    {
+      "name": "Biperiden",
+      "url": "/compounds/biperiden"
+    },
+    {
+      "name": "Bitopertin",
+      "url": "/compounds/bitopertin"
+    },
+    {
+      "name": "Bitter Melon Extract",
+      "url": "/compounds/bitter-melon-extract"
+    },
+    {
+      "name": "Black Cohosh",
+      "url": "/compounds/black-cohosh"
+    },
+    {
+      "name": "Blonanserin",
+      "url": "/compounds/blonanserin"
+    },
+    {
+      "name": "Blue Lotus",
+      "url": "/compounds/blue-lotus"
+    },
+    {
+      "name": "BMS-564929",
+      "url": "/compounds/bms-564929"
+    },
+    {
+      "name": "Bone Broth Protein",
+      "url": "/compounds/bone-broth-protein"
+    },
+    {
+      "name": "Brexanolone",
+      "url": "/compounds/brexanolone"
+    },
+    {
+      "name": "Brexpiprazole",
+      "url": "/compounds/brexpiprazole"
+    },
+    {
+      "name": "Brilaroxazine",
+      "url": "/compounds/brilaroxazine"
+    },
+    {
+      "name": "Bromazepam",
+      "url": "/compounds/bromazepam"
+    },
+    {
+      "name": "Bromo-DragonFLY",
+      "url": "/compounds/bromo-dragonfly"
+    },
+    {
+      "name": "Bromperidol",
+      "url": "/compounds/bromperidol"
+    },
+    {
+      "name": "Brompheniramine",
+      "url": "/compounds/brompheniramine"
+    },
+    {
+      "name": "Bronchogen",
+      "url": "/compounds/bronchogen"
+    },
+    {
+      "name": "Bufotenine",
+      "url": "/compounds/bufotenine"
+    },
+    {
+      "name": "Butaperazine",
+      "url": "/compounds/butaperazine"
+    },
+    {
+      "name": "Butriptyline",
+      "url": "/compounds/butriptyline"
+    },
+    {
+      "name": "Butylone",
+      "url": "/compounds/butylone"
+    },
+    {
+      "name": "C60 Fullerene",
+      "url": "/compounds/c60-fullerene"
+    },
+    {
+      "name": "CAC-253",
+      "url": "/compounds/cac-253"
+    },
+    {
+      "name": "CAD-31",
+      "url": "/compounds/cad-31"
+    },
+    {
+      "name": "Calcium Alpha-Ketoglutarate",
+      "url": "/compounds/calcium-alpha-ketoglutarate"
+    },
+    {
+      "name": "Calcium Citrate",
+      "url": "/compounds/calcium-citrate"
+    },
+    {
+      "name": "Calcium L-Threonate",
+      "url": "/compounds/calcium-l-threonate"
+    },
+    {
+      "name": "Cannabichromene",
+      "url": "/compounds/cannabichromene"
+    },
+    {
+      "name": "Carpipramine",
+      "url": "/compounds/carpipramine"
+    },
+    {
+      "name": "Carvacrol",
+      "url": "/compounds/carvacrol"
+    },
+    {
+      "name": "Casein Protein",
+      "url": "/compounds/casein-protein"
+    },
+    {
+      "name": "Cat's Claw",
+      "url": "/compounds/cat-s-claw"
+    },
+    {
+      "name": "Cathinone",
+      "url": "/compounds/cathinone"
+    },
+    {
+      "name": "Catuaba",
+      "url": "/compounds/catuaba"
+    },
+    {
+      "name": "CBG",
+      "url": "/compounds/cbg"
+    },
+    {
+      "name": "Chaste Tree (Vitex)",
+      "url": "/compounds/chaste-tree-vitex"
+    },
+    {
+      "name": "Chitosan",
+      "url": "/compounds/chitosan"
+    },
+    {
+      "name": "Chlordiazepoxide",
+      "url": "/compounds/chlordiazepoxide"
+    },
+    {
+      "name": "Chlorella",
+      "url": "/compounds/chlorella"
+    },
+    {
+      "name": "Chlorogenic Acid",
+      "url": "/compounds/chlorogenic-acid"
+    },
+    {
+      "name": "Chlorpheniramine",
+      "url": "/compounds/chlorpheniramine"
+    },
+    {
+      "name": "Chlorphentermine",
+      "url": "/compounds/chlorphentermine"
+    },
+    {
+      "name": "Chlorproethazine",
+      "url": "/compounds/chlorproethazine"
+    },
+    {
+      "name": "Chlorpromazine",
+      "url": "/compounds/chlorpromazine"
+    },
+    {
+      "name": "Cilomilast",
+      "url": "/compounds/cilomilast"
+    },
+    {
+      "name": "Cisapride",
+      "url": "/compounds/cisapride"
+    },
+    {
+      "name": "Citalopram",
+      "url": "/compounds/citalopram"
+    },
+    {
+      "name": "Citrulline Malate",
+      "url": "/compounds/citrulline-malate"
+    },
+    {
+      "name": "Clobazam",
+      "url": "/compounds/clobazam"
+    },
+    {
+      "name": "Clobenzorex",
+      "url": "/compounds/clobenzorex"
+    },
+    {
+      "name": "Clocapramine",
+      "url": "/compounds/clocapramine"
+    },
+    {
+      "name": "Clonazepam",
+      "url": "/compounds/clonazepam"
+    },
+    {
+      "name": "Clonazolam",
+      "url": "/compounds/clonazolam"
+    },
+    {
+      "name": "Clopenthixol",
+      "url": "/compounds/clopenthixol"
+    },
+    {
+      "name": "Clorazepate",
+      "url": "/compounds/clorazepate"
+    },
+    {
+      "name": "Clorgyline",
+      "url": "/compounds/clorgyline"
+    },
+    {
+      "name": "Clotiapine",
+      "url": "/compounds/clotiapine"
+    },
+    {
+      "name": "Clozapine",
+      "url": "/compounds/clozapine"
+    },
+    {
+      "name": "Cocaine",
+      "url": "/compounds/cocaine"
+    },
+    {
+      "name": "Collagen Peptides",
+      "url": "/compounds/collagen-peptides"
+    },
+    {
+      "name": "Collagen Type II",
+      "url": "/compounds/collagen-type-ii"
+    },
+    {
+      "name": "Colostrum",
+      "url": "/compounds/colostrum"
+    },
+    {
+      "name": "Copper",
+      "url": "/compounds/copper"
+    },
+    {
+      "name": "Cordycepin",
+      "url": "/compounds/cordycepin"
+    },
+    {
+      "name": "CP-55,940",
+      "url": "/compounds/cp-55-940"
+    },
+    {
+      "name": "Crisaborole",
+      "url": "/compounds/crisaborole"
+    },
+    {
+      "name": "Cyamemazine",
+      "url": "/compounds/cyamemazine"
+    },
+    {
+      "name": "Cycloastragenol",
+      "url": "/compounds/cycloastragenol"
+    },
+    {
+      "name": "D-Chiro-Inositol",
+      "url": "/compounds/d-chiro-inositol"
+    },
+    {
+      "name": "DAA-1097",
+      "url": "/compounds/daa-1097"
+    },
+    {
+      "name": "Daidzein",
+      "url": "/compounds/daidzein"
+    },
+    {
+      "name": "Dandelion Root",
+      "url": "/compounds/dandelion-root"
+    },
+    {
+      "name": "Dapansutrile",
+      "url": "/compounds/dapansutrile"
+    },
+    {
+      "name": "Daridorexant",
+      "url": "/compounds/daridorexant"
+    },
+    {
+      "name": "Dasatinib",
+      "url": "/compounds/dasatinib"
+    },
+    {
+      "name": "Datura",
+      "url": "/compounds/datura"
+    },
+    {
+      "name": "Davunetide",
+      "url": "/compounds/davunetide"
+    },
+    {
+      "name": "Deazaflavin",
+      "url": "/compounds/deazaflavin"
+    },
+    {
+      "name": "Decapeptide-12",
+      "url": "/compounds/decapeptide-12"
+    },
+    {
+      "name": "Decoglurant",
+      "url": "/compounds/decoglurant"
+    },
+    {
+      "name": "Decylubiquinone",
+      "url": "/compounds/decylubiquinone"
+    },
+    {
+      "name": "Demoxytocin",
+      "url": "/compounds/demoxytocin"
+    },
+    {
+      "name": "Deoxycorticosterone",
+      "url": "/compounds/deoxycorticosterone"
+    },
+    {
+      "name": "Deramciclane",
+      "url": "/compounds/deramciclane"
+    },
+    {
+      "name": "Desacyl Ghrelin",
+      "url": "/compounds/desacyl-ghrelin"
+    },
+    {
+      "name": "Deschloroetizolam",
+      "url": "/compounds/deschloroetizolam"
+    },
+    {
+      "name": "Deschloroketamine",
+      "url": "/compounds/deschloroketamine"
+    },
+    {
+      "name": "Desipramine",
+      "url": "/compounds/desipramine"
+    },
+    {
+      "name": "Desomorphine",
+      "url": "/compounds/desomorphine"
+    },
+    {
+      "name": "Desoxypipradrol",
+      "url": "/compounds/desoxypipradrol"
+    },
+    {
+      "name": "Desvenlafaxine",
+      "url": "/compounds/desvenlafaxine"
+    },
+    {
+      "name": "DET",
+      "url": "/compounds/det"
+    },
+    {
+      "name": "Devil's Claw",
+      "url": "/compounds/devil-s-claw"
+    },
+    {
+      "name": "Dexmedetomidine",
+      "url": "/compounds/dexmedetomidine"
+    },
+    {
+      "name": "Dexpramipexole",
+      "url": "/compounds/dexpramipexole"
+    },
+    {
+      "name": "Dextromethorphan",
+      "url": "/compounds/dextromethorphan"
+    },
+    {
+      "name": "DGL",
+      "url": "/compounds/dgl"
+    },
+    {
+      "name": "Diacca",
+      "url": "/compounds/diacca"
+    },
+    {
+      "name": "Dibenzepin",
+      "url": "/compounds/dibenzepin"
+    },
+    {
+      "name": "Dichloropane",
+      "url": "/compounds/dichloropane"
+    },
+    {
+      "name": "Diclazepam",
+      "url": "/compounds/diclazepam"
+    },
+    {
+      "name": "Difamilast",
+      "url": "/compounds/difamilast"
+    },
+    {
+      "name": "Dihydroergocristine",
+      "url": "/compounds/dihydroergocristine"
+    },
+    {
+      "name": "Dihydroergocryptine",
+      "url": "/compounds/dihydroergocryptine"
+    },
+    {
+      "name": "Dimenhydrinate",
+      "url": "/compounds/dimenhydrinate"
+    },
+    {
+      "name": "Dimetacrine",
+      "url": "/compounds/dimetacrine"
+    },
+    {
+      "name": "Diosmin",
+      "url": "/compounds/diosmin"
+    },
+    {
+      "name": "Diphenhydramine",
+      "url": "/compounds/diphenhydramine"
+    },
+    {
+      "name": "DiPT",
+      "url": "/compounds/dipt"
+    },
+    {
+      "name": "Dixyrazine",
+      "url": "/compounds/dixyrazine"
+    },
+    {
+      "name": "DOB",
+      "url": "/compounds/dob"
+    },
+    {
+      "name": "DOC",
+      "url": "/compounds/doc"
+    },
+    {
+      "name": "DOI",
+      "url": "/compounds/doi"
+    },
+    {
+      "name": "DOM",
+      "url": "/compounds/dom"
+    },
+    {
+      "name": "Dosulepin",
+      "url": "/compounds/dosulepin"
+    },
+    {
+      "name": "Doxepin",
+      "url": "/compounds/doxepin"
+    },
+    {
+      "name": "Doxylamine",
+      "url": "/compounds/doxylamine"
+    },
+    {
+      "name": "DPT",
+      "url": "/compounds/dpt"
+    },
+    {
+      "name": "Dronabinol",
+      "url": "/compounds/dronabinol"
+    },
+    {
+      "name": "Droperidol",
+      "url": "/compounds/droperidol"
+    },
+    {
+      "name": "Dyphylline",
+      "url": "/compounds/dyphylline"
+    },
+    {
+      "name": "E-6837",
+      "url": "/compounds/e-6837"
+    },
+    {
+      "name": "Edaravone",
+      "url": "/compounds/edaravone"
+    },
+    {
+      "name": "Eleuthero",
+      "url": "/compounds/eleuthero"
+    },
+    {
+      "name": "Eliprodil",
+      "url": "/compounds/eliprodil"
+    },
+    {
+      "name": "Elzasonan",
+      "url": "/compounds/elzasonan"
+    },
+    {
+      "name": "Enprofylline",
+      "url": "/compounds/enprofylline"
+    },
+    {
+      "name": "ENT-A011",
+      "url": "/compounds/ent-a011"
+    },
+    {
+      "name": "Entinostat",
+      "url": "/compounds/entinostat"
+    },
+    {
+      "name": "Ephedrine",
+      "url": "/compounds/ephedrine"
+    },
+    {
+      "name": "Ephylone",
+      "url": "/compounds/ephylone"
+    },
+    {
+      "name": "Epipregnanolone",
+      "url": "/compounds/epipregnanolone"
+    },
+    {
+      "name": "Epristeride",
+      "url": "/compounds/epristeride"
+    },
+    {
+      "name": "Erdafitinib",
+      "url": "/compounds/erdafitinib"
+    },
+    {
+      "name": "Ergine",
+      "url": "/compounds/ergine"
+    },
+    {
+      "name": "Ergocalciferol",
+      "url": "/compounds/ergocalciferol"
+    },
+    {
+      "name": "Erucin",
+      "url": "/compounds/erucin"
+    },
+    {
+      "name": "Escaline",
+      "url": "/compounds/escaline"
+    },
+    {
+      "name": "Esketamine",
+      "url": "/compounds/esketamine"
+    },
+    {
+      "name": "Esmethadone",
+      "url": "/compounds/esmethadone"
+    },
+    {
+      "name": "Esmirtazapine",
+      "url": "/compounds/esmirtazapine"
+    },
+    {
+      "name": "Estazolam",
+      "url": "/compounds/estazolam"
+    },
+    {
+      "name": "Estratetraenol",
+      "url": "/compounds/estratetraenol"
+    },
+    {
+      "name": "ETH-CAT",
+      "url": "/compounds/eth-cat"
+    },
+    {
+      "name": "ETH-LAD",
+      "url": "/compounds/eth-lad"
+    },
+    {
+      "name": "Ethomersol",
+      "url": "/compounds/ethomersol"
+    },
+    {
+      "name": "Ethylmorphine",
+      "url": "/compounds/ethylmorphine"
+    },
+    {
+      "name": "Ethylone",
+      "url": "/compounds/ethylone"
+    },
+    {
+      "name": "Ethylphenidate",
+      "url": "/compounds/ethylphenidate"
+    },
+    {
+      "name": "Etiocholanolone",
+      "url": "/compounds/etiocholanolone"
+    },
+    {
+      "name": "Etizolam",
+      "url": "/compounds/etizolam"
+    },
+    {
+      "name": "Etoperidone",
+      "url": "/compounds/etoperidone"
+    },
+    {
+      "name": "Everolimus",
+      "url": "/compounds/everolimus"
+    },
+    {
+      "name": "Evodiamine",
+      "url": "/compounds/evodiamine"
+    },
+    {
+      "name": "Exenatide",
+      "url": "/compounds/exenatide"
+    },
+    {
+      "name": "F-Phenibut",
+      "url": "/compounds/f-phenibut"
+    },
+    {
+      "name": "FAD",
+      "url": "/compounds/fad"
+    },
+    {
+      "name": "Fasedienol",
+      "url": "/compounds/fasedienol"
+    },
+    {
+      "name": "Fenethylline",
+      "url": "/compounds/fenethylline"
+    },
+    {
+      "name": "Fenfluramine",
+      "url": "/compounds/fenfluramine"
+    },
+    {
+      "name": "Fennel",
+      "url": "/compounds/fennel"
+    },
+    {
+      "name": "Fenproporex",
+      "url": "/compounds/fenproporex"
+    },
+    {
+      "name": "Ferulic Acid",
+      "url": "/compounds/ferulic-acid"
+    },
+    {
+      "name": "Filorexant",
+      "url": "/compounds/filorexant"
+    },
+    {
+      "name": "Flualprazolam",
+      "url": "/compounds/flualprazolam"
+    },
+    {
+      "name": "Fluanisone",
+      "url": "/compounds/fluanisone"
+    },
+    {
+      "name": "Flubromazepam",
+      "url": "/compounds/flubromazepam"
+    },
+    {
+      "name": "Flubromazolam",
+      "url": "/compounds/flubromazolam"
+    },
+    {
+      "name": "Flunitrazepam",
+      "url": "/compounds/flunitrazepam"
+    },
+    {
+      "name": "Flunitrazolam",
+      "url": "/compounds/flunitrazolam"
+    },
+    {
+      "name": "Flupentixol",
+      "url": "/compounds/flupentixol"
+    },
+    {
+      "name": "Fluphenazine",
+      "url": "/compounds/fluphenazine"
+    },
+    {
+      "name": "Flurbiprofen",
+      "url": "/compounds/flurbiprofen"
+    },
+    {
+      "name": "Fluspirilene",
+      "url": "/compounds/fluspirilene"
+    },
+    {
+      "name": "FMN",
+      "url": "/compounds/fmn"
+    },
+    {
+      "name": "Follistatin 315",
+      "url": "/compounds/follistatin-315"
+    },
+    {
+      "name": "Fosigotifator",
+      "url": "/compounds/fosigotifator"
+    },
+    {
+      "name": "Fucoidan",
+      "url": "/compounds/fucoidan"
+    },
+    {
+      "name": "Fulvic Acid",
+      "url": "/compounds/fulvic-acid"
+    },
+    {
+      "name": "Gabapentin enacarbil",
+      "url": "/compounds/gabapentin-enacarbil"
+    },
+    {
+      "name": "Gacyclidine",
+      "url": "/compounds/gacyclidine"
+    },
+    {
+      "name": "Galanin-like Peptide (GALP)",
+      "url": "/compounds/galanin-like-peptide-galp"
+    },
+    {
+      "name": "Gallein",
+      "url": "/compounds/gallein"
+    },
+    {
+      "name": "Gambogic amide",
+      "url": "/compounds/gambogic-amide"
+    },
+    {
+      "name": "Ganaxolone",
+      "url": "/compounds/ganaxolone"
+    },
+    {
+      "name": "GBL",
+      "url": "/compounds/gbl"
+    },
+    {
+      "name": "GDF-11",
+      "url": "/compounds/gdf-11"
+    },
+    {
+      "name": "Gelatin",
+      "url": "/compounds/gelatin"
+    },
+    {
+      "name": "Genistein",
+      "url": "/compounds/genistein"
+    },
+    {
+      "name": "Gepirone",
+      "url": "/compounds/gepirone"
+    },
+    {
+      "name": "GHB",
+      "url": "/compounds/ghb"
+    },
+    {
+      "name": "Ghrelin",
+      "url": "/compounds/ghrelin"
+    },
+    {
+      "name": "Gidazepam",
+      "url": "/compounds/gidazepam"
+    },
+    {
+      "name": "GK-2",
+      "url": "/compounds/gk-2"
+    },
+    {
+      "name": "GLA",
+      "url": "/compounds/gla"
+    },
+    {
+      "name": "GLPG-0492",
+      "url": "/compounds/glpg-0492"
+    },
+    {
+      "name": "Goralatide",
+      "url": "/compounds/goralatide"
+    },
+    {
+      "name": "Grayanotoxin",
+      "url": "/compounds/grayanotoxin"
+    },
+    {
+      "name": "GSB-106",
+      "url": "/compounds/gsb-106"
+    },
+    {
+      "name": "GSK-2849466",
+      "url": "/compounds/gsk-2849466"
+    },
+    {
+      "name": "GSK-971086",
+      "url": "/compounds/gsk-971086"
+    },
+    {
+      "name": "GTX-027",
+      "url": "/compounds/gtx-027"
+    },
+    {
+      "name": "GV1001",
+      "url": "/compounds/gv1001"
+    },
+    {
+      "name": "Haloperidol",
+      "url": "/compounds/haloperidol"
+    },
+    {
+      "name": "Harmaline",
+      "url": "/compounds/harmaline"
+    },
+    {
+      "name": "Harmine",
+      "url": "/compounds/harmine"
+    },
+    {
+      "name": "Hawthorn",
+      "url": "/compounds/hawthorn"
+    },
+    {
+      "name": "He Shou Wu",
+      "url": "/compounds/he-shou-wu"
+    },
+    {
+      "name": "Hericenone B",
+      "url": "/compounds/hericenone-b"
+    },
+    {
+      "name": "Hexedrone",
+      "url": "/compounds/hexedrone"
+    },
+    {
+      "name": "HNG (S14G-Humanin)",
+      "url": "/compounds/hng-s14g-humanin"
+    },
+    {
+      "name": "Hordenine",
+      "url": "/compounds/hordenine"
+    },
+    {
+      "name": "HU-210",
+      "url": "/compounds/hu-210"
+    },
+    {
+      "name": "HU-308",
+      "url": "/compounds/hu-308"
+    },
+    {
+      "name": "Human Relaxin-2",
+      "url": "/compounds/human-relaxin-2"
+    },
+    {
+      "name": "Humic Acid",
+      "url": "/compounds/humic-acid"
+    },
+    {
+      "name": "HXE",
+      "url": "/compounds/hxe"
+    },
+    {
+      "name": "Hydromorphone",
+      "url": "/compounds/hydromorphone"
+    },
+    {
+      "name": "Hydroxydione",
+      "url": "/compounds/hydroxydione"
+    },
+    {
+      "name": "Hydroxytyrosol",
+      "url": "/compounds/hydroxytyrosol"
+    },
+    {
+      "name": "Hyoscyamine",
+      "url": "/compounds/hyoscyamine"
+    },
+    {
+      "name": "Hyperforin",
+      "url": "/compounds/hyperforin"
+    },
+    {
+      "name": "Hypericin",
+      "url": "/compounds/hypericin"
+    },
+    {
+      "name": "I3C",
+      "url": "/compounds/i3c"
+    },
+    {
+      "name": "IBMX",
+      "url": "/compounds/ibmx"
+    },
+    {
+      "name": "Ibogaine",
+      "url": "/compounds/ibogaine"
+    },
+    {
+      "name": "Ibudilast",
+      "url": "/compounds/ibudilast"
+    },
+    {
+      "name": "IGF-1",
+      "url": "/compounds/igf-1"
+    },
+    {
+      "name": "Iloperidone",
+      "url": "/compounds/iloperidone"
+    },
+    {
+      "name": "Imidazenil",
+      "url": "/compounds/imidazenil"
+    },
+    {
+      "name": "Imipramine",
+      "url": "/compounds/imipramine"
+    },
+    {
+      "name": "Imipramine Oxide",
+      "url": "/compounds/imipramine-oxide"
+    },
+    {
+      "name": "Immunoglobulins",
+      "url": "/compounds/immunoglobulins"
+    },
+    {
+      "name": "INT131",
+      "url": "/compounds/int131"
+    },
+    {
+      "name": "Iodine",
+      "url": "/compounds/iodine"
+    },
+    {
+      "name": "Iprindole",
+      "url": "/compounds/iprindole"
+    },
+    {
+      "name": "Iproclozide",
+      "url": "/compounds/iproclozide"
+    },
+    {
+      "name": "Iproniazid",
+      "url": "/compounds/iproniazid"
+    },
+    {
+      "name": "Irisin",
+      "url": "/compounds/irisin"
+    },
+    {
+      "name": "Isocarboxazid",
+      "url": "/compounds/isocarboxazid"
+    },
+    {
+      "name": "Itruvone",
+      "url": "/compounds/itruvone"
+    },
+    {
+      "name": "JBSNF-000088",
+      "url": "/compounds/jbsnf-000088"
+    },
+    {
+      "name": "Jiaogulan",
+      "url": "/compounds/jiaogulan"
+    },
+    {
+      "name": "JJC8-091",
+      "url": "/compounds/jjc8-091"
+    },
+    {
+      "name": "JNJ-54717793",
+      "url": "/compounds/jnj-54717793"
+    },
+    {
+      "name": "Jujube",
+      "url": "/compounds/jujube"
+    },
+    {
+      "name": "JWH-018",
+      "url": "/compounds/jwh-018"
+    },
+    {
+      "name": "JWH-210",
+      "url": "/compounds/jwh-210"
+    },
+    {
+      "name": "JXL082",
+      "url": "/compounds/jxl082"
+    },
+    {
+      "name": "JZL195",
+      "url": "/compounds/jzl195"
+    },
+    {
+      "name": "Kaempferol",
+      "url": "/compounds/kaempferol"
+    },
+    {
+      "name": "KCF-18",
+      "url": "/compounds/kcf-18"
+    },
+    {
+      "name": "Keraxidil",
+      "url": "/compounds/keraxidil"
+    },
+    {
+      "name": "Klotho",
+      "url": "/compounds/klotho"
+    },
+    {
+      "name": "Kratom",
+      "url": "/compounds/kratom"
+    },
+    {
+      "name": "L-Methionine",
+      "url": "/compounds/l-methionine"
+    },
+    {
+      "name": "Lactase",
+      "url": "/compounds/lactase"
+    },
+    {
+      "name": "LAE-32",
+      "url": "/compounds/lae-32"
+    },
+    {
+      "name": "Laminarin",
+      "url": "/compounds/laminarin"
+    },
+    {
+      "name": "Lanicemine",
+      "url": "/compounds/lanicemine"
+    },
+    {
+      "name": "Lanosterol",
+      "url": "/compounds/lanosterol"
+    },
+    {
+      "name": "Lavender",
+      "url": "/compounds/lavender"
+    },
+    {
+      "name": "Levoamphetamine",
+      "url": "/compounds/levoamphetamine"
+    },
+    {
+      "name": "Levomepromazine",
+      "url": "/compounds/levomepromazine"
+    },
+    {
+      "name": "Levomilnacipran",
+      "url": "/compounds/levomilnacipran"
+    },
+    {
+      "name": "Levosulpiride",
+      "url": "/compounds/levosulpiride"
+    },
+    {
+      "name": "Limonene",
+      "url": "/compounds/limonene"
+    },
+    {
+      "name": "Linalool",
+      "url": "/compounds/linalool"
+    },
+    {
+      "name": "Lipase",
+      "url": "/compounds/lipase"
+    },
+    {
+      "name": "Lithium",
+      "url": "/compounds/lithium"
+    },
+    {
+      "name": "Lithium Aspartate",
+      "url": "/compounds/lithium-aspartate"
+    },
+    {
+      "name": "Lithium Chloride",
+      "url": "/compounds/lithium-chloride"
+    },
+    {
+      "name": "Lithium Citrate",
+      "url": "/compounds/lithium-citrate"
+    },
+    {
+      "name": "Lithium in Drinking Water",
+      "url": "/compounds/lithium-in-drinking-water"
+    },
+    {
+      "name": "Lithium Sulfate",
+      "url": "/compounds/lithium-sulfate"
+    },
+    {
+      "name": "LM22A-4",
+      "url": "/compounds/lm22a-4"
+    },
+    {
+      "name": "LM22B-10",
+      "url": "/compounds/lm22b-10"
+    },
+    {
+      "name": "Lofepramine",
+      "url": "/compounds/lofepramine"
+    },
+    {
+      "name": "Lorazepam",
+      "url": "/compounds/lorazepam"
+    },
+    {
+      "name": "Loxapine",
+      "url": "/compounds/loxapine"
+    },
+    {
+      "name": "LSM-775",
+      "url": "/compounds/lsm-775"
+    },
+    {
+      "name": "LSZ",
+      "url": "/compounds/lsz"
+    },
+    {
+      "name": "Lumateperone",
+      "url": "/compounds/lumateperone"
+    },
+    {
+      "name": "Lumbrokinase",
+      "url": "/compounds/lumbrokinase"
+    },
+    {
+      "name": "Lunasin",
+      "url": "/compounds/lunasin"
+    },
+    {
+      "name": "Lurasidone",
+      "url": "/compounds/lurasidone"
+    },
+    {
+      "name": "Magnesium Aspartate",
+      "url": "/compounds/magnesium-aspartate"
+    },
+    {
+      "name": "Magnesium Carbonate",
+      "url": "/compounds/magnesium-carbonate"
+    },
+    {
+      "name": "Magnesium Gluconate",
+      "url": "/compounds/magnesium-gluconate"
+    },
+    {
+      "name": "Magnesium Hydroxide",
+      "url": "/compounds/magnesium-hydroxide"
+    },
+    {
+      "name": "Magnesium Lactate",
+      "url": "/compounds/magnesium-lactate"
+    },
+    {
+      "name": "Malic Acid",
+      "url": "/compounds/malic-acid"
+    },
+    {
+      "name": "Maprotiline",
+      "url": "/compounds/maprotiline"
+    },
+    {
+      "name": "Marshmallow Root",
+      "url": "/compounds/marshmallow-root"
+    },
+    {
+      "name": "MCC950",
+      "url": "/compounds/mcc950"
+    },
+    {
+      "name": "MCPP",
+      "url": "/compounds/mcpp"
+    },
+    {
+      "name": "MDA",
+      "url": "/compounds/mda"
+    },
+    {
+      "name": "MDAI",
+      "url": "/compounds/mdai"
+    },
+    {
+      "name": "MDEA",
+      "url": "/compounds/mdea"
+    },
+    {
+      "name": "MDMB-4en-PINACA",
+      "url": "/compounds/mdmb-4en-pinaca"
+    },
+    {
+      "name": "MDPV",
+      "url": "/compounds/mdpv"
+    },
+    {
+      "name": "Meclizine",
+      "url": "/compounds/meclizine"
+    },
+    {
+      "name": "Medifoxamine",
+      "url": "/compounds/medifoxamine"
+    },
+    {
+      "name": "Mefenorex",
+      "url": "/compounds/mefenorex"
+    },
+    {
+      "name": "Melitracen",
+      "url": "/compounds/melitracen"
+    },
+    {
+      "name": "Melperone",
+      "url": "/compounds/melperone"
+    },
+    {
+      "name": "Menthol",
+      "url": "/compounds/menthol"
+    },
+    {
+      "name": "MEPB",
+      "url": "/compounds/mepb"
+    },
+    {
+      "name": "Mephedrone",
+      "url": "/compounds/mephedrone"
+    },
+    {
+      "name": "Mephenaqualone",
+      "url": "/compounds/mephenaqualone"
+    },
+    {
+      "name": "Mescaline",
+      "url": "/compounds/mescaline"
+    },
+    {
+      "name": "Mesembrine",
+      "url": "/compounds/mesembrine"
+    },
+    {
+      "name": "Mesoridazine",
+      "url": "/compounds/mesoridazine"
+    },
+    {
+      "name": "MET",
+      "url": "/compounds/met"
+    },
+    {
+      "name": "Methallylescaline",
+      "url": "/compounds/methallylescaline"
+    },
+    {
+      "name": "Methaqualone",
+      "url": "/compounds/methaqualone"
+    },
+    {
+      "name": "Methcathinone",
+      "url": "/compounds/methcathinone"
+    },
+    {
+      "name": "Methiopropamine",
+      "url": "/compounds/methiopropamine"
+    },
+    {
+      "name": "Methoxetamine",
+      "url": "/compounds/methoxetamine"
+    },
+    {
+      "name": "Methylnaphthidate",
+      "url": "/compounds/methylnaphthidate"
+    },
+    {
+      "name": "Methylone",
+      "url": "/compounds/methylone"
+    },
+    {
+      "name": "Metizolam",
+      "url": "/compounds/metizolam"
+    },
+    {
+      "name": "Mexedrone",
+      "url": "/compounds/mexedrone"
+    },
+    {
+      "name": "Mianserin",
+      "url": "/compounds/mianserin"
+    },
+    {
+      "name": "Midazolam",
+      "url": "/compounds/midazolam"
+    },
+    {
+      "name": "MIJ821",
+      "url": "/compounds/mij821"
+    },
+    {
+      "name": "Milnacipran",
+      "url": "/compounds/milnacipran"
+    },
+    {
+      "name": "MIN-101 (Roluperidone)",
+      "url": "/compounds/min-101-roluperidone"
+    },
+    {
+      "name": "Minaprine",
+      "url": "/compounds/minaprine"
+    },
+    {
+      "name": "Minaxolone",
+      "url": "/compounds/minaxolone"
+    },
+    {
+      "name": "Minesapride",
+      "url": "/compounds/minesapride"
+    },
+    {
+      "name": "MiPLA",
+      "url": "/compounds/mipla"
+    },
+    {
+      "name": "MiPT",
+      "url": "/compounds/mipt"
+    },
+    {
+      "name": "MitoTEMPO",
+      "url": "/compounds/mitotempo"
+    },
+    {
+      "name": "MK-1064",
+      "url": "/compounds/mk-1064"
+    },
+    {
+      "name": "MK-3984",
+      "url": "/compounds/mk-3984"
+    },
+    {
+      "name": "Moclobemide",
+      "url": "/compounds/moclobemide"
+    },
+    {
+      "name": "Molindone",
+      "url": "/compounds/molindone"
+    },
+    {
+      "name": "Moperone",
+      "url": "/compounds/moperone"
+    },
+    {
+      "name": "Mosapramine",
+      "url": "/compounds/mosapramine"
+    },
+    {
+      "name": "MPT",
+      "url": "/compounds/mpt"
+    },
+    {
+      "name": "MTEP",
+      "url": "/compounds/mtep"
+    },
+    {
+      "name": "Muscarinic Toxin 7",
+      "url": "/compounds/muscarinic-toxin-7"
+    },
+    {
+      "name": "Muscimol",
+      "url": "/compounds/muscimol"
+    },
+    {
+      "name": "MXiPr",
+      "url": "/compounds/mxipr"
+    },
+    {
+      "name": "Myricetin",
+      "url": "/compounds/myricetin"
+    },
+    {
+      "name": "N-Acetyl Epitalon",
+      "url": "/compounds/n-acetyl-epitalon"
+    },
+    {
+      "name": "N-Acetyl KPV",
+      "url": "/compounds/n-acetyl-kpv"
+    },
+    {
+      "name": "N-Ethyl-Cypenamine",
+      "url": "/compounds/n-ethyl-cypenamine"
+    },
+    {
+      "name": "N-Ethylhexedrone",
+      "url": "/compounds/n-ethylhexedrone"
+    },
+    {
+      "name": "N-Phenethyl Dimethylamine",
+      "url": "/compounds/n-phenethyl-dimethylamine"
+    },
+    {
+      "name": "Nabilone",
+      "url": "/compounds/nabilone"
+    },
+    {
+      "name": "Naronapride",
+      "url": "/compounds/naronapride"
+    },
+    {
+      "name": "Nefazodone",
+      "url": "/compounds/nefazodone"
+    },
+    {
+      "name": "Nelivaptan",
+      "url": "/compounds/nelivaptan"
+    },
+    {
+      "name": "Nemonapride",
+      "url": "/compounds/nemonapride"
+    },
+    {
+      "name": "Neohesperidin",
+      "url": "/compounds/neohesperidin"
+    },
+    {
+      "name": "Nialamide",
+      "url": "/compounds/nialamide"
+    },
+    {
+      "name": "Nifoxipam",
+      "url": "/compounds/nifoxipam"
+    },
+    {
+      "name": "Nitromemantine",
+      "url": "/compounds/nitromemantine"
+    },
+    {
+      "name": "Nitrous oxide",
+      "url": "/compounds/nitrous-oxide"
+    },
+    {
+      "name": "Nivasorexant",
+      "url": "/compounds/nivasorexant"
+    },
+    {
+      "name": "NM-2-AI",
+      "url": "/compounds/nm-2-ai"
+    },
+    {
+      "name": "NMDA",
+      "url": "/compounds/nmda"
+    },
+    {
+      "name": "Nomifensine",
+      "url": "/compounds/nomifensine"
+    },
+    {
+      "name": "Nootkatone",
+      "url": "/compounds/nootkatone"
+    },
+    {
+      "name": "Norbinaltorphimine",
+      "url": "/compounds/norbinaltorphimine"
+    },
+    {
+      "name": "Norephedrine",
+      "url": "/compounds/norephedrine"
+    },
+    {
+      "name": "Norketamine",
+      "url": "/compounds/norketamine"
+    },
+    {
+      "name": "NS-2359",
+      "url": "/compounds/ns-2359"
+    },
+    {
+      "name": "Nutmeg",
+      "url": "/compounds/nutmeg"
+    },
+    {
+      "name": "O-PCE",
+      "url": "/compounds/o-pce"
+    },
+    {
+      "name": "Ocaperidone",
+      "url": "/compounds/ocaperidone"
+    },
+    {
+      "name": "OL-135",
+      "url": "/compounds/ol-135"
+    },
+    {
+      "name": "Olanzapine and Samidorphan",
+      "url": "/compounds/olanzapine-and-samidorphan"
+    },
+    {
+      "name": "Oleic Acid",
+      "url": "/compounds/oleic-acid"
+    },
+    {
+      "name": "Olesoxime",
+      "url": "/compounds/olesoxime"
+    },
+    {
+      "name": "Oleuropein",
+      "url": "/compounds/oleuropein"
+    },
+    {
+      "name": "Olive Leaf Extract",
+      "url": "/compounds/olive-leaf-extract"
+    },
+    {
+      "name": "Omalizumab",
+      "url": "/compounds/omalizumab"
+    },
+    {
+      "name": "Omaveloxolone",
+      "url": "/compounds/omaveloxolone"
+    },
+    {
+      "name": "Opicapone",
+      "url": "/compounds/opicapone"
+    },
+    {
+      "name": "Opipramol",
+      "url": "/compounds/opipramol"
+    },
+    {
+      "name": "Org 20599",
+      "url": "/compounds/org-20599"
+    },
+    {
+      "name": "Org 21465",
+      "url": "/compounds/org-21465"
+    },
+    {
+      "name": "Org 25935",
+      "url": "/compounds/org-25935"
+    },
+    {
+      "name": "Org 34517",
+      "url": "/compounds/org-34517"
+    },
+    {
+      "name": "ORG-43902",
+      "url": "/compounds/org-43902"
+    },
+    {
+      "name": "Ormeloxifene",
+      "url": "/compounds/ormeloxifene"
+    },
+    {
+      "name": "Orphenadrine",
+      "url": "/compounds/orphenadrine"
+    },
+    {
+      "name": "Oxaflozane",
+      "url": "/compounds/oxaflozane"
+    },
+    {
+      "name": "Oxaloacetate",
+      "url": "/compounds/oxaloacetate"
+    },
+    {
+      "name": "Oxazepam",
+      "url": "/compounds/oxazepam"
+    },
+    {
+      "name": "Oxymorphone",
+      "url": "/compounds/oxymorphone"
+    },
+    {
+      "name": "Oxypertine",
+      "url": "/compounds/oxypertine"
+    },
+    {
+      "name": "P7C3-S243",
+      "url": "/compounds/p7c3-s243"
+    },
+    {
+      "name": "Pal-GHK (Palmitoyl Tripeptide-1)",
+      "url": "/compounds/pal-ghk-palmitoyl-tripeptide-1"
+    },
+    {
+      "name": "Paliperidone",
+      "url": "/compounds/paliperidone"
+    },
+    {
+      "name": "Palmitoyl Hexapeptide-12",
+      "url": "/compounds/palmitoyl-hexapeptide-12"
+    },
+    {
+      "name": "Palmitoyl Tetrapeptide-7",
+      "url": "/compounds/palmitoyl-tetrapeptide-7"
+    },
+    {
+      "name": "Pancragen",
+      "url": "/compounds/pancragen"
+    },
+    {
+      "name": "Panobinostat",
+      "url": "/compounds/panobinostat"
+    },
+    {
+      "name": "Papain",
+      "url": "/compounds/papain"
+    },
+    {
+      "name": "PARGY-LAD",
+      "url": "/compounds/pargy-lad"
+    },
+    {
+      "name": "Parthenolide",
+      "url": "/compounds/parthenolide"
+    },
+    {
+      "name": "PEA-P",
+      "url": "/compounds/pea-p"
+    },
+    {
+      "name": "Pemafibrate",
+      "url": "/compounds/pemafibrate"
+    },
+    {
+      "name": "Pemoline",
+      "url": "/compounds/pemoline"
+    },
+    {
+      "name": "Penfluridol",
+      "url": "/compounds/penfluridol"
+    },
+    {
+      "name": "Pentedrone",
+      "url": "/compounds/pentedrone"
+    },
+    {
+      "name": "Pentobarbital",
+      "url": "/compounds/pentobarbital"
+    },
+    {
+      "name": "Peppermint Oil",
+      "url": "/compounds/peppermint-oil"
+    },
+    {
+      "name": "Perazine",
+      "url": "/compounds/perazine"
+    },
+    {
+      "name": "Periciazine",
+      "url": "/compounds/periciazine"
+    },
+    {
+      "name": "Perospirone",
+      "url": "/compounds/perospirone"
+    },
+    {
+      "name": "Perphenazine",
+      "url": "/compounds/perphenazine"
+    },
+    {
+      "name": "Pethidine",
+      "url": "/compounds/pethidine"
+    },
+    {
+      "name": "Petrelintide",
+      "url": "/compounds/petrelintide"
+    },
+    {
+      "name": "PF-04457845",
+      "url": "/compounds/pf-04457845"
+    },
+    {
+      "name": "PF-3845",
+      "url": "/compounds/pf-3845"
+    },
+    {
+      "name": "Phenazepam",
+      "url": "/compounds/phenazepam"
+    },
+    {
+      "name": "Phenelzine",
+      "url": "/compounds/phenelzine"
+    },
+    {
+      "name": "Phenethyl Isothiocyanate",
+      "url": "/compounds/phenethyl-isothiocyanate"
+    },
+    {
+      "name": "Phenobarbital",
+      "url": "/compounds/phenobarbital"
+    },
+    {
+      "name": "Phentermine",
+      "url": "/compounds/phentermine"
+    },
+    {
+      "name": "Phenylethylidenehydrazine",
+      "url": "/compounds/phenylethylidenehydrazine"
+    },
+    {
+      "name": "Phloretin",
+      "url": "/compounds/phloretin"
+    },
+    {
+      "name": "Phylloquinone",
+      "url": "/compounds/phylloquinone"
+    },
+    {
+      "name": "Piceatannol",
+      "url": "/compounds/piceatannol"
+    },
+    {
+      "name": "Piclamilast",
+      "url": "/compounds/piclamilast"
+    },
+    {
+      "name": "Pimavanserin",
+      "url": "/compounds/pimavanserin"
+    },
+    {
+      "name": "Pimozide",
+      "url": "/compounds/pimozide"
+    },
+    {
+      "name": "Pindolol",
+      "url": "/compounds/pindolol"
+    },
+    {
+      "name": "Pipamperone",
+      "url": "/compounds/pipamperone"
+    },
+    {
+      "name": "Pipotiazine",
+      "url": "/compounds/pipotiazine"
+    },
+    {
+      "name": "Pirenzepine",
+      "url": "/compounds/pirenzepine"
+    },
+    {
+      "name": "Pivagabine",
+      "url": "/compounds/pivagabine"
+    },
+    {
+      "name": "PMA",
+      "url": "/compounds/pma"
+    },
+    {
+      "name": "PMMA",
+      "url": "/compounds/pmma"
+    },
+    {
+      "name": "Pramlintide",
+      "url": "/compounds/pramlintide"
+    },
+    {
+      "name": "PRE-084",
+      "url": "/compounds/pre-084"
+    },
+    {
+      "name": "PRO-LAD",
+      "url": "/compounds/pro-lad"
+    },
+    {
+      "name": "Prochlorperazine",
+      "url": "/compounds/prochlorperazine"
+    },
+    {
+      "name": "Procyclidine",
+      "url": "/compounds/procyclidine"
+    },
+    {
+      "name": "Prolintane",
+      "url": "/compounds/prolintane"
+    },
+    {
+      "name": "Promazine",
+      "url": "/compounds/promazine"
+    },
+    {
+      "name": "Propionyl-L-Carnitine",
+      "url": "/compounds/propionyl-l-carnitine"
+    },
+    {
+      "name": "Propylhexedrine",
+      "url": "/compounds/propylhexedrine"
+    },
+    {
+      "name": "Proscaline",
+      "url": "/compounds/proscaline"
+    },
+    {
+      "name": "Prostamax",
+      "url": "/compounds/prostamax"
+    },
+    {
+      "name": "Protease",
+      "url": "/compounds/protease"
+    },
+    {
+      "name": "Prothipendyl",
+      "url": "/compounds/prothipendyl"
+    },
+    {
+      "name": "Protriptyline",
+      "url": "/compounds/protriptyline"
+    },
+    {
+      "name": "Psilocin",
+      "url": "/compounds/psilocin"
+    },
+    {
+      "name": "Psilocybin",
+      "url": "/compounds/psilocybin"
+    },
+    {
+      "name": "Psilocybin mushrooms",
+      "url": "/compounds/psilocybin-mushrooms"
+    },
+    {
+      "name": "Punicalagins",
+      "url": "/compounds/punicalagins"
+    },
+    {
+      "name": "Pycnogenol",
+      "url": "/compounds/pycnogenol"
+    },
+    {
+      "name": "Pyrazolam",
+      "url": "/compounds/pyrazolam"
+    },
+    {
+      "name": "Pyruvic Acid",
+      "url": "/compounds/pyruvic-acid"
+    },
+    {
+      "name": "Quercetin Phytosome",
+      "url": "/compounds/quercetin-phytosome"
+    },
+    {
+      "name": "Quinupramine",
+      "url": "/compounds/quinupramine"
+    },
+    {
+      "name": "Radafaxine",
+      "url": "/compounds/radafaxine"
+    },
+    {
+      "name": "Ralmitaront",
+      "url": "/compounds/ralmitaront"
+    },
+    {
+      "name": "Ramelteon",
+      "url": "/compounds/ramelteon"
+    },
+    {
+      "name": "Reboxetine",
+      "url": "/compounds/reboxetine"
+    },
+    {
+      "name": "Red Clover",
+      "url": "/compounds/red-clover"
+    },
+    {
+      "name": "Rehmannia",
+      "url": "/compounds/rehmannia"
+    },
+    {
+      "name": "Relamorelin",
+      "url": "/compounds/relamorelin"
+    },
+    {
+      "name": "Remoxipride",
+      "url": "/compounds/remoxipride"
+    },
+    {
+      "name": "Renanolone",
+      "url": "/compounds/renanolone"
+    },
+    {
+      "name": "Renzapride",
+      "url": "/compounds/renzapride"
+    },
+    {
+      "name": "Rhoifolin",
+      "url": "/compounds/rhoifolin"
+    },
+    {
+      "name": "Rimonabant",
+      "url": "/compounds/rimonabant"
+    },
+    {
+      "name": "Rislenemdaz",
+      "url": "/compounds/rislenemdaz"
+    },
+    {
+      "name": "RO5203648",
+      "url": "/compounds/ro5203648"
+    },
+    {
+      "name": "Robalzotan",
+      "url": "/compounds/robalzotan"
+    },
+    {
+      "name": "Romidepsin",
+      "url": "/compounds/romidepsin"
+    },
+    {
+      "name": "Rose Hip Extract",
+      "url": "/compounds/rose-hip-extract"
+    },
+    {
+      "name": "Rosiglitazone",
+      "url": "/compounds/rosiglitazone"
+    },
+    {
+      "name": "Rosmarinic Acid",
+      "url": "/compounds/rosmarinic-acid"
+    },
+    {
+      "name": "Rotigotine",
+      "url": "/compounds/rotigotine"
+    },
+    {
+      "name": "Rutin",
+      "url": "/compounds/rutin"
+    },
+    {
+      "name": "S107",
+      "url": "/compounds/s107"
+    },
+    {
+      "name": "SAGE-324",
+      "url": "/compounds/sage-324"
+    },
+    {
+      "name": "Salvia divinorum",
+      "url": "/compounds/salvia-divinorum"
+    },
+    {
+      "name": "Salvinorin B methoxymethyl ether",
+      "url": "/compounds/salvinorin-b-methoxymethyl-ether"
+    },
+    {
+      "name": "Sandalwood",
+      "url": "/compounds/sandalwood"
+    },
+    {
+      "name": "Sapropterin",
+      "url": "/compounds/sapropterin"
+    },
+    {
+      "name": "Saw Palmetto",
+      "url": "/compounds/saw-palmetto"
+    },
+    {
+      "name": "Saxagliptin",
+      "url": "/compounds/saxagliptin"
+    },
+    {
+      "name": "SB-334867",
+      "url": "/compounds/sb-334867"
+    },
+    {
+      "name": "SB-649868",
+      "url": "/compounds/sb-649868"
+    },
+    {
+      "name": "SBT-272",
+      "url": "/compounds/sbt-272"
+    },
+    {
+      "name": "Schisandra",
+      "url": "/compounds/schisandra"
+    },
+    {
+      "name": "Scopolamine",
+      "url": "/compounds/scopolamine"
+    },
+    {
+      "name": "Secobarbital",
+      "url": "/compounds/secobarbital"
+    },
+    {
+      "name": "Seladelpar",
+      "url": "/compounds/seladelpar"
+    },
+    {
+      "name": "Selenomethionine",
+      "url": "/compounds/selenomethionine"
+    },
+    {
+      "name": "Sepranolone",
+      "url": "/compounds/sepranolone"
+    },
+    {
+      "name": "Serrapeptase",
+      "url": "/compounds/serrapeptase"
+    },
+    {
+      "name": "Sertindole",
+      "url": "/compounds/sertindole"
+    },
+    {
+      "name": "Silybin",
+      "url": "/compounds/silybin"
+    },
+    {
+      "name": "Siramesine",
+      "url": "/compounds/siramesine"
+    },
+    {
+      "name": "Slippery Elm",
+      "url": "/compounds/slippery-elm"
+    },
+    {
+      "name": "SNAP-37889",
+      "url": "/compounds/snap-37889"
+    },
+    {
+      "name": "Sodium Ascorbate",
+      "url": "/compounds/sodium-ascorbate"
+    },
+    {
+      "name": "Sodium Phenylbutyrate",
+      "url": "/compounds/sodium-phenylbutyrate"
+    },
+    {
+      "name": "Solcoseryl",
+      "url": "/compounds/solcoseryl"
+    },
+    {
+      "name": "Somatostatin",
+      "url": "/compounds/somatostatin"
+    },
+    {
+      "name": "SOMCL-668",
+      "url": "/compounds/somcl-668"
+    },
+    {
+      "name": "Sonlicromanol",
+      "url": "/compounds/sonlicromanol"
+    },
+    {
+      "name": "Spadin",
+      "url": "/compounds/spadin"
+    },
+    {
+      "name": "Spexin",
+      "url": "/compounds/spexin"
+    },
+    {
+      "name": "Spirulina",
+      "url": "/compounds/spirulina"
+    },
+    {
+      "name": "SR-17018",
+      "url": "/compounds/sr-17018"
+    },
+    {
+      "name": "SSR181507",
+      "url": "/compounds/ssr181507"
+    },
+    {
+      "name": "Stinging Nettle",
+      "url": "/compounds/stinging-nettle"
+    },
+    {
+      "name": "Sufentanil",
+      "url": "/compounds/sufentanil"
+    },
+    {
+      "name": "Sultopride",
+      "url": "/compounds/sultopride"
+    },
+    {
+      "name": "Suma",
+      "url": "/compounds/suma"
+    },
+    {
+      "name": "Suvorexant",
+      "url": "/compounds/suvorexant"
+    },
+    {
+      "name": "SYN-AKE",
+      "url": "/compounds/syn-ake"
+    },
+    {
+      "name": "TAK-041",
+      "url": "/compounds/tak-041"
+    },
+    {
+      "name": "TAK-861",
+      "url": "/compounds/tak-861"
+    },
+    {
+      "name": "TAK-925",
+      "url": "/compounds/tak-925"
+    },
+    {
+      "name": "TAK-994",
+      "url": "/compounds/tak-994"
+    },
+    {
+      "name": "Talampanel",
+      "url": "/compounds/talampanel"
+    },
+    {
+      "name": "Tandospirone",
+      "url": "/compounds/tandospirone"
+    },
+    {
+      "name": "TD-8954",
+      "url": "/compounds/td-8954"
+    },
+    {
+      "name": "TDM-105795",
+      "url": "/compounds/tdm-105795"
+    },
+    {
+      "name": "Tegaserod",
+      "url": "/compounds/tegaserod"
+    },
+    {
+      "name": "Telenzepine",
+      "url": "/compounds/telenzepine"
+    },
+    {
+      "name": "Temazepam",
+      "url": "/compounds/temazepam"
+    },
+    {
+      "name": "Testagen",
+      "url": "/compounds/testagen"
+    },
+    {
+      "name": "Tetrahydrocannabinolic acid",
+      "url": "/compounds/tetrahydrocannabinolic-acid"
+    },
+    {
+      "name": "Tetrahydrocannabiphorol",
+      "url": "/compounds/tetrahydrocannabiphorol"
+    },
+    {
+      "name": "Tetrahydrocannabivarin",
+      "url": "/compounds/tetrahydrocannabivarin"
+    },
+    {
+      "name": "Tetrahydrocurcumin",
+      "url": "/compounds/tetrahydrocurcumin"
+    },
+    {
+      "name": "Tetramethoxyluteolin",
+      "url": "/compounds/tetramethoxyluteolin"
+    },
+    {
+      "name": "THDOC",
+      "url": "/compounds/thdoc"
+    },
+    {
+      "name": "Thiopropazate",
+      "url": "/compounds/thiopropazate"
+    },
+    {
+      "name": "Thioproperazine",
+      "url": "/compounds/thioproperazine"
+    },
+    {
+      "name": "Thioridazine",
+      "url": "/compounds/thioridazine"
+    },
+    {
+      "name": "Thymopentin",
+      "url": "/compounds/thymopentin"
+    },
+    {
+      "name": "Thymus Extract",
+      "url": "/compounds/thymus-extract"
+    },
+    {
+      "name": "Timiperone",
+      "url": "/compounds/timiperone"
+    },
+    {
+      "name": "Tiotixene",
+      "url": "/compounds/tiotixene"
+    },
+    {
+      "name": "TMA-2",
+      "url": "/compounds/tma-2"
+    },
+    {
+      "name": "TMA-6",
+      "url": "/compounds/tma-6"
+    },
+    {
+      "name": "Tocotrienols",
+      "url": "/compounds/tocotrienols"
+    },
+    {
+      "name": "Toloxatone",
+      "url": "/compounds/toloxatone"
+    },
+    {
+      "name": "Transdermal Magnesium",
+      "url": "/compounds/transdermal-magnesium"
+    },
+    {
+      "name": "Traxoprodil",
+      "url": "/compounds/traxoprodil"
+    },
+    {
+      "name": "TRH",
+      "url": "/compounds/trh"
+    },
+    {
+      "name": "Triazolam",
+      "url": "/compounds/triazolam"
+    },
+    {
+      "name": "Tribulus Terrestris",
+      "url": "/compounds/tribulus-terrestris"
+    },
+    {
+      "name": "Trichostatin A",
+      "url": "/compounds/trichostatin-a"
+    },
+    {
+      "name": "Trifluoperazine",
+      "url": "/compounds/trifluoperazine"
+    },
+    {
+      "name": "Trifluperidol",
+      "url": "/compounds/trifluperidol"
+    },
+    {
+      "name": "Triflupromazine",
+      "url": "/compounds/triflupromazine"
+    },
+    {
+      "name": "Trihexyphenidyl",
+      "url": "/compounds/trihexyphenidyl"
+    },
+    {
+      "name": "Trimipramine",
+      "url": "/compounds/trimipramine"
+    },
+    {
+      "name": "Tromantadine",
+      "url": "/compounds/tromantadine"
+    },
+    {
+      "name": "Trospium chloride",
+      "url": "/compounds/trospium-chloride"
+    },
+    {
+      "name": "Tyra-300",
+      "url": "/compounds/tyra-300"
+    },
+    {
+      "name": "U-47700",
+      "url": "/compounds/u-47700"
+    },
+    {
+      "name": "UBT-251",
+      "url": "/compounds/ubt-251"
+    },
+    {
+      "name": "Ulotaront",
+      "url": "/compounds/ulotaront"
+    },
+    {
+      "name": "URB597",
+      "url": "/compounds/urb597"
+    },
+    {
+      "name": "Urolithin B",
+      "url": "/compounds/urolithin-b"
+    },
+    {
+      "name": "Vabicaserin",
+      "url": "/compounds/vabicaserin"
+    },
+    {
+      "name": "Vanadium",
+      "url": "/compounds/vanadium"
+    },
+    {
+      "name": "Varenicline",
+      "url": "/compounds/varenicline"
+    },
+    {
+      "name": "Vatiquinone",
+      "url": "/compounds/vatiquinone"
+    },
+    {
+      "name": "VD11",
+      "url": "/compounds/vd11"
+    },
+    {
+      "name": "Velusetrag",
+      "url": "/compounds/velusetrag"
+    },
+    {
+      "name": "Veralipride",
+      "url": "/compounds/veralipride"
+    },
+    {
+      "name": "Vialox",
+      "url": "/compounds/vialox"
+    },
+    {
+      "name": "Vilazodone",
+      "url": "/compounds/vilazodone"
+    },
+    {
+      "name": "Vildagliptin",
+      "url": "/compounds/vildagliptin"
+    },
+    {
+      "name": "Vitamin B9 (Folate)",
+      "url": "/compounds/vitamin-b9-folate"
+    },
+    {
+      "name": "Vornorexant",
+      "url": "/compounds/vornorexant"
+    },
+    {
+      "name": "Vosoritide",
+      "url": "/compounds/vosoritide"
+    },
+    {
+      "name": "Vusolimogene oderparepvec",
+      "url": "/compounds/vusolimogene-oderparepvec"
+    },
+    {
+      "name": "WAY-100635",
+      "url": "/compounds/way-100635"
+    },
+    {
+      "name": "WAY-200070",
+      "url": "/compounds/way-200070"
+    },
+    {
+      "name": "Whey Protein Isolate",
+      "url": "/compounds/whey-protein-isolate"
+    },
+    {
+      "name": "Wild Yam",
+      "url": "/compounds/wild-yam"
+    },
+    {
+      "name": "WIN 55,212-2",
+      "url": "/compounds/win-55-212-2"
+    },
+    {
+      "name": "Wogonin",
+      "url": "/compounds/wogonin"
+    },
+    {
+      "name": "Xanthohumol",
+      "url": "/compounds/xanthohumol"
+    },
+    {
+      "name": "Zalsupindole",
+      "url": "/compounds/zalsupindole"
+    },
+    {
+      "name": "Zelquistinel",
+      "url": "/compounds/zelquistinel"
+    },
+    {
+      "name": "Zidesamtinib",
+      "url": "/compounds/zidesamtinib"
+    },
+    {
+      "name": "Zimeldine",
+      "url": "/compounds/zimeldine"
+    },
+    {
+      "name": "ZJ34",
+      "url": "/compounds/zj34"
+    },
+    {
+      "name": "Zolpidem",
+      "url": "/compounds/zolpidem"
+    },
+    {
+      "name": "Zotepine",
+      "url": "/compounds/zotepine"
+    },
+    {
+      "name": "Zuranolone",
+      "url": "/compounds/zuranolone"
+    },
+    {
+      "name": "Zylofuramine",
+      "url": "/compounds/zylofuramine"
+    },
+    {
+      "name": "ZZL-7",
+      "url": "/compounds/zzl-7"
+    },
+    {
+      "name": "MDMA",
+      "url": "/compounds/mdma"
+    },
+    {
+      "name": "DMT",
+      "url": "/compounds/dmt"
+    },
+    {
+      "name": "LSD",
+      "url": "/compounds/lsd"
+    },
+    {
+      "name": "Morphine",
+      "url": "/compounds/morphine"
+    },
+    {
+      "name": "Codeine",
+      "url": "/compounds/codeine"
+    },
+    {
+      "name": "Oxycodone",
+      "url": "/compounds/oxycodone"
+    },
+    {
+      "name": "Hydrocodone",
+      "url": "/compounds/hydrocodone"
+    },
+    {
+      "name": "Fentanyl",
+      "url": "/compounds/fentanyl"
+    },
+    {
+      "name": "Tramadol",
+      "url": "/compounds/tramadol"
+    },
+    {
+      "name": "Heroin",
+      "url": "/compounds/heroin"
+    },
+    {
+      "name": "Buprenorphine",
+      "url": "/compounds/buprenorphine"
+    },
+    {
+      "name": "Methadone",
+      "url": "/compounds/methadone"
+    },
+    {
+      "name": "Zopiclone",
+      "url": "/compounds/zopiclone"
+    },
+    {
+      "name": "Eszopiclone",
+      "url": "/compounds/eszopiclone"
+    },
+    {
+      "name": "Pregnanolone",
+      "url": "/compounds/pregnanolone"
+    },
+    {
+      "name": "2,4-Dinitrophenol",
+      "url": "/compounds/2-4-dinitrophenol"
+    },
+    {
+      "name": "BMB-101",
+      "url": "/compounds/bmb-101"
+    },
+    {
+      "name": "Dextromethorphan + Bupropion",
+      "url": "/compounds/dextromethorphan-bupropion"
+    },
+    {
+      "name": "Zaleplon",
+      "url": "/compounds/zaleplon"
+    },
+    {
+      "name": "GHK",
+      "url": "/compounds/ghk"
+    },
+    {
+      "name": "PP405",
+      "url": "/compounds/pp405"
+    },
+    {
+      "name": "CBN",
+      "url": "/compounds/cbn"
+    },
+    {
+      "name": "CBD",
+      "url": "/compounds/cbd"
+    },
+    {
+      "name": "THC",
+      "url": "/compounds/thc"
+    },
+    {
+      "name": "LGD-3303",
+      "url": "/compounds/lgd-3303"
+    },
+    {
+      "name": "Testosterone",
+      "url": "/compounds/testosterone"
+    },
+    {
+      "name": "Testosterone Undecanoate",
+      "url": "/compounds/testosterone-undecanoate"
+    },
+    {
+      "name": "Anadrol",
+      "url": "/compounds/anadrol"
+    },
+    {
+      "name": "Anavar",
+      "url": "/compounds/anavar"
+    },
+    {
+      "name": "Androsterone",
+      "url": "/compounds/androsterone"
+    },
+    {
+      "name": "Dianabol",
+      "url": "/compounds/dianabol"
+    },
+    {
+      "name": "Dihydroboldenone",
+      "url": "/compounds/dihydroboldenone"
+    },
+    {
+      "name": "Equipoise",
+      "url": "/compounds/equipoise"
+    },
+    {
+      "name": "Masteron",
+      "url": "/compounds/masteron"
+    },
+    {
+      "name": "Mesterolone",
+      "url": "/compounds/mesterolone"
+    },
+    {
+      "name": "Nandrolone",
+      "url": "/compounds/nandrolone"
+    },
+    {
+      "name": "Primobolan",
+      "url": "/compounds/primobolan"
+    },
+    {
+      "name": "Superdrol",
+      "url": "/compounds/superdrol"
+    },
+    {
+      "name": "Trenbolone",
+      "url": "/compounds/trenbolone"
+    },
+    {
+      "name": "Turinabol",
+      "url": "/compounds/turinabol"
+    },
+    {
+      "name": "Winstrol",
+      "url": "/compounds/winstrol"
+    }
+  ]
+}

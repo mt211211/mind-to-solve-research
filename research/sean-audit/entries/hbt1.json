@@ -1,0 +1,222 @@
+{
+  "kind": "article_audit",
+  "schema_version": 1,
+  "slug": "hbt1",
+  "name": "HBT1",
+  "source_url": "https://www.scientificsean.wiki/compounds/hbt1",
+  "reviewed_at": "2026-12-09",
+  "status": "article_reviewed_primary_checks_pending",
+  "coverage": "All public scientific sections, expanded facts, history/reputation, FAQ, evidence, commercial disclosures and source links inspected. Account-only material excluded.",
+  "cognition_scope": "Preclinical AMPA modulation and cellular BDNF; no human cognition or retained-benefit demonstration in the checked sources.",
+  "findings": [
+    {
+      "severity": "major",
+      "location": "Evidence ladder versus limitations/history",
+      "finding": "Animal-level labeling and descriptions conflict with a limitations section specifying an in-vitro-only originating experiment. Rat-derived neurons and a human protein structure are not animal behavior or human trials.",
+      "disposition": "Classify each experiment by preparation, not organism tags or the highest badge."
+    },
+    {
+      "severity": "major",
+      "location": "FAQ, overview and vendor-associated identifier",
+      "finding": "The entry both associates YDL233C with the molecule and warns of yeast-name confusion. NCBI Gene identifies yeast HBT1 as YDL223C. The stated small-molecule alias is not established by these records.",
+      "disposition": "Keep chemical structure and gene identifier namespaces separate; verify vendor material analytically."
+    },
+    {
+      "severity": "moderate",
+      "location": "Benefit and safety framing",
+      "finding": "A favorable cellular response curve does not measure learning, useful human plasticity or a human seizure margin. General-class cautions must remain distinct from measured compound-specific harms.",
+      "disposition": "Retain mechanism as a preclinical lead; no clinical or product promotion."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://doi.org/10.1124/jpet.117.245050",
+      "pmid": "29298820",
+      "relationship": "same_intervention",
+      "access": "abstract_and_author_thesis_sections",
+      "check": "Supports cellular AMPA modulation and BDNF. Author reports poor ADME prevented further in-vivo validation, with data not shown. Thesis is not independent replication.",
+      "verification_complete": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17504103/",
+      "relationship": "background",
+      "access": "abstract_only",
+      "check": "Class-level physiological and behavioral review, not an HBT1 experiment. Publisher offers purchased full text; abstract checked.",
+      "verification_complete": false
+    }
+  ],
+  "additional_primary_checks": [
+    {
+      "url": "https://www.rcsb.org/structure/5YBF",
+      "check": "Original ligand-bound receptor structure; human protein expressed in bacteria is not a human participant experiment."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/gene/851303",
+      "check": "Official yeast HBT1 gene record has locus YDL223C."
+    }
+  ],
+  "unresolved": [
+    "Full-text methods and publication-status cross-check",
+    "Exact chemical identifier verification and product identity",
+    "Current trial-registry search with documented negative-search limits"
+  ],
+  "retention": "not_measured",
+  "candidate_decision": "Mechanism research only; not a validated supplement or retained-capability candidate.",
+  "audit_scope": "Every cited paper and every substantive claim",
+  "public_article_read": true,
+  "claim_inventory_complete": false,
+  "reference_inventory_complete": false,
+  "all_substantive_claims_dispositioned": false,
+  "all_papers_verified": false,
+  "access_gaps": [
+    "Account-only material not inspected",
+    "Full cited-paper verification and publication-status checks incomplete"
+  ],
+  "completion": false,
+  "coverage_note": "Initial public-text reading only. Remaining expandable/table controls and atomic claim inventory must be reconciled before completion.",
+  "claims": [
+    {
+      "id": "HBT-001",
+      "section": "Headline/overview/mechanism/FAQ2",
+      "paraphrase": "Low intrinsic agonism at AMPA receptors.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "partially_supported",
+      "source_locations": [
+        "Originating abstract: primary-neuron patch-clamp",
+        "Author thesis chapter 1 Figures 4 and 6"
+      ],
+      "limitation": "Assay-bound finding; does not establish clinical gentleness."
+    },
+    {
+      "id": "HBT-002",
+      "section": "Headline/overview/FAQ2",
+      "paraphrase": "Glutamate-dependent potentiation.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "partially_supported",
+      "source_locations": [
+        "Originating abstract",
+        "Author thesis Figure 8"
+      ],
+      "limitation": "Tested preparations and ligand conditions; universal wording exceeds the measurement."
+    },
+    {
+      "id": "HBT-003",
+      "section": "Headline/overview/FAQ1",
+      "paraphrase": "Higher cellular BDNF without comparator decline.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "partially_supported",
+      "source_locations": [
+        "Author thesis Figure 6 legend and associated results"
+      ],
+      "limitation": "24-hour culture readout; no human cognition endpoint."
+    },
+    {
+      "id": "HBT-004",
+      "section": "Overview/history/reputation/FAQ3",
+      "paraphrase": "Animal-model evidence exists.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Author thesis chapter 1 summary, printed page 22"
+      ],
+      "limitation": "Author reports poor ADME prevented further in-vivo validation; animal-derived tissue is distinct from dosing an animal."
+    },
+    {
+      "id": "HBT-005",
+      "section": "Overview/FAQ1/vendor label",
+      "paraphrase": "YDL233C identifies HBT1.",
+      "cited_urls": [],
+      "verdict": "contradicted",
+      "source_locations": [
+        "NCBI Gene 851303 locus field",
+        "PubChem CID1222102 computed identity and contributor-synonym fields"
+      ],
+      "limitation": "Yeast HBT1 locus is YDL223C. Depositor synonym inclusion does not establish chemical identity or product contents."
+    },
+    {
+      "id": "HBT-006",
+      "section": "Fingerprint/overview",
+      "paraphrase": "Learning, neuronal survival and plasticity benefits.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Originating abstract outcomes",
+        "RCSB 5YBF experimental preparation"
+      ],
+      "limitation": "Class rationale and BDNF are not measured exact-compound cognitive efficacy."
+    },
+    {
+      "id": "HBT-007",
+      "section": "Overview/mechanism",
+      "paraphrase": "Bell-shaped decline caused by desensitization or toxicity.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "unresolved",
+      "source_locations": [
+        "Author thesis chapter 1 first results and LDH discussion",
+        "Originating abstract tentative association wording"
+      ],
+      "limitation": "Thesis says comparator LDH results did not implicate cytotoxicity; mechanistic causation needs journal full text and other assays."
+    },
+    {
+      "id": "HBT-008",
+      "section": "Safety/headline",
+      "paraphrase": "Lower human seizure risk follows from low agonism.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Author thesis chapter 1 summary"
+      ],
+      "limitation": "No HBT1 in-vivo safety margin demonstrated; retain class hazard separately."
+    },
+    {
+      "id": "HBT-009",
+      "section": "Chemistry",
+      "paraphrase": "CID1222102 formula and structure match.",
+      "cited_urls": [],
+      "verdict": "supported_within_scope",
+      "source_locations": [
+        "PubChem CID1222102 formula, IUPAC and SMILES",
+        "Originating abstract chemical name"
+      ],
+      "limitation": "Calculated properties and reference structure do not authenticate a retail formulation. Remaining displayed properties need individual checks."
+    },
+    {
+      "id": "HBT-010",
+      "section": "Key facts/storage/stack suggestions",
+      "paraphrase": "Timing, storage and combination compatibility.",
+      "cited_urls": [],
+      "verdict": "unresolved",
+      "source_locations": [
+        "Article key facts and pairs-well-with sections"
+      ],
+      "limitation": "No exact-compound stability, exposure or interaction experiment verified."
+    },
+    {
+      "id": "HBT-011",
+      "section": "Limitations/profile",
+      "paraphrase": "No person has taken HBT1.",
+      "cited_urls": [
+        "https://doi.org/10.1124/jpet.117.245050"
+      ],
+      "verdict": "not_established",
+      "source_locations": [
+        "Originating abstract scope"
+      ],
+      "limitation": "Absence of identified clinical evidence does not establish universal personal-use history."
+    }
+  ]
+}
