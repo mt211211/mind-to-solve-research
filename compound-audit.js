@@ -2,7 +2,9 @@
   'use strict';
   const $=s=>document.querySelector(s),el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n};
   const link=(url,text)=>{const a=el('a',text);a.href=url;if(url.startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer'}return a};
-  let data,page=0;const size=25;
+  let data,page=0;const size=10;
+  function openStage(){const box=$('#article-audit');if(box?.tagName==='DETAILS'&&(location.hash==='#article-audit'||location.hash.startsWith('#audit-')))box.open=true;}
+  openStage();window.addEventListener('hashchange',openStage);
   async function copy(entry){const text=MTSCompoundAudit.mission(data,entry);$('#audit-mission-text').textContent=text;$('#audit-mission-panel').hidden=false;try{await navigator.clipboard.writeText(text);$('#audit-copy-status').textContent='Mission copied. Paste it into your agent.'}catch{$('#audit-copy-status').textContent='Select the mission text below to copy it.'}}
   function card(entry){
     const box=el('article');box.className='audit-entry';box.id='audit-'+entry.slug;

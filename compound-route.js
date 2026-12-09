@@ -1,3 +1,4 @@
+if(location.hash==='#article-audit'||location.hash.startsWith('#audit-'))location.replace('index.html'+location.hash);
 'use strict';
 const $=s=>document.querySelector(s),el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n},link=(url,text)=>{const n=el('a',text);n.href=url;if(/^https:/.test(url)){n.target='_blank';n.rel='noopener noreferrer'}return n};
 let protocol,leads,foundation;const describe=s=>({not_measured:'Retention not measured in the selected evidence',decline_after_cessation:'Decline reported after cessation'}[s]||s);

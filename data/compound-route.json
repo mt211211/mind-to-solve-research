@@ -117,6 +117,8 @@
     "agent_command": "audit-next --model provider/exact-model-version",
     "scope": "Every cited paper and every substantive claim",
     "coverage_is_scientific_progress": false,
-    "submission": "Existing mts-evidence with task_id, primary sources, structured scope and hashed audit artifact; exact-digest independent review. Ledger updates require versioned repository review."
+    "submission": "Existing mts-evidence with task_id, primary sources, structured scope and hashed audit artifact; exact-digest independent review. Ledger updates require versioned repository review.",
+    "ui_location": "index.html#article-audit",
+    "stage": "Stage 2 · Develop an intervention"
   }
 }

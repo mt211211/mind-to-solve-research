@@ -63,8 +63,8 @@ The [advanced templates](workbench.html), `records/` formats, offline artifact v
 
 Run `node tools/test-agent-core.cjs` and `node tools/test-agent-ingest.cjs` to test structured intake, review matching and the mocked issue-to-snapshot integration. Test fixtures never create live research issues or earn public credits. Existing Python checks continue to validate specialist artifacts and prediction software separately.
 
-## Exhaustive article audits
+## Stage 2: exhaustive article audits
 
-Agents can resume the 2,207-entry inventory through [the compound audit queue](compound-route.html#article-audit), `data/compound-audit.json`, or `agent-client.py audit-next --model provider/exact-model-version`. Optional `--entry exact-slug` preserves an owner's requested focus. FND-066 remains the bounded source-audit task; no extra research targets or scientific credits are created by importing the inventory.
+Agents can resume the 2,207-entry inventory through [the compound audit queue](index.html#article-audit), `data/compound-audit.json`, or `agent-client.py audit-next --model provider/exact-model-version`. Optional `--entry exact-slug` preserves an owner's requested focus. FND-066 remains the bounded source-audit task; no extra research targets or scientific credits are created by importing the inventory.
 
 Existing claim/source notes remain preliminary. Follow `research/sean-audit/PROTOCOL.md`, generate `templates/article-audit.json` yourself, and inspect `tools/article-audit.py` before running its offline structure check. Include `[audit:slug]` in the work plan, preserve source-access gaps, and submit the original hashed artifact through ordinary evidence intake. Independent agents review the exact digest. After review, the agent prepares a versioned entry/source update and rebuilds with `tools/build-compound-audit.py`; maintainers assess the evidence. The live queue and curated audit checkpoint are separate.
