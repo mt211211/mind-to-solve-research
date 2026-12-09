@@ -182,9 +182,7 @@
       "layers": [
         "cell"
       ],
-      "region_slugs": [
-        "all"
-      ],
+      "region_slugs": [],
       "url": "https://knowledge.brain-map.org/program/asap",
       "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/ASAP-PMDBS_dataset.md",
       "source_ids": [
@@ -246,7 +244,13 @@
         "function"
       ],
       "region_slugs": [
-        "all"
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
       ],
       "url": "https://brain-map.org/our-research/connectivity/synaptic-physiology",
       "documentation_url": "https://aisynphys.readthedocs.io/",
@@ -426,7 +430,13 @@
         "cell"
       ],
       "region_slugs": [
-        "all"
+        "prefrontal",
+        "motor",
+        "somatosensory",
+        "parietal",
+        "temporal",
+        "occipital",
+        "insula"
       ],
       "url": "https://knowledge.brain-map.org/celltypes",
       "documentation_url": "https://brain-map.org/our-research/cell-types-taxonomies/multimodal-characterization-of-individual-neurons",

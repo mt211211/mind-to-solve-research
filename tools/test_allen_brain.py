@@ -58,6 +58,10 @@ class AllenTests(unittest.TestCase):
    for rid in region['allen_resource_ids']:
     r=next(r for r in protocol['resources'] if r['id']==rid);self.assertIn('human',r['species']);self.assertTrue('all' in r['region_slugs'] or region['slug'] in r['region_slugs'])
   self.assertTrue(all(q['status']!='verified' for q in questions))
+  thalamus=next(r for r in regions if r['id']=='LH-THALAMUS')
+  self.assertNotIn('allen-human-cortex',thalamus['allen_resource_ids'])
+  self.assertNotIn('allen-synphys',thalamus['allen_resource_ids'])
+  self.assertNotIn('allen-asap',thalamus['allen_resource_ids'])
   self.assertEqual(len([s for s in foundation['studies'] if s.get('doi')=='10.1126/science.add7046']),1)
 
  def test_assignment_includes_release_scope_protocol(self):
