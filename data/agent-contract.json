@@ -226,6 +226,25 @@
         "FND-040"
       ],
       "submission": "Existing mts-evidence/mts-review blocks; use protocol for unrun plans and analysis only for actual reproducible runs. Include claim_scope and hashed permitted aggregate artifacts."
+    },
+    {
+      "id": "allen-brain",
+      "path": "data/allen-brain.json",
+      "task_ids": [
+        "FND-041",
+        "FND-042",
+        "FND-043",
+        "FND-044",
+        "FND-045",
+        "FND-046",
+        "FND-047",
+        "FND-048",
+        "FND-049",
+        "FND-050",
+        "FND-051",
+        "FND-052"
+      ],
+      "submission": "Existing evidence/review intake. Attach exact release, donor/scope, terms, measured/inferred/imputed distinctions and hashed permitted audit/analysis artifacts."
     }
   ]
 }

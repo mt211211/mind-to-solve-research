@@ -92,7 +92,19 @@
         "REF-024",
         "REF-025",
         "REF-030",
-        "REF-034"
+        "REF-034",
+        "REF-041"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -159,6 +171,16 @@
         "REF-024",
         "REF-025",
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -224,6 +246,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -290,6 +321,15 @@
         "REF-024",
         "REF-025",
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -359,7 +399,19 @@
         "REF-025",
         "REF-032",
         "REF-034",
-        "REF-037"
+        "REF-037",
+        "REF-041"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -425,6 +477,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -485,6 +546,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -543,7 +613,16 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
+      ]
     },
     {
       "id": "LH-INSULA",
@@ -608,6 +687,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -672,6 +760,15 @@
         "REF-030",
         "REF-034",
         "REF-035"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -732,6 +829,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-036"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -792,6 +898,17 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-hmba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -852,6 +969,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-034"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -910,7 +1036,16 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
+      ]
     },
     {
       "id": "RH-PREFRONTAL",
@@ -977,7 +1112,19 @@
         "REF-024",
         "REF-025",
         "REF-030",
-        "REF-034"
+        "REF-034",
+        "REF-041"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1044,6 +1191,16 @@
         "REF-024",
         "REF-025",
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1109,6 +1266,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1175,6 +1341,15 @@
         "REF-024",
         "REF-025",
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1243,7 +1418,19 @@
         "REF-025",
         "REF-032",
         "REF-034",
-        "REF-037"
+        "REF-037",
+        "REF-041"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-patchseq",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1309,6 +1496,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1369,6 +1565,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1427,7 +1632,16 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
+      ]
     },
     {
       "id": "RH-INSULA",
@@ -1492,6 +1706,15 @@
         "REF-020",
         "REF-024",
         "REF-025"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1556,6 +1779,15 @@
         "REF-030",
         "REF-034",
         "REF-035"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1616,6 +1848,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-036"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1676,6 +1917,17 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-031"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-hmba",
+        "allen-seaad",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1736,6 +1988,15 @@
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
       "foundation_candidate_ids": [
         "REF-034"
+      ],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
       ]
     },
     {
@@ -1794,7 +2055,16 @@
         "REF-002"
       ],
       "foundation_note": "Source association indicates an available published reference at its stated scope. It does not establish complete coverage of this region.",
-      "foundation_candidate_ids": []
+      "foundation_candidate_ids": [],
+      "allen_resource_ids": [
+        "allen-whb",
+        "allen-mmc",
+        "allen-ahba",
+        "allen-asap",
+        "allen-synphys",
+        "allen-brainspan",
+        "allen-human-cortex"
+      ]
     }
   ]
 }

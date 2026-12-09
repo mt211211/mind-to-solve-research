@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "note": "Federated source inventory. We link to original datasets; we do not claim to host or own them.",
   "sources": [
     {
@@ -141,6 +141,24 @@
       "gap": "Validate predictions and unknown dynamics before any human or intervention inference.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41145885/",
       "targets": [
+        "MTS-063"
+      ]
+    },
+    {
+      "id": "allen-brain",
+      "name": "Allen Brain Map / Brain Knowledge Platform",
+      "species": "Human and comparative; resource-specific",
+      "scale": "Anatomy, cells, sampled physiology and model constraints",
+      "contribution": "A federated inventory of 14 scoped resources, pinned access tools and 12 bounded agent tasks.",
+      "gap": "No complete human synaptic map; specimen joins, registration, missing physiology and independent validation remain open.",
+      "url": "https://brain-map.org/",
+      "targets": [
+        "MTS-054",
+        "MTS-055",
+        "MTS-056",
+        "MTS-057",
+        "MTS-059",
+        "MTS-061",
         "MTS-063"
       ]
     }

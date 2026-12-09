@@ -1077,6 +1077,306 @@
       "license_url": "https://github.com/facebookresearch/universal-brain/blob/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/LICENSE",
       "code_repository": "https://github.com/facebookresearch/universal-brain",
       "integration_url": "data/universal-brain.json"
+    },
+    {
+      "id": "REF-039",
+      "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+      "authors": "Hawrylycz and colleagues",
+      "year": 2012,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro",
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "The original paper profiles approximately 900 anatomical subdivisions in two adult postmortem brains; later portal releases require their own donor audit.",
+      "finding": "Regional transcriptomic organization supplies a molecular reference across sampled human anatomy.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Bulk regional expression cannot identify every cell or its connections; paper and later atlas-release populations must not be conflated.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1038/nature11405",
+      "data_url": "https://human.brain-map.org/",
+      "project": "allen-brain",
+      "basis": "Original publication abstract/indexed metadata and official atlas documentation; full primary methods remain an agent audit.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1038/nature11405"
+    },
+    {
+      "id": "REF-040",
+      "title": "Conserved cell types with divergent features in human versus mouse cortex",
+      "authors": "Hodge, Bakken and colleagues",
+      "year": 2019,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human and mouse",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "temporal"
+      ],
+      "hemispheres": [],
+      "scope": "Human cortical single-nucleus classifications compared with mouse cortical cell types.",
+      "finding": "Broad cell classes can be related across species while expression, proportions, laminar organization and morphology differ.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "A mapped homologue is not an interchangeable human physiological model; selected cortical tissue is not a whole-brain census.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1038/s41586-019-1506-7",
+      "data_url": "https://celltypes.brain-map.org/rnaseq/human",
+      "project": "allen-brain",
+      "basis": "Original publication abstract/indexed metadata and Allen cell-taxonomy resources; donor-level release details need audit.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1038/s41586-019-1506-7"
+    },
+    {
+      "id": "REF-041",
+      "title": "Integrated multimodal cell atlas of Alzheimer’s disease",
+      "authors": "Gabitto, Travaglini and colleagues",
+      "year": 2024,
+      "venue": "Nature Neuroscience",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "temporal",
+        "prefrontal"
+      ],
+      "hemispheres": [],
+      "scope": "Middle temporal gyrus multimodal profiling in 84 aged donors, with A9 and independent-cohort validation described in the paper.",
+      "finding": "Combines pathology, molecular cell identities and spatial observations to investigate selective vulnerability across disease severity.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Postmortem pseudoprogression is not a longitudinal intervention or evidence for enhancement in healthy young people. Later multiregion/caudate releases are separate versions.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1038/s41593-024-01774-5",
+      "data_url": "https://brain-map.org/consortia/sea-ad",
+      "project": "allen-brain",
+      "basis": "Primary full-text abstract/results and official pinned SEA-AD release descriptions inspected.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1038/s41593-024-01774-5"
+    },
+    {
+      "id": "REF-042",
+      "title": "MapMyCells: Cell Type Mapper",
+      "authors": "Allen Institute MapMyCells team",
+      "year": 2026,
+      "venue": "Official software and taxonomy documentation",
+      "kind": "software_paper",
+      "species": "Human and animal cell-mapping tool",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Correlation and hierarchical mapping of cell-by-gene datasets to a versioned reference taxonomy.",
+      "finding": "A reproducible tool for assigning reference cell labels and reviewing mapping confidence.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Assignments are inferred labels; absent genes, novel states, disease, species and reference choice can make assignments unreliable. Software is not unrestricted for commercial use.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://github.com/AllenInstitute/cell_type_mapper/tree/5c4998810ea64b98f0bb45834508e8d8a53e0ab2",
+      "data_url": "https://github.com/AllenInstitute/cell_type_mapper/tree/5c4998810ea64b98f0bb45834508e8d8a53e0ab2",
+      "project": "allen-brain",
+      "basis": "Pinned README, software licence, live upload/privacy interface and ABC taxonomy descriptions inspected; independent mapping benchmark not run.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "code_commit": "5c4998810ea64b98f0bb45834508e8d8a53e0ab2",
+      "code_repository": "https://github.com/AllenInstitute/cell_type_mapper",
+      "license_url": "https://github.com/AllenInstitute/cell_type_mapper/blob/5c4998810ea64b98f0bb45834508e8d8a53e0ab2/LICENSE.txt"
+    },
+    {
+      "id": "REF-043",
+      "title": "Brain Modeling ToolKit: An open source software suite for multiscale modeling of brain circuits",
+      "authors": "Dai, Gratiy, Billeh and colleagues",
+      "year": 2020,
+      "venue": "PLOS Computational Biology",
+      "kind": "software_paper",
+      "species": "Computational modeling tool",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Models at biophysical, point-neuron and population levels with SONATA interchange and external simulation engines.",
+      "finding": "A reusable framework for turning empirical constraints into explicit, testable circuit models.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "A simulator does not supply missing human wiring, weights or state variables. Mouse examples and successful execution do not validate a human digital twin.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1008386",
+      "data_url": "https://github.com/AllenInstitute/bmtk/tree/666b4b33cdae14e6ba21c330f06198fb99f50a76",
+      "project": "allen-brain",
+      "basis": "Primary software-paper abstract/methods overview, official modeling page and pinned BSD-3-Clause licence inspected.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1371/journal.pcbi.1008386",
+      "code_commit": "666b4b33cdae14e6ba21c330f06198fb99f50a76",
+      "code_repository": "https://github.com/AllenInstitute/bmtk",
+      "license_url": "https://github.com/AllenInstitute/bmtk/blob/666b4b33cdae14e6ba21c330f06198fb99f50a76/LICENSE.txt"
+    },
+    {
+      "id": "REF-044",
+      "title": "Signature morphoelectric properties of diverse GABAergic interneurons in the human neocortex",
+      "authors": "Lee, Dalley and colleagues",
+      "year": 2023,
+      "venue": "Science",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell",
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Human neocortical slice Patch-seq and viral identification of inhibitory cells.",
+      "finding": "Links inhibitory transcriptomic classes to sampled physiological and morphological properties.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Ex-vivo preparation, selection and sampling limit living-human circuit or intervention claims; precise donor/area coverage must be recovered from release metadata.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1126/science.adf6484",
+      "data_url": "https://brain-map.org/our-research/cell-types-taxonomies/multimodal-characterization-of-individual-neurons",
+      "project": "allen-brain",
+      "basis": "Original publication page/metadata and official Patch-seq resource description inspected; full methods and donor-level files require audit.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1126/science.adf6484"
+    },
+    {
+      "id": "REF-045",
+      "title": "Local connectivity and synaptic dynamics in mouse and human neocortex",
+      "authors": "Campagnola, Seeman and colleagues",
+      "year": 2022,
+      "venue": "Science",
+      "kind": "primary_study",
+      "species": "Human and mouse",
+      "layers": [
+        "synapse",
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Paired/multipatch recordings in sampled human cortical and mouse visual-cortex slices; resource overview reports 330 human chemical connections.",
+      "finding": "Provides sampled connection probabilities, response strengths, delays, kinetics and short-term dynamics.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Distance, slicing, detection thresholds and cell selection affect estimates; sampled local pairs cannot fill every edge or describe all living brain states.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1126/science.abj5861",
+      "data_url": "https://brain-map.org/our-research/connectivity/synaptic-physiology",
+      "project": "allen-brain",
+      "basis": "Primary paper identity and official detailed dataset/method overview inspected; exact release counts and raw physiological rerun remain open.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1126/science.abj5861"
+    },
+    {
+      "id": "REF-046",
+      "title": "The Allen Mouse Brain Common Coordinate Framework: A 3D Reference Atlas",
+      "authors": "Wang and colleagues",
+      "year": 2020,
+      "venue": "Cell",
+      "kind": "primary_study",
+      "species": "Mouse",
+      "layers": [
+        "macro"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Mouse CCFv3 reference space; version-specific 2020/ABC annotation assets and hierarchy.",
+      "finding": "Provides a standard coordinate/annotation framework for mouse spatial registration.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Mouse coordinates cannot be silently relabelled human; average anatomy, annotation release and transformation uncertainty must stay explicit.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1016/j.cell.2020.04.007",
+      "data_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/Allen-CCF-2020.md",
+      "project": "allen-brain",
+      "basis": "Pinned official CCF description and original publication metadata inspected; no registration computed.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1016/j.cell.2020.04.007"
+    },
+    {
+      "id": "REF-047",
+      "title": "Survey of spiking in the mouse visual system reveals functional hierarchy",
+      "authors": "Siegle and colleagues",
+      "year": 2021,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Mouse",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "occipital",
+        "thalamus"
+      ],
+      "hemispheres": [],
+      "scope": "Mouse visual-system electrophysiology with standardized stimuli and sampled cortical/thalamic regions.",
+      "finding": "A functional reference for held-out response prediction and inter-area hierarchy tests.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Recorded mouse responses and correlations do not establish human mechanisms, causal enhancement or broad behavioral transfer.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1038/s41586-020-03171-x",
+      "data_url": "https://alleninstitute.github.io/AllenSDK/visual_coding_neuropixels.html",
+      "project": "allen-brain",
+      "basis": "Primary abstract/indexed metadata and official Brain Observatory/AllenSDK documentation; complete per-release sample audit remains open.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1038/s41586-020-03171-x"
+    },
+    {
+      "id": "REF-048",
+      "title": "Transcriptomic cytoarchitecture reveals principles of human neocortex organization",
+      "authors": "Jorstad and colleagues",
+      "year": 2023,
+      "venue": "Science",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "hemispheres": [],
+      "scope": "Multi-area adult human neocortical transcriptomic comparison with compositional analyses.",
+      "finding": "Shows shared cell organization alongside area-dependent cell-type distributions.",
+      "available": "Federated reference with original authorship; see the Allen resource inventory and linked agent task.",
+      "limit": "Regional transcriptomic variation does not establish spatial positions for every cell, complete individual anatomy or direct causal cognitive differences.",
+      "gap": "Pin the applicable release, audit its coverage and reproduce a bounded validation or integration artifact.",
+      "url": "https://doi.org/10.1126/science.adf6812",
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11687949/",
+      "project": "allen-brain",
+      "basis": "Primary abstract/indexed methods summary and official Allen-linked references; full donor/area tables require task-level verification.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
+      "integration_url": "data/allen-brain.json",
+      "doi": "10.1126/science.adf6812"
     }
   ],
   "gaps": [
@@ -1803,6 +2103,251 @@
       "category": "Functional model validation",
       "effort": "Release audit / bounded offline benchmark",
       "resource_scope": "Start with source/config review and an existing permitted derivative. Owner authorization is required before paid compute, bulk data or private data. Do not run a training cluster."
+    },
+    {
+      "id": "FND-041",
+      "target_id": "MTS-054",
+      "title": "Reconcile Allen human taxonomy releases",
+      "source_ids": [
+        "REF-004",
+        "REF-040",
+        "REF-048"
+      ],
+      "resource_ids": [
+        "allen-whb",
+        "allen-human-cortex"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which WHB, cortical and portal taxonomy identifiers refer to compatible cell classes?",
+      "acceptance": "A release/CCN/AIT crosswalk, hierarchy levels, stable IDs, unmatched classes and donor/hemisphere coverage; distinguish original 3-donor study from later resources.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-042",
+      "target_id": "MTS-054",
+      "title": "Validate a bounded MapMyCells mapping",
+      "source_ids": [
+        "REF-042",
+        "REF-004"
+      ],
+      "resource_ids": [
+        "allen-mmc"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Can a pinned reference map permitted held-out cells without forcing novel or low-confidence labels?",
+      "acceptance": "A source/gene-ID/reference manifest, donor-disjoint validation, confidence calibration, missing-gene and out-of-reference tests; inferred labels explicit. No hosted private-data upload.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-043",
+      "target_id": "MTS-055",
+      "title": "Align human regional expression to the map",
+      "source_ids": [
+        "REF-039",
+        "REF-001"
+      ],
+      "resource_ids": [
+        "allen-ahba"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which AHBA samples align to a defined parcel with defensible donor and hemisphere scope?",
+      "acceptance": "Pinned donor/sample/probe release, normalization choices, coordinate transform, regional coverage and spatial-null sensitivity; bulk expression is not individual-cell location.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-044",
+      "target_id": "MTS-056",
+      "title": "Audit human basal-ganglia cross-species transfer",
+      "source_ids": [
+        "REF-005",
+        "REF-040"
+      ],
+      "resource_ids": [
+        "allen-hmba"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which basal-ganglia classes and coordinates are supported in human rather than only animal data?",
+      "acceptance": "Species-separated orthology, taxonomy and spatial manifests; retain macaque Patch-seq as macaque, alignment uncertainty and unmatched human classes.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-045",
+      "target_id": "MTS-059",
+      "title": "Reconcile SEA-AD releases and disease scope",
+      "source_ids": [
+        "REF-041"
+      ],
+      "resource_ids": [
+        "allen-seaad"
+      ],
+      "tool_id": "allen-brain",
+      "question": "How do the MTG, multiregion and caudate releases differ, and why do overview and detailed counts disagree?",
+      "acceptance": "Resolve ALLEN-DIFF-001 with version/QC/denominator evidence; report donors versus cells/sections, pathology/age and limits of healthy-population transfer; pseudoprogression is not observed longitudinal change.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-046",
+      "target_id": "MTS-054",
+      "title": "Audit Parkinson’s reference harmonization",
+      "source_ids": [
+        "REF-004",
+        "REF-041"
+      ],
+      "resource_ids": [
+        "allen-asap"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Do WHB/SEA-AD mappings preserve disease states and independent donor identity across the five ASAP studies?",
+      "acceptance": "Study/donor overlap audit, disease/medication and gene-panel manifest, mapping uncertainty and novel states; do not merge disease observations into a healthy normative census.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-047",
+      "target_id": "MTS-061",
+      "title": "Join human Patch-seq modalities with missingness",
+      "source_ids": [
+        "REF-032",
+        "REF-044",
+        "REF-040"
+      ],
+      "resource_ids": [
+        "allen-patchseq",
+        "allen-human-cortex"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which human cell types have matched electrical, morphological and molecular evidence?",
+      "acceptance": "A cell-to-donor-to-modality join with specimen/version/QC, missing modalities, type-identity confidence and slice-selection limits; no inferred missing physiological values presented as measured.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-048",
+      "target_id": "MTS-061",
+      "title": "Add sampled human synaptic dynamics",
+      "source_ids": [
+        "REF-045"
+      ],
+      "resource_ids": [
+        "allen-synphys"
+      ],
+      "tool_id": "allen-brain",
+      "question": "What measured human strengths, delays and short-term dynamics can constrain a bounded circuit model?",
+      "acceptance": "Release-specific human/mouse separation, tested-versus-connected pairs, distance/detection corrections and donor-level uncertainty; keep unknown class pairs and unmatched structural/physiological specimens explicit.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-049",
+      "target_id": "MTS-056",
+      "title": "Separate measured and imputed mouse atlas values",
+      "source_ids": [
+        "REF-029"
+      ],
+      "resource_ids": [
+        "allen-wmb"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which expression features are directly measured and which are imputed from the MERFISH panel?",
+      "acceptance": "Pinned measured panel/imputation model, gene-level provenance, held-out validation and human-transfer limits; never relabel imputed genes as observed human coverage.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-050",
+      "target_id": "MTS-057",
+      "title": "Version atlas coordinates and annotation assets",
+      "source_ids": [
+        "REF-046",
+        "REF-003"
+      ],
+      "resource_ids": [
+        "allen-ccf"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Can atlas annotations be integrated without confusing mouse CCF, human spaces or revised labels?",
+      "acceptance": "Template and annotation versions, species, units/axes/handedness, transformation direction, independent landmarks, uncertainty and many-to-many structure crosswalk; no forced human registration.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-051",
+      "target_id": "MTS-053",
+      "title": "Connect developmental and adult references",
+      "source_ids": [
+        "REF-010",
+        "REF-004"
+      ],
+      "resource_ids": [
+        "allen-brainspan"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Which developmental human data can be related to adult classes and anatomy with explicit age limits?",
+      "acceptance": "Donor-by-age-region-technique matrix, age-aware label mappings, unpaired specimens and uncertain anatomical boundaries; no adult-completeness claim from fetal references.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-052",
+      "target_id": "MTS-063",
+      "title": "Test a physiology-constrained circuit model",
+      "source_ids": [
+        "REF-043",
+        "REF-047",
+        "REF-045",
+        "REF-007"
+      ],
+      "resource_ids": [
+        "allen-bmtk",
+        "allen-observatory",
+        "allen-synphys"
+      ],
+      "tool_id": "allen-brain",
+      "question": "Can a small reproducible model predict held-out activity better than a simpler baseline?",
+      "acceptance": "Pinned BMTK/SONATA/input releases, measured versus fitted parameters, uncertainty, species-specific constraints, held-out animal/session/stimulus data, baseline and ablation results. No large-cluster simulation or human digital-twin claim.",
+      "status": "open",
+      "phase": "map",
+      "category": "Allen foundation integration",
+      "effort": "Source/metadata audit or bounded analysis",
+      "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
     }
   ],
   "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage.",
@@ -1821,14 +2366,16 @@
         "REF-001",
         "REF-002",
         "REF-003",
-        "REF-027"
+        "REF-027",
+        "REF-046"
       ],
       "known": "Population MRI parcels and a histological reference volume.",
       "missing": "Individual boundaries, cross-scale registration and uncertainty.",
       "task_ids": [
         "FND-001",
         "FND-008",
-        "FND-022"
+        "FND-022",
+        "FND-050"
       ]
     },
     {
@@ -1838,7 +2385,9 @@
         "REF-004",
         "REF-018",
         "REF-019",
-        "REF-020"
+        "REF-020",
+        "REF-040",
+        "REF-048"
       ],
       "known": "Human molecular taxonomies and sampled spatial cell maps.",
       "missing": "Matched whole-brain adult spatial coverage across donors.",
@@ -1846,7 +2395,9 @@
         "FND-002",
         "FND-013",
         "FND-014",
-        "FND-015"
+        "FND-015",
+        "FND-041",
+        "FND-042"
       ]
     },
     {
@@ -1854,13 +2405,15 @@
       "name": "Molecular regulation",
       "source_ids": [
         "REF-022",
-        "REF-023"
+        "REF-023",
+        "REF-039"
       ],
       "known": "Accessible chromatin and cell-specific genetic regulation.",
       "missing": "Causal regulation, matched modalities and population transfer.",
       "task_ids": [
         "FND-017",
-        "FND-018"
+        "FND-018",
+        "FND-043"
       ]
     },
     {
@@ -1883,14 +2436,16 @@
         "REF-006",
         "REF-007",
         "REF-008",
-        "REF-028"
+        "REF-028",
+        "REF-045"
       ],
       "known": "Local human EM plus dense animal reconstructions and new methods.",
       "missing": "Dense validated human coverage and cross-volume edges.",
       "task_ids": [
         "FND-003",
         "FND-005",
-        "FND-023"
+        "FND-023",
+        "FND-048"
       ]
     },
     {
@@ -1899,14 +2454,18 @@
       "source_ids": [
         "REF-024",
         "REF-032",
-        "REF-037"
+        "REF-037",
+        "REF-044",
+        "REF-045"
       ],
       "known": "Regional PET maps and selected matched human Patch-seq cells.",
       "missing": "Synaptic weights, receptor state and physiology for all cell classes.",
       "task_ids": [
         "FND-019",
         "FND-027",
-        "FND-033"
+        "FND-033",
+        "FND-047",
+        "FND-048"
       ]
     },
     {
@@ -1918,7 +2477,8 @@
         "REF-030",
         "REF-034",
         "REF-036",
-        "REF-038"
+        "REF-038",
+        "REF-047"
       ],
       "known": "Functional networks and sampled human neuronal/signal-flow dynamics.",
       "missing": "Predictive links between wiring, changing state and behavior.",
@@ -1930,7 +2490,8 @@
         "FND-031",
         "FND-035",
         "FND-038",
-        "FND-039"
+        "FND-039",
+        "FND-052"
       ]
     },
     {
@@ -1940,7 +2501,8 @@
         "REF-010",
         "REF-011",
         "REF-025",
-        "REF-026"
+        "REF-026",
+        "REF-041"
       ],
       "known": "Lifespan morphology and individualized functional maps.",
       "missing": "Representative matched multiscale samples and reliable population prediction.",
@@ -1948,7 +2510,9 @@
         "FND-007",
         "FND-020",
         "FND-021",
-        "FND-036"
+        "FND-036",
+        "FND-045",
+        "FND-051"
       ]
     },
     {
@@ -1976,7 +2540,8 @@
         "REF-006",
         "REF-016",
         "REF-033",
-        "REF-038"
+        "REF-038",
+        "REF-043"
       ],
       "known": "Complementary references, local fragments and reliability benchmarks.",
       "missing": "A co-registered, queryable model with coverage, physiology and predictive validation.",
@@ -1987,7 +2552,10 @@
         "FND-012",
         "FND-028",
         "FND-034",
-        "FND-037"
+        "FND-037",
+        "FND-041",
+        "FND-050",
+        "FND-052"
       ]
     }
   ]

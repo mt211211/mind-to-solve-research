@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "id": "allen-brain",
+  "updated_at": "2026-12-09",
+  "status": "federated_foundation_scope_audits_open",
+  "summary": "Reviewed source inventory and executable agent metadata-audit workflow; no raw atlas import, empirical rerun or complete reconstruction claimed.",
+  "portals": [
+    "https://brain-map.org/",
+    "https://knowledge.brain-map.org/"
+  ],
+  "code_pins": {
+    "abc_atlas_access": "ad347011bc1cf774842a1841dad048028fa654d6",
+    "cell_type_mapper": "5c4998810ea64b98f0bb45834508e8d8a53e0ab2",
+    "bmtk": "666b4b33cdae14e6ba21c330f06198fb99f50a76",
+    "AllenSDK": "a56bd8ea7613a812334602b64746cdd30c325a96"
+  },
+  "resources": [
+    {
+      "id": "allen-whb",
+      "name": "Whole human brain cell taxonomy",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://knowledge.brain-map.org/abcatlas",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/WHB-taxonomy.md",
+      "source_ids": [
+        "REF-004"
+      ],
+      "task_ids": [
+        "FND-041"
+      ],
+      "scope": "Three postmortem donors and approximately 100 dissections in the cited Siletti study.",
+      "established": "31 superclusters, 461 clusters and 3,313 subclusters are described for the pinned WHB taxonomy.",
+      "missing": "Taxonomy harmonization, donor/hemisphere coverage and spatial cell census.",
+      "terms": "CC BY-NC 4.0 in pinned WHB descriptions; software licence separate.",
+      "documented_versions": [
+        "WHB-taxonomy/20240330",
+        "WHB-10Xv3 expression/20240330",
+        "WHB-10Xv3 metadata/20241115"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-mmc",
+      "name": "MapMyCells / local cell_type_mapper",
+      "species": [
+        "human",
+        "comparative",
+        "tool"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://knowledge.brain-map.org/mapmycells/process",
+      "documentation_url": "https://github.com/AllenInstitute/cell_type_mapper/blob/5c4998810ea64b98f0bb45834508e8d8a53e0ab2/docs/mapping_cells.md",
+      "source_ids": [
+        "REF-042",
+        "REF-004"
+      ],
+      "task_ids": [
+        "FND-042"
+      ],
+      "scope": "Reference-based labeling of permitted single-cell or spatial transcriptomic inputs.",
+      "established": "Pinned local mapping software and documented taxonomies are available.",
+      "missing": "Confidence calibration, novel-state rejection, gene-identifier reconciliation and donor-disjoint validation.",
+      "terms": "Allen software licence prohibits commercial use without written permission; uploaded data are subject to service terms.",
+      "documented_versions": [
+        "cell_type_mapper@5c4998810ea64b98f0bb45834508e8d8a53e0ab2"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-ahba",
+      "name": "Allen Human Brain Atlas / regional expression",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "macro",
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://human.brain-map.org/",
+      "documentation_url": "https://brain-map.org/atlases",
+      "source_ids": [
+        "REF-039"
+      ],
+      "task_ids": [
+        "FND-043"
+      ],
+      "scope": "Bulk regional postmortem microarray atlas; original paper and subsequent portal release differ.",
+      "established": "A molecular-anatomical scaffold with sampled tissue locations.",
+      "missing": "Pin actual donor release, probe/normalization choices, hemisphere coverage and parcel registration.",
+      "terms": "Allen Terms of Use and citation policy; verify exact collection terms.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-hmba",
+      "name": "HMBA cross-species basal ganglia",
+      "species": [
+        "human",
+        "comparative"
+      ],
+      "layers": [
+        "macro",
+        "cell"
+      ],
+      "region_slugs": [
+        "basal-ganglia"
+      ],
+      "url": "https://knowledge.brain-map.org/abcatlas",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/HMBA-BG_dataset.md",
+      "source_ids": [
+        "REF-005"
+      ],
+      "task_ids": [
+        "FND-044"
+      ],
+      "scope": "Basal-ganglia transcriptomic/spatial references across species; macaque Patch-seq is explicitly macaque.",
+      "established": "Cross-species cell alignments and species-specific releases.",
+      "missing": "Human-specific sampling and orthology/coordinate uncertainty; no wholesale animal-to-human substitution.",
+      "terms": "Check each release description and source licence.",
+      "documented_versions": [
+        "HMBA-BG taxonomy/data update/20250930"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-seaad",
+      "name": "SEA-AD multiregion and caudate",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "temporal",
+        "prefrontal",
+        "basal-ganglia"
+      ],
+      "url": "https://brain-map.org/consortia/sea-ad",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/SEA-AD-dataset.md",
+      "source_ids": [
+        "REF-041"
+      ],
+      "task_ids": [
+        "FND-045"
+      ],
+      "scope": "Original MTG paper: 84 aged donors. New multi-region and caudate resources have separate definitions.",
+      "established": "Spatial/omics/pathology data expose age- and disease-associated cellular differences.",
+      "missing": "Overview caudate 1.5M claim versus detailed 963,299 cells, 9 donors and 25 sections needs version/count reconciliation.",
+      "terms": "Pinned caudate description: CC BY-NC 4.0; distinguish paper licence from data licence.",
+      "documented_versions": [
+        "SEA-AD-CaH-Xenium/20261201"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-asap",
+      "name": "ASAP Parkinson’s postmortem sequencing",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://knowledge.brain-map.org/program/asap",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/ASAP-PMDBS_dataset.md",
+      "source_ids": [
+        "REF-004",
+        "REF-041"
+      ],
+      "task_ids": [
+        "FND-046"
+      ],
+      "scope": "Disease-focused harmonization across five studies; original populations and overlap must remain explicit.",
+      "established": "Documented mappings into WHB and SEA-AD reference taxonomies.",
+      "missing": "Donor duplicates, disease/medication confounding and healthy-population transfer remain open.",
+      "terms": "Inspect exact collection access and licence; no private donor data.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-patchseq",
+      "name": "Human Patch-seq / Cell Types Database",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "cell",
+        "function"
+      ],
+      "region_slugs": [
+        "temporal",
+        "prefrontal",
+        "motor"
+      ],
+      "url": "https://brain-map.org/our-research/cell-types-taxonomies/multimodal-characterization-of-individual-neurons",
+      "documentation_url": "https://celltypes.brain-map.org/",
+      "source_ids": [
+        "REF-032",
+        "REF-044"
+      ],
+      "task_ids": [
+        "FND-047"
+      ],
+      "scope": "Matched transcriptomic, morphological and electrical records for sampled cells; modalities are not complete for every cell.",
+      "established": "A bridge from molecular identity to measured cell physiology.",
+      "missing": "Exact cell-donor linkage, QC, layer/area selection, missing modalities and living-human generalization.",
+      "terms": "Dataset and morphology/model licences must be checked separately.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-synphys",
+      "name": "Human and mouse synaptic physiology",
+      "species": [
+        "human",
+        "comparative"
+      ],
+      "layers": [
+        "synapse",
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://brain-map.org/our-research/connectivity/synaptic-physiology",
+      "documentation_url": "https://aisynphys.readthedocs.io/",
+      "source_ids": [
+        "REF-045"
+      ],
+      "task_ids": [
+        "FND-048"
+      ],
+      "scope": "Local slice connections, with species separated; overview reports 330 human chemical connections.",
+      "established": "Connection strength, delay, kinetics and short-term dynamics complement structural maps.",
+      "missing": "Correct distance/slicing/detection biases and preserve missing class pairs and donor uncertainty.",
+      "terms": "Check the specific database/software release and terms.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-wmb",
+      "name": "Whole mouse brain spatial/transcriptomic atlas",
+      "species": [
+        "comparative"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://knowledge.brain-map.org/abcatlas",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/WMB_dataset.md",
+      "source_ids": [
+        "REF-029"
+      ],
+      "task_ids": [
+        "FND-049"
+      ],
+      "scope": "Mouse whole-brain taxonomy and MERFISH specimen; not a human brain map.",
+      "established": "Measured 500-gene spatial panel and separately imputed approximately 8,000-gene derivative are documented.",
+      "missing": "Keep measured versus imputed values distinct; verify human transfer experimentally.",
+      "terms": "Inspect dataset licence; retain source attribution and imputation model provenance.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-ccf",
+      "name": "Mouse CCFv3 / atlas assets",
+      "species": [
+        "comparative",
+        "tool"
+      ],
+      "layers": [
+        "macro"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://brain-map.org/atlases",
+      "documentation_url": "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/Allen-CCF-2020.md",
+      "source_ids": [
+        "REF-046"
+      ],
+      "task_ids": [
+        "FND-050"
+      ],
+      "scope": "Mouse 10-µm reference average; each annotation release is separate from the template.",
+      "established": "Standard mouse coordinate/label framework and metadata hierarchy.",
+      "missing": "Human crosswalk, axes/units, registration error and anatomy uncertainty are not supplied by sharing a structure name.",
+      "terms": "Allen Terms of Use; atlas asset component licences may differ.",
+      "documented_versions": [
+        "Allen-CCF-2020 metadata/20230630"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-brainspan",
+      "name": "BrainSpan / developmental human atlases",
+      "species": [
+        "human"
+      ],
+      "layers": [
+        "macro",
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://www.brainspan.org/",
+      "documentation_url": "https://brain-map.org/atlases",
+      "source_ids": [
+        "REF-010"
+      ],
+      "task_ids": [
+        "FND-051"
+      ],
+      "scope": "Developmental human expression and anatomical references; age, specimen and assay differ.",
+      "established": "A developmental context for comparing regional/cellular evidence.",
+      "missing": "Age-aware taxonomy/registration and donor coverage; fetal states cannot be relabelled adult function.",
+      "terms": "Check collection-specific terms, consent/access and citation requirements.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-observatory",
+      "name": "Allen Brain Observatory / AllenSDK",
+      "species": [
+        "comparative",
+        "tool"
+      ],
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "occipital",
+        "thalamus"
+      ],
+      "url": "https://observatory.brain-map.org/",
+      "documentation_url": "https://alleninstitute.github.io/AllenSDK/",
+      "source_ids": [
+        "REF-047",
+        "REF-007"
+      ],
+      "task_ids": [
+        "FND-052"
+      ],
+      "scope": "Sampled mouse visual responses, stimuli, behavior and recording sessions; modalities/releases differ.",
+      "established": "A reference for held-out response prediction and model validation.",
+      "missing": "Chronological/animal/stimulus splits and biological transfer to humans.",
+      "terms": "Check SDK, data and model licences separately.",
+      "documented_versions": [
+        "AllenSDK@a56bd8ea7613a812334602b64746cdd30c325a96"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-bmtk",
+      "name": "BMTK / SONATA circuit modeling",
+      "species": [
+        "tool"
+      ],
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://alleninstitute.github.io/bmtk/",
+      "documentation_url": "https://github.com/AllenInstitute/bmtk/tree/666b4b33cdae14e6ba21c330f06198fb99f50a76",
+      "source_ids": [
+        "REF-043"
+      ],
+      "task_ids": [
+        "FND-052"
+      ],
+      "scope": "Simulation framework; input constraints determine what a model can test.",
+      "established": "Multi-resolution model construction and reproducible network interchange.",
+      "missing": "Human parameter identifiability, held-out prediction, ablations and causal validation.",
+      "terms": "Pinned BMTK code is BSD-3-Clause; input datasets/model assets may have different restrictions.",
+      "documented_versions": [
+        "bmtk@666b4b33cdae14e6ba21c330f06198fb99f50a76"
+      ],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "allen-human-cortex",
+      "name": "Human cortical areal and species specialization",
+      "species": [
+        "human",
+        "comparative"
+      ],
+      "layers": [
+        "cell"
+      ],
+      "region_slugs": [
+        "all"
+      ],
+      "url": "https://knowledge.brain-map.org/celltypes",
+      "documentation_url": "https://brain-map.org/our-research/cell-types-taxonomies/multimodal-characterization-of-individual-neurons",
+      "source_ids": [
+        "REF-040",
+        "REF-048"
+      ],
+      "task_ids": [
+        "FND-041",
+        "FND-047"
+      ],
+      "scope": "Selected human cortical areas compared with other cortical and species references.",
+      "established": "Conserved classes coexist with region/species differences.",
+      "missing": "Reconcile names, levels and cellular physiology without forced one-to-one identities.",
+      "terms": "Retain the original paper, collection and taxonomy terms.",
+      "documented_versions": [],
+      "status": "reference_available_scope_audit_open",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "tasks": [
+    "FND-041",
+    "FND-042",
+    "FND-043",
+    "FND-044",
+    "FND-045",
+    "FND-046",
+    "FND-047",
+    "FND-048",
+    "FND-049",
+    "FND-050",
+    "FND-051",
+    "FND-052"
+  ],
+  "terms_url": "https://alleninstitute.org/legal/terms-of-use",
+  "citation_url": "https://alleninstitute.org/legal/citation-policy/",
+  "licensing": "Open access is resource-specific. ABC access and cell_type_mapper use an Allen software licence with a non-commercial clause; pinned WHB and SEA-AD caudate data describe CC BY-NC 4.0; pinned BMTK code is BSD-3-Clause. Paper licences, code, data and model licences are distinct. Commercial translation requires a rights assessment.",
+  "review_basis": {
+    "inspected": [
+      "Official human/mouse atlas, development, analysis, physiology and modeling documentation",
+      "Pinned ABC descriptions, cache manifest implementation and software licences",
+      "Live BKP catalog and a specific human M1 collection: two donors, neuron-enriched nuclei, collection licence/version",
+      "Live MapMyCells input/privacy requirements; no files uploaded",
+      "Primary publication records/abstracts; full SEA-AD and BMTK text where accessible"
+    ],
+    "limits": [
+      "No claim of exhaustively reviewing every catalog entry or every raw experiment",
+      "Some primary full methods were inaccessible; each source basis records that limit",
+      "Pinned code commit does not make all data releases the same date",
+      "No bulk datasets, cloud mappings, live physiology or simulations were run"
+    ]
+  },
+  "known_discrepancies": [
+    {
+      "id": "ALLEN-DIFF-001",
+      "resource_id": "allen-seaad",
+      "sources": [
+        "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/SEA-AD-dataset.md",
+        "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/SEA-AD-CaH-spatial.md"
+      ],
+      "issue": "Overview says 1.5M caudate spatial transcriptomes; detailed 20261201 description specifies 963,299 cell bodies from 9 donors/25 blocked sections.",
+      "action": "Reconcile release, QC, cell/section/count denominator before using either as a coverage claim.",
+      "task_id": "FND-045"
+    },
+    {
+      "id": "ALLEN-DIFF-002",
+      "resource_id": "allen-whb",
+      "sources": [
+        "https://brain-map.org/our-research/cell-type-taxonomies/whole-human-brain-taxonomy",
+        "https://github.com/AllenInstitute/abc_atlas_access/blob/ad347011bc1cf774842a1841dad048028fa654d6/descriptions/WHB-taxonomy.md"
+      ],
+      "issue": "Legacy taxonomy naming/CCN identifiers and newer release identifiers must be crosswalked explicitly.",
+      "action": "Pin all identifiers and hierarchy levels; never merge on label text alone.",
+      "task_id": "FND-041"
+    }
+  ],
+  "agent_workflow": [
+    "Select a source-linked FND task; the client attaches this protocol and an optional resource filter. Existing original studies retain credit.",
+    "Inspect the original collection and metadata; record species, donor, age, health status, region, layer, hemisphere, technique and coordinate frame. Unknown is an explicit value, not bilateral coverage.",
+    "Pin code plus each collection/file/taxonomy/annotation release independently. Begin with the small WHB taxonomy metadata; full WHB matrices and even cell metadata can be large. Inspect a manifest before requesting data. Do not disable source hash checks.",
+    "Use tools/allen-brain-client.py for read-only local manifest planning or bounded metadata coverage audits. It downloads nothing, installs nothing, executes no notebooks and counts no rows as a scientific unlock.",
+    "For analysis choose a permitted public derivative and retain file SHA-256, original manifest hash, licence, preprocessing, donor-disjoint splits and uncertainty. Ask before paid compute, bulk data or private access. Never submit private donor/participant records.",
+    "Use local cell_type_mapper when permitted. Do not upload contributor data to hosted MapMyCells without explicit data-and-destination authorization. The service warns against sensitive/health data and currently states deletion after one week; verify current policy.",
+    "Separate measured expression, imputed genes, inferred labels, anatomical registration and simulated dynamics. Test mapping confidence, missing/novel classes and null/contradictory outcomes. Cross-species matches do not prove human equivalence.",
+    "For circuit models use species-specific measured physiological constraints, parameter uncertainty, simpler baselines and held-out functional predictions. BMTK execution alone is not biological validation.",
+    "Generate mts-evidence with task_id, source/claim scope and hashed permitted manifest, summary or code artifacts. Protocols/unrun plans remain protocol; independent reviewers bind the exact digest.",
+    "Prepare a coverage/ledger change proposal only for demonstrated acceptance criteria. Map unlocks, development readiness and network consensus keep their existing independent gates."
+  ],
+  "required_artifacts": [
+    "source_release_and_terms_manifest",
+    "donor_specimen_region_hemisphere_coverage",
+    "taxonomy_and_coordinate_crosswalk_with_unmatched",
+    "measured_inferred_imputed_simulated_labels",
+    "reproducible_bounded_summary_or_analysis",
+    "missingness_bias_and_uncertainty",
+    "independent_review_and_actual_execution_status"
+  ],
+  "promotion_rule": "Source availability does not earn contributor credit or establish a complete human region. No new target verification, hemisphere coverage or clinical conclusion is created by this inventory."
+}

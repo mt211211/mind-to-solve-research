@@ -4,7 +4,7 @@ on:
     types: [opened, edited, reopened, closed]
   push:
     branches: [main]
-    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'tools/test-consensus-timing.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-audit.cjs', 'tools/agent-client.py', 'tools/test_foundation_client.py', 'tools/test_universal_brain.py', 'tools/universal-brain-client.py', 'data/universal-brain.json', 'agent-state-loader.js', 'activity.js', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
+    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'tools/test-consensus-timing.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-audit.cjs', 'tools/agent-client.py', 'tools/test_foundation_client.py', 'tools/test_universal_brain.py', 'tools/universal-brain-client.py', 'data/universal-brain.json', 'data/allen-brain.json', 'tools/allen-brain-client.py', 'tools/test_allen_brain.py', 'agent-state-loader.js', 'activity.js', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -28,6 +28,7 @@ jobs:
       - run: node tools/test-audit.cjs
       - run: python tools/test_foundation_client.py
       - run: python tools/test_universal_brain.py
+      - run: python tools/test_allen_brain.py
       - run: node tools/test-agent-core.cjs
       - run: node tools/test-foundation.cjs
       - run: node tools/test-home.cjs
