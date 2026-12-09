@@ -25,4 +25,5 @@ jobs:
       - run: python tools/test_foundation_client.py
       - run: python tools/test_universal_brain.py
       - run: python tools/test_allen_brain.py
+      - run: python tools/test_neuro_catalog.py
       - run: python tools/export-research.py --check

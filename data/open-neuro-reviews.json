@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-09",
+  "scope": "Initial original-source documentation/metadata audits, not independent scientific verification, licence advice or performance reproduction. Entries without a primary check retain the list author’s unverified description.",
+  "entries": {
+    "DANDI Archive": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://docs.dandiarchive.org/",
+            "https://docs.dandiarchive.org/user-guide-using/accessing-data/streaming/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official archive/licensing/streaming documentation inspected; individual Dandiset versions/terms and biology remain unaudited."
+        }
+      ],
+      "task_ids": [
+        "FND-062",
+        "FND-053"
+      ]
+    },
+    "OpenNeuro": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://docs.openneuro.org/",
+            "https://docs.openneuro.org/policy/general.html"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official discovery/API/policy documentation inspected. Per-snapshot metadata and terms must be checked separately."
+        }
+      ],
+      "task_ids": [
+        "FND-062",
+        "FND-053"
+      ]
+    },
+    "SPARC Portal": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://sparc.science/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official peripheral/autonomic, multispecies resource scope inspected; no individual collection or human safety result validated."
+        }
+      ],
+      "task_ids": [
+        "FND-061"
+      ]
+    },
+    "Sleep-EDF Expanded": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://physionet.org/content/sleep-edfx/1.0.0/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official versioned PSG/staging resource inspected; release news/subset counts and subject/night units remain task-level checks."
+        }
+      ],
+      "task_ids": [
+        "FND-054"
+      ],
+      "existing_source_ids": [
+        "REF-055"
+      ]
+    },
+    "PhysioNet EEG Motor Movement/Imagery": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://physionet.org/content/eegmmidb/1.0.0/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official 64-channel motor/imagery primary record and citation inspected; no EEG benchmark run."
+        }
+      ],
+      "task_ids": [
+        "FND-058"
+      ]
+    },
+    "Mother of All BCI Benchmarks (MOABB)": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://moabb.neurotechx.com/docs/",
+            "https://moabb.neurotechx.com/docs/api.html"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official cross-session and cross-subject protocols inspected; dataset licences are independent of software access."
+        }
+      ],
+      "task_ids": [
+        "FND-058"
+      ],
+      "existing_source_ids": [
+        "REF-054"
+      ]
+    },
+    "Big GABA": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://www.nitrc.org/projects/biggaba/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official site/vendor and component-release description inspected; papers cover different site counts and MRS signal interpretation remains bounded."
+        }
+      ],
+      "task_ids": [
+        "FND-056"
+      ],
+      "existing_source_ids": [
+        "REF-049"
+      ]
+    },
+    "Localize-MI": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://www.nature.com/articles/s41597-020-0467-x"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Primary data-paper record/method excerpts inspected; no source localization reproduction."
+        }
+      ],
+      "task_ids": [
+        "FND-057"
+      ],
+      "existing_source_ids": [
+        "REF-051"
+      ]
+    },
+    "Concurrent TMS-fMRI Causal Connectome (ds005498)": {
+      "status": "needs_reconciliation",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://github.com/OpenNeuroDatasets/ds005498/blob/2e93dbd7d9b2af9acff054def91016194ae29628/dataset_description.json",
+            "https://doi.org/10.1038/s41597-025-05377-y"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Catalog says CC BY-NC-ND 4.0; pinned dataset_description at 2e93dbd7d9b2af9acff054def91016194ae29628 declares CC0 and DOI snapshot v2.0.0. Reconcile applicable snapshot, full terms and any component restrictions."
+        }
+      ],
+      "task_ids": [
+        "FND-057"
+      ],
+      "existing_source_ids": [
+        "REF-050"
+      ]
+    },
+    "Energetic Costs of the Human Connectome (ds004513)": {
+      "status": "needs_reconciliation",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://github.com/OpenNeuroDatasets/ds004513/blob/37590f49c0bf6cb11ea75ebdc36266277c87fe98/README",
+            "https://github.com/OpenNeuroDatasets/ds004513/blob/37590f49c0bf6cb11ea75ebdc36266277c87fe98/dataset_description.json"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Catalog says 20 participants; pinned README at 37590f49c0bf6cb11ea75ebdc36266277c87fe98 describes 30 across 9/11/10-person cohorts, with the third represented as derivatives. Reconcile the actual analysis subset and raw-versus-derivative counts."
+        }
+      ],
+      "task_ids": [
+        "FND-060"
+      ],
+      "existing_source_ids": [
+        "REF-053"
+      ]
+    },
+    "UPENN / RAM Intracranial Memory Data (ds004789)": {
+      "status": "primary_metadata_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://github.com/OpenNeuroDatasets/ds004789/blob/d11145061fdd9b8996ce0ccd5ef30690bca560f6/dataset_description.json"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Specific public delayed-free-recall snapshot 3.1.0 and declared CC0 metadata inspected; this does not establish access to all RAM trials."
+        }
+      ],
+      "task_ids": [
+        "FND-055"
+      ],
+      "existing_source_ids": [
+        "REF-056"
+      ]
+    },
+    "Speech Neuroprosthesis BCI (Willett et al. 2023)": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Primary full-text single-participant assisted speech design and outcomes inspected. No retained unassisted cognitive endpoint established."
+        }
+      ],
+      "task_ids": [
+        "FND-059"
+      ],
+      "existing_source_ids": [
+        "REF-052"
+      ]
+    },
+    "ISLES 2022": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://doi.org/10.1038/s41597-022-01875-5"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Primary data-paper record inspected; exact release, masks and licence still need a bounded audit."
+        }
+      ],
+      "task_ids": [
+        "FND-064"
+      ],
+      "existing_source_ids": [
+        "REF-057"
+      ]
+    },
+    "Brain Imaging Data Structure (BIDS)": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://bids.neuroimaging.io/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official modality/organization specification entry point inspected; no dataset or biological validity implied."
+        }
+      ],
+      "task_ids": [
+        "FND-062"
+      ]
+    },
+    "Neurodata Without Borders (NWB)": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://nwb.org/"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Official neurophysiology/behavior standard inspected; no data asset or scientific validity implied."
+        }
+      ],
+      "task_ids": [
+        "FND-062"
+      ]
+    },
+    "Human Protein Atlas - Brain": {
+      "status": "primary_docs_checked",
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://www.proteinatlas.org/humanproteome/brain"
+          ],
+          "checked_at": "2026-12-09",
+          "scope": "Original portal inspected as a discovery lead; assay-specific antibody validation, release and cross-species coverage remain unreviewed."
+        }
+      ],
+      "task_ids": [
+        "FND-053"
+      ]
+    },
+    "FlyWire": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-008"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "MICrONS": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-007"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "H01 (Human Cortex 1mm³)": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-006"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "BigBrain": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-002"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Julich-Brain Atlas": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-003"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Allen Mouse Brain Common Coordinate Framework (CCFv3)": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-046"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Allen Brain Cell (ABC) Atlas": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-004",
+        "REF-029"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Allen Cell Types Database": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-032",
+        "REF-044"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "BrainSpan: Atlas of the Developing Human Brain": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-010"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Allen Human Brain Atlas (microarray)": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-039"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "Human Connectome Project": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-001"
+      ],
+      "task_ids": [
+        "FND-053"
+      ],
+      "review_note": "Existing foundation relationship; no new primary or independent scientific verification is implied."
+    },
+    "MapMyCells": {
+      "status": "existing_foundation_link",
+      "existing_source_ids": [
+        "REF-042"
+      ],
+      "task_ids": [
+        "FND-042"
+      ],
+      "protocol": "data/allen-brain.json"
+    },
+    "Universal Brain Model": {
+      "status": "needs_reconciliation",
+      "existing_source_ids": [
+        "REF-038"
+      ],
+      "task_ids": [
+        "FND-037",
+        "FND-038"
+      ],
+      "primary_checks": [
+        {
+          "source_urls": [
+            "https://huggingface.co/facebook/universal-brain-base"
+          ],
+          "scope": "Catalog’s headline full-corpus/aggregate results must remain distinct from the released subset-trained checkpoints and unreleased Large model; use the existing Universal Brain protocol.",
+          "checked_at": "2026-12-09"
+        }
+      ],
+      "protocol": "data/universal-brain.json"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "open-neuro",
+  "updated_at": "2026-12-09",
+  "status": "discovery_catalog_integrated_primary_audits_partial",
+  "repository": "https://github.com/dmarzzz/awesome-open-neuro-data",
+  "upstream_commit": "5806a35c6c30137a7ecaf425eb400dcdf1e85108",
+  "index": "data/open-neuro-index.json",
+  "reviews": "data/open-neuro-reviews.json",
+  "tasks": [
+    "FND-053",
+    "FND-054",
+    "FND-055",
+    "FND-056",
+    "FND-057",
+    "FND-058",
+    "FND-059",
+    "FND-060",
+    "FND-061",
+    "FND-062",
+    "FND-063",
+    "FND-064",
+    "FND-065"
+  ],
+  "meaning": "Discovery entries are not all brain information or established project evidence. Archives, studies, toolkits and mirrors are distinct objects. List-level CC0 never overrides a linked resource’s terms.",
+  "agent_workflow": [
+    "Use tools/neuro-catalog.py inspect --query KEYWORD or fetch the index; select one stable NDR entry and its linked task, respecting any owner-supplied focus. The client attaches this protocol to the task.",
+    "Read the original host and paper, not only the imported author description. Pin release/commit, dataset ID, acquisition/preprocessing, species, donor/sample units, region/layer/hemisphere, coordinate and synchronization conventions.",
+    "Check existing_source_ids and the original data lineage. Mirrors and archives are not independent experiments; do not count the same people/cells across derivative datasets or pretraining/benchmark sets.",
+    "Resolve any conflict or mismatch in counts, sample subsets, access or licences before use. Report both declarations and their source versions instead of silently changing one.",
+    "Verify dataset/code/model/stimulus licences separately. Anonymous access, free registration, DUA and controlled approval differ. Do not accept agreements, create accounts or transfer private data automatically.",
+    "Plan a permitted small derivative or bounded stream with explicit byte/request/time budgets. Streaming can still be expensive; do not fetch all files or retrain foundation models.",
+    "Use BIDS/NWB and upstream validated loaders where appropriate, without treating format compliance as scientific validation. Fit all transformations on training data and preserve participant/session/stimulus-disjoint testing.",
+    "Submit protocol if unrun. For actual analysis include exact input/artifact SHA-256, original metadata hashes, environment, reproducible code, simple baseline/control, uncertainty, null/contrary findings and actual execution status.",
+    "Use the normal mts-evidence and independent exact-digest review flow, including task_id and NDR ID in methods/source lineage. A copied resource mission requires no manual user fields.",
+    "Assistive decoding, stimulation responses, animal models, organoids and association maps are intermediate evidence; preserve the retained unassisted endpoint and the existing development/consensus gates."
+  ],
+  "known_discrepancies": [
+    {
+      "id": "NEURO-DIFF-001",
+      "entry_name": "Concurrent TMS-fMRI Causal Connectome (ds005498)",
+      "task_id": "FND-057",
+      "issue": "Catalog says CC BY-NC-ND 4.0; pinned dataset_description at 2e93dbd7d9b2af9acff054def91016194ae29628 declares CC0 and DOI snapshot v2.0.0. Reconcile applicable snapshot, full terms and any component restrictions."
+    },
+    {
+      "id": "NEURO-DIFF-002",
+      "entry_name": "Energetic Costs of the Human Connectome (ds004513)",
+      "task_id": "FND-060",
+      "issue": "Catalog says 20 participants; pinned README at 37590f49c0bf6cb11ea75ebdc36266277c87fe98 describes 30 across 9/11/10-person cohorts, with the third represented as derivatives. Reconcile the actual analysis subset and raw-versus-derivative counts."
+    },
+    {
+      "id": "NEURO-DIFF-003",
+      "entry_name": "Universal Brain Model",
+      "task_id": "FND-037",
+      "issue": "Catalog’s headline full-corpus/aggregate results must remain distinct from the released subset-trained checkpoints and unreleased Large model; use the existing Universal Brain protocol."
+    }
+  ],
+  "completion_rule": "Index import, host metadata checks and added tasks do not verify targets, unlock map regions, earn research credit or start consensus. Only the appropriate evidence gate changes scientific progress."
+}

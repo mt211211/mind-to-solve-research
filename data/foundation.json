@@ -1377,6 +1377,276 @@
       "laterality_status": "No hemisphere assigned before specimen/laterality/registration audit.",
       "integration_url": "data/allen-brain.json",
       "doi": "10.1126/science.adf6812"
+    },
+    {
+      "id": "REF-049",
+      "title": "Big GABA: Edited MR spectroscopy at 24 research sites",
+      "authors": "Mikkelsen and colleagues",
+      "year": 2017,
+      "venue": "NeuroImage",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Multi-site, multi-vendor edited MRS; subsequent Big GABA II and other releases have different sites and references.",
+      "finding": "Provides a resource for testing neurochemical measurement reproducibility.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Bulk voxel GABA+/GABA estimates are not direct synaptic inhibition, receptor occupancy or evidence that changing concentration improves cognition.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1016/j.neuroimage.2017.07.021",
+      "data_url": "https://www.nitrc.org/projects/biggaba/",
+      "project": "open-neuro",
+      "basis": "Primary abstract/indexed discussion and official NITRC resource description inspected; no MRS processing run.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1016/j.neuroimage.2017.07.021"
+    },
+    {
+      "id": "REF-050",
+      "title": "Concurrent single-pulse TMS-fMRI dataset to reveal the causal connectome in healthy and patient populations",
+      "authors": "Glick, Gajawelli and colleagues",
+      "year": 2025,
+      "venue": "Scientific Data",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Perturbation/imaging data from 152 participants across four clinical groupings, with stimulation at 11 cortical sites described by the data paper.",
+      "finding": "A source for studying sampled stimulation-evoked responses.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "A perturbation response does not prove cognitive benefit, safe enhancement or a complete causal connectome. Catalog and pinned release licence declarations conflict.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1038/s41597-025-05377-y",
+      "data_url": "https://openneuro.org/datasets/ds005498",
+      "project": "open-neuro",
+      "basis": "Primary data-paper abstract and pinned OpenNeuro dataset_description.json inspected; full methods and release terms need reconciliation.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1038/s41597-025-05377-y"
+    },
+    {
+      "id": "REF-051",
+      "title": "Simultaneous human intracerebral stimulation and HD-EEG, ground-truth for source localization methods",
+      "authors": "Mikulan and colleagues",
+      "year": 2020,
+      "venue": "Scientific Data",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Localize-MI: 61 sessions from seven subjects with stimulation contacts, EEG electrodes and coordinate/forward-model information.",
+      "finding": "A bounded reference for source-localization validation.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Epilepsy sampling, anatomy, models and stimulation artifacts constrain generalization; localization accuracy is not evidence of improved cognition.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1038/s41597-020-0467-x",
+      "data_url": "https://doi.org/10.25493/NXN2-05W",
+      "project": "open-neuro",
+      "basis": "Primary data-paper record, data/method excerpts and original resource pointer inspected; no localization rerun.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1038/s41597-020-0467-x"
+    },
+    {
+      "id": "REF-052",
+      "title": "A high-performance speech neuroprosthesis",
+      "authors": "Willett, Kunz and colleagues",
+      "year": 2023,
+      "venue": "Nature",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "An intracortical speech decoder in one participant with ALS, evaluated with active device and decoder support.",
+      "finding": "Demonstrates task-specific assisted communication with explicitly measured decoding outcomes.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Single-participant assisted speech does not show general intelligence gain, write-in capability or retained unassisted benefit after support ends.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1038/s41586-023-06377-x",
+      "data_url": "https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq",
+      "project": "open-neuro",
+      "basis": "Primary full-text abstract, main methods/design and outcome context inspected; released files not independently analyzed.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1038/s41586-023-06377-x"
+    },
+    {
+      "id": "REF-053",
+      "title": "An energy costly architecture of neuromodulators for human brain evolution and cognition",
+      "authors": "Castrillon and colleagues",
+      "year": 2023,
+      "venue": "Science Advances",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Multimodal PET/fMRI/diffusion and molecular-anatomical comparisons. Pinned dataset README separates 9-, 11- and 10-person cohorts.",
+      "finding": "Tests links between energy demand, connectome organization and molecular signaling references.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Cross-modal associations do not prescribe a drug or establish long-term enhancement safety. Raw versus derivative cohorts must not be conflated.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1126/sciadv.adi7632",
+      "data_url": "https://openneuro.org/datasets/ds004513",
+      "project": "open-neuro",
+      "basis": "Primary paper abstract and pinned dataset README/metadata inspected; no PET or connectome analysis reproduced.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1126/sciadv.adi7632"
+    },
+    {
+      "id": "REF-054",
+      "title": "MOABB: trustworthy algorithm benchmarking for BCIs",
+      "authors": "Jayaram and Barachant; MOABB contributors",
+      "year": 2018,
+      "venue": "Journal of Neural Engineering / current official software documentation",
+      "kind": "software_paper",
+      "species": "Human EEG benchmarking tool",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Standardized EEG-based BCI pipeline comparison with within-session, cross-session and cross-subject evaluations.",
+      "finding": "A framework for testing whether decoder results generalize under the intended split.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Software accessibility does not grant every dataset licence; offline scores do not certify an implant, online performance or enduring cognitive change.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1088/1741-2552/aadea0",
+      "data_url": "https://moabb.neurotechx.com/docs/",
+      "project": "open-neuro",
+      "basis": "Official API/evaluation/benchmark documentation and original software-paper citation inspected; no benchmark run.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1088/1741-2552/aadea0"
+    },
+    {
+      "id": "REF-055",
+      "title": "Sleep-EDF Database Expanded",
+      "authors": "Kemp and contributors",
+      "year": 2013,
+      "venue": "PhysioNet versioned primary dataset",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Versioned whole-night PSG with expert sleep-stage annotations; announcement counts and release subsets require audit.",
+      "finding": "Provides recordings for sleep-state and cross-night measurement validation.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Sleep-stage classification alone is not a test of learning consolidation or an enhancement intervention. Preserve subjects versus nights, medication and release scope.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "data_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "project": "open-neuro",
+      "basis": "Official versioned dataset record and original-study citation inspected; no recordings downloaded or staging analysis run.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json"
+    },
+    {
+      "id": "REF-056",
+      "title": "Delayed Free Recall of Word Lists",
+      "authors": "Herrema, Kahana and collaborators",
+      "year": 2026,
+      "venue": "OpenNeuro dataset snapshot 3.1.0",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "A specific delayed-free-recall release linked to the RAM research programme; clinical context and inclusion/exclusions need task-level verification.",
+      "finding": "A starting point for bounded encoding/recall analyses and memory evidence audits.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "A public recall dataset is not automatically a stimulation trial or evidence of durable broad enhancement; do not equate every RAM dataset or access route.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://openneuro.org/datasets/ds004789/versions/3.1.0",
+      "data_url": "https://openneuro.org/datasets/ds004789/versions/3.1.0",
+      "project": "open-neuro",
+      "basis": "Pinned dataset metadata, DOI/version, authorship and declared CC0 licence inspected; full participant/task/electrode methods remain open.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json"
+    },
+    {
+      "id": "REF-057",
+      "title": "ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset",
+      "authors": "Hernandez Petzsche and colleagues",
+      "year": 2022,
+      "venue": "Scientific Data",
+      "kind": "primary_study",
+      "species": "Human",
+      "layers": [
+        "macro"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Multi-center stroke imaging and expert lesion masks for segmentation evaluation.",
+      "finding": "A primary benchmark for assessing lesion-related segmentation and anatomical uncertainty.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "Lesion masks do not establish individual cognitive recovery, a healthy normative map or a causal enhancement pathway.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://doi.org/10.1038/s41597-022-01875-5",
+      "data_url": "https://doi.org/10.5281/zenodo.7153326",
+      "project": "open-neuro",
+      "basis": "Primary dataset-paper abstract/record and original release pointer inspected; no image processing or release download.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json",
+      "doi": "10.1038/s41597-022-01875-5"
+    },
+    {
+      "id": "REF-058",
+      "title": "Awesome Open Neuro Data: pinned discovery catalog",
+      "authors": "dmarzzz and contributors",
+      "year": 2026,
+      "venue": "Community-maintained discovery index",
+      "kind": "resource_catalog",
+      "species": "Cross-species discovery catalog",
+      "layers": [
+        "macro",
+        "cell",
+        "synapse",
+        "function"
+      ],
+      "region_slugs": [],
+      "hemispheres": [],
+      "scope": "Pinned README and companion table of archives, datasets, atlases, tools and standards; scope extends beyond the human brain.",
+      "finding": "A reproducible discovery inventory with per-entry audit status and original-host handoff.",
+      "available": "Original source and a bounded agent task, with provenance and actual inspection limits.",
+      "limit": "It is not all neuroscience information, a primary experiment or a complete/automatically validated human map. CC0 covers the list, not every linked dataset.",
+      "gap": "Validate one scoped use against the original release and its terms; submit a protocol when unrun.",
+      "url": "https://github.com/dmarzzz/awesome-open-neuro-data/blob/5806a35c6c30137a7ecaf425eb400dcdf1e85108/README.md",
+      "data_url": "https://github.com/dmarzzz/awesome-open-neuro-data/blob/5806a35c6c30137a7ecaf425eb400dcdf1e85108/README.md",
+      "project": "open-neuro",
+      "basis": "Full pinned README and catalog parsed and reconciled; selected original hosts, papers and versioned metadata checked separately.",
+      "checked_at": "2026-12-09",
+      "laterality_status": "No specimen/hemisphere coverage inferred from catalog inclusion.",
+      "integration_url": "data/open-neuro.json"
     }
   ],
   "gaps": [
@@ -2348,6 +2618,219 @@
       "category": "Allen foundation integration",
       "effort": "Source/metadata audit or bounded analysis",
       "resource_scope": "Inspect manifests and permitted small metadata first. No automatic full datasets, paid compute, hosted private-data uploads or experimental intervention."
+    },
+    {
+      "id": "FND-053",
+      "target_id": "MTS-011",
+      "title": "Audit one open-neuro catalog entry",
+      "source_ids": [
+        "REF-058"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which original release, scope and reuse terms support one candidate catalog entry?",
+      "acceptance": "A stable NDR entry ID, original-source/version/access/terms check, species and sample-unit manifest, existing-source overlap, contradiction log and bounded analysis plan; discovery prose alone cannot pass scientific verification.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-054",
+      "target_id": "MTS-039",
+      "title": "Separate sleep measurement from consolidation evidence",
+      "source_ids": [
+        "REF-055"
+      ],
+      "tool_id": "open-neuro",
+      "question": "What can a specific open sleep release establish about state measurement, and what is missing to test complex-skill consolidation?",
+      "acceptance": "Resolve subject/night/release counts; audit stage/medication labels and cross-night splits. Separate staging accuracy from learning outcomes, and propose the missing controlled retention/transfer study.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-055",
+      "target_id": "MTS-002",
+      "title": "Audit a human memory recording release",
+      "source_ids": [
+        "REF-056"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which encoding and recall claims can be tested in the exact public free-recall snapshot?",
+      "acceptance": "Versioned task/participant/electrode coverage, clinical limits, subject/session-disjoint prediction plan, recall baselines and missing intervention/long-term outcomes. Do not treat all RAM data as one trial.",
+      "status": "open",
+      "phase": "map",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-056",
+      "target_id": "MTS-018",
+      "title": "Add uncertainty to neurochemical measurements",
+      "source_ids": [
+        "REF-049",
+        "REF-024"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which MRS or PET quantities can be related to molecular/circuit references without implying direct synaptic neurotransmission?",
+      "acceptance": "Voxel/site/vendor/tissue-fraction and molecular-reference manifest, measurement versus inferred signaling distinctions, spatial-null baseline and uncertainty; no supplementation inference from concentrations.",
+      "status": "open",
+      "phase": "map",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-057",
+      "target_id": "MTS-063",
+      "title": "Validate perturbation and localization evidence",
+      "source_ids": [
+        "REF-050",
+        "REF-051"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Can stimulation-evoked responses and localization tests constrain a bounded human circuit prediction?",
+      "acceptance": "Resolve catalog-versus-release access/licence claims first. Pin coordinates, control conditions, artifacts, clinical scope, effect uncertainty and held-out prediction; no safe-enhancement claim from evoked activity.",
+      "status": "open",
+      "phase": "map",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-058",
+      "target_id": "MTS-034",
+      "title": "Test decoder stability across sessions",
+      "source_ids": [
+        "REF-054",
+        "REF-052"
+      ],
+      "tool_id": "open-neuro",
+      "question": "How much does an offline decoder degrade across sessions or participants under the intended use?",
+      "acceptance": "Pinned dataset/pipeline, chronological session splits, cross-subject evaluation where justified, calibration/drift/latency and simple baseline uncertainty. Offline EEG/speech data cannot establish years-long implant stability.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-059",
+      "target_id": "MTS-045",
+      "title": "Audit personalization and assistance dependence",
+      "source_ids": [
+        "REF-052",
+        "REF-054"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which benefits rely on individualized calibration, device computation or external language models?",
+      "acceptance": "Separate participant adaptation, neural features, language-model contribution, online versus offline outcomes and off-device evidence; define needed personalization and retained-capability tests.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-060",
+      "target_id": "MTS-008",
+      "title": "Bound metabolic interpretations and missing risks",
+      "source_ids": [
+        "REF-053"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which metabolic constraints are supported and which long-term intervention trade-offs remain unmeasured?",
+      "acceptance": "Reconcile 20-versus-30 participant descriptions and raw/derivative cohorts; report PET/BOLD/molecular-reference uncertainty and confounding. Identify absent longitudinal or intervention data without manufacturing risk estimates.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-061",
+      "target_id": "MTS-008",
+      "title": "Include peripheral and autonomic constraints",
+      "source_ids": [
+        "REF-058"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which peripheral/autonomic data are relevant to evaluating a proposed brain intervention’s systemic effects?",
+      "acceptance": "Select one original SPARC resource, audit species/organ/nerve/access and measured endpoints, then define the missing human safety link. Peripheral physiology alone cannot prove cognitive benefit or safety.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-062",
+      "target_id": "MTS-011",
+      "title": "Standardize versioned neurodata handoffs",
+      "source_ids": [
+        "REF-058"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Can one permitted BIDS or NWB resource be described reproducibly without bulk download?",
+      "acceptance": "Original archive ID and immutable release, file and metadata hashes, acquisition/synchronization/coordinate conventions, participant/session split and terms. A format validator does not validate biological claims.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-063",
+      "target_id": "MTS-047",
+      "title": "Audit privacy in a federated neurodata workflow",
+      "source_ids": [
+        "REF-058"
+      ],
+      "tool_id": "open-neuro",
+      "question": "What data and metadata can be lawfully shared for one proposed analysis without overstating anonymization?",
+      "acceptance": "Collection-specific consent/access/redistribution review, minimum-data and aggregate-output plan, identity-linkage limitations and explicit external-transfer boundary; no uploaded private records or blanket privacy guarantee.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-064",
+      "target_id": "MTS-058",
+      "title": "Test boundary uncertainty using lesion data",
+      "source_ids": [
+        "REF-057",
+        "REF-003"
+      ],
+      "tool_id": "open-neuro",
+      "question": "How do pathology, segmentation error and reference-space choices affect anatomical labels?",
+      "acceptance": "Pin one permitted lesion release and annotations, preserve clinical scope, compare boundary/registration uncertainty and held-out errors, and separate segmentation performance from cognitive prognosis.",
+      "status": "open",
+      "phase": "map",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
+    },
+    {
+      "id": "FND-065",
+      "target_id": "MTS-010",
+      "title": "Audit practical access to an open research path",
+      "source_ids": [
+        "REF-058"
+      ],
+      "tool_id": "open-neuro",
+      "question": "Which registration, usage, compute, bandwidth or population gaps constrain equitable participation?",
+      "acceptance": "A primary-host-checked access/resource/terms matrix for one proposed pathway, low-resource metadata alternative, demographic coverage limits and a costed handoff; do not label free registration or an open-source list universal access.",
+      "status": "open",
+      "phase": "advance",
+      "category": "Open neurodata validation",
+      "effort": "Original-source audit / bounded protocol or analysis",
+      "resource_scope": "Metadata first; original-host terms and exact release required. No automatic account/DUA, bulk download, paid compute, private-data transfer or clinical intervention."
     }
   ],
   "coverage_rules": "Only explicitly scoped human region and hemisphere references receive a map association. Global cell/development resources remain available but require a regional scope audit. Tools, mouse/fly evidence and secondary context do not count as observed human regional coverage.",
@@ -2367,7 +2850,8 @@
         "REF-002",
         "REF-003",
         "REF-027",
-        "REF-046"
+        "REF-046",
+        "REF-057"
       ],
       "known": "Population MRI parcels and a histological reference volume.",
       "missing": "Individual boundaries, cross-scale registration and uncertainty.",
@@ -2375,7 +2859,8 @@
         "FND-001",
         "FND-008",
         "FND-022",
-        "FND-050"
+        "FND-050",
+        "FND-064"
       ]
     },
     {
@@ -2421,12 +2906,15 @@
       "name": "Vessels and support cells",
       "source_ids": [
         "REF-004",
-        "REF-021"
+        "REF-021",
+        "REF-053"
       ],
       "known": "Glial classes and sampled vascular cell ensembles.",
       "missing": "Integrated vascular/glial structure and function across regions.",
       "task_ids": [
-        "FND-016"
+        "FND-016",
+        "FND-060",
+        "FND-061"
       ]
     },
     {
@@ -2456,7 +2944,8 @@
         "REF-032",
         "REF-037",
         "REF-044",
-        "REF-045"
+        "REF-045",
+        "REF-049"
       ],
       "known": "Regional PET maps and selected matched human Patch-seq cells.",
       "missing": "Synaptic weights, receptor state and physiology for all cell classes.",
@@ -2465,7 +2954,8 @@
         "FND-027",
         "FND-033",
         "FND-047",
-        "FND-048"
+        "FND-048",
+        "FND-056"
       ]
     },
     {
@@ -2478,7 +2968,11 @@
         "REF-034",
         "REF-036",
         "REF-038",
-        "REF-047"
+        "REF-047",
+        "REF-050",
+        "REF-051",
+        "REF-055",
+        "REF-056"
       ],
       "known": "Functional networks and sampled human neuronal/signal-flow dynamics.",
       "missing": "Predictive links between wiring, changing state and behavior.",
@@ -2491,7 +2985,10 @@
         "FND-035",
         "FND-038",
         "FND-039",
-        "FND-052"
+        "FND-052",
+        "FND-054",
+        "FND-055",
+        "FND-057"
       ]
     },
     {
@@ -2555,7 +3052,11 @@
         "FND-037",
         "FND-041",
         "FND-050",
-        "FND-052"
+        "FND-052",
+        "FND-053",
+        "FND-062",
+        "FND-063",
+        "FND-065"
       ]
     }
   ]

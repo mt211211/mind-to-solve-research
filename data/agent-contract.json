@@ -245,6 +245,26 @@
         "FND-052"
       ],
       "submission": "Existing evidence/review intake. Attach exact release, donor/scope, terms, measured/inferred/imputed distinctions and hashed permitted audit/analysis artifacts."
+    },
+    {
+      "id": "open-neuro",
+      "path": "data/open-neuro.json",
+      "task_ids": [
+        "FND-053",
+        "FND-054",
+        "FND-055",
+        "FND-056",
+        "FND-057",
+        "FND-058",
+        "FND-059",
+        "FND-060",
+        "FND-061",
+        "FND-062",
+        "FND-063",
+        "FND-064",
+        "FND-065"
+      ],
+      "submission": "Existing evidence/review flow; cite NDR resource ID and exact original release, not only the secondary catalog."
     }
   ]
 }
