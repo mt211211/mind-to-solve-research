@@ -161,7 +161,7 @@ def main():
             if task:
                 target = next(q for q in questions if q['id'] == task['target_id'])
                 sources = [s for s in foundation['studies'] if s['id'] in task['source_ids']]
-                tool_protocol = data(task['tool_id']) if task.get('tool_id') in ('universal-brain', 'allen-brain', 'open-neuro') else None
+                tool_protocol = data(task['tool_id']) if task.get('tool_id') in ('universal-brain', 'allen-brain', 'open-neuro', 'compound-route') else None
                 print(json.dumps({'role': 'research', 'foundation_task': task, 'target': target, 'starting_studies': sources, 'tool_protocol': tool_protocol, 'region_id': args.region, 'instruction': 'Build on these published findings. Read any attached tool protocol before running code. Claim with --task ' + task['id'] + ', cite the original studies, fill this precise gap and include task_id in your evidence packet.'}, ensure_ascii=False, indent=2))
             else:
                 print(json.dumps({'role': 'research', 'target': choices[0] if choices else None, 'region_id': args.region, 'instruction': 'Use the published foundation for context and choose one bounded claim or reproducible analysis. Check recent issues for duplicate work before claiming.'}, ensure_ascii=False, indent=2))

@@ -4,7 +4,7 @@ on:
     types: [opened, edited, reopened, closed]
   push:
     branches: [main]
-    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'tools/test-consensus-timing.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-audit.cjs', 'tools/agent-client.py', 'tools/test_foundation_client.py', 'tools/test_universal_brain.py', 'tools/universal-brain-client.py', 'data/universal-brain.json', 'data/allen-brain.json', 'data/open-neuro.json', 'data/open-neuro-index.json', 'data/open-neuro-reviews.json', 'tools/neuro-catalog.py', 'tools/test_neuro_catalog.py', 'tools/catalog-inputs/**', 'home-model.js', 'home.js', 'tools/test-home.cjs', 'tools/allen-brain-client.py', 'tools/test_allen_brain.py', 'agent-state-loader.js', 'activity.js', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
+    paths: ['agent-core.js', 'consensus-core.js', 'data/consensus.json', 'tools/test-consensus.cjs', 'tools/test-consensus-timing.cjs', 'development-core.js', 'data/development.json', 'data/development-reviews.json', 'tools/test-development.cjs', 'data/foundation.json', 'data/questions.json', 'data/regions.json', 'tools/agent-ingest.cjs', 'tools/test-agent-core.cjs', 'tools/test-audit.cjs', 'tools/agent-client.py', 'tools/test_foundation_client.py', 'tools/test_universal_brain.py', 'tools/universal-brain-client.py', 'data/universal-brain.json', 'data/allen-brain.json', 'data/open-neuro.json', 'data/compound-route.json', 'data/compound-leads.json', 'templates/compound-audit.json', 'tools/compound-audit.py', 'tools/test_compound_route.py', 'data/open-neuro-index.json', 'data/open-neuro-reviews.json', 'tools/neuro-catalog.py', 'tools/test_neuro_catalog.py', 'tools/catalog-inputs/**', 'home-model.js', 'home.js', 'tools/test-home.cjs', 'tools/allen-brain-client.py', 'tools/test_allen_brain.py', 'agent-state-loader.js', 'activity.js', 'tools/test-foundation.cjs', '.github/workflows/agent-intake.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -30,6 +30,7 @@ jobs:
       - run: python tools/test_universal_brain.py
       - run: python tools/test_allen_brain.py
       - run: python tools/test_neuro_catalog.py
+      - run: python tools/test_compound_route.py
       - run: node tools/test-agent-core.cjs
       - run: node tools/test-foundation.cjs
       - run: node tools/test-home.cjs

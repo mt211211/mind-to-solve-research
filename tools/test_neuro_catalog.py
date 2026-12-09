@@ -27,8 +27,8 @@ class CatalogTests(unittest.TestCase):
    self.assertTrue(set(e['task_ids'])<=tasks.keys());self.assertTrue(set(e['existing_source_ids'])<=sources)
   for tid in protocol['tasks']:
    self.assertEqual(tasks[tid]['tool_id'],'open-neuro');self.assertTrue(set(tasks[tid]['source_ids'])<=sources)
-  self.assertTrue(all(q['status']!='verified' for q in questions));self.assertEqual(len(foundation['gaps']),71)
-  self.assertEqual(len({t['target_id'] for t in foundation['gaps']}),36)
+  self.assertTrue(all(q['status']!='verified' for q in questions));self.assertEqual(len(foundation['gaps']),87)
+  self.assertEqual(len({t['target_id'] for t in foundation['gaps']}),41)
  def test_conflicts_do_not_erase_catalog_claims(self):
   pet=next(e for e in index['entries'] if e['name']=='Energetic Costs of the Human Connectome (ds004513)')
   self.assertEqual(pet['status'],'needs_reconciliation');self.assertIn('20',pet['catalog_description']);self.assertIn('30',str(pet['primary_checks']))

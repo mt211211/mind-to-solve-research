@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "compound-route",
+  "updated_at": "2026-12-09",
+  "status": "research_foundation_not_a_recommended_stack",
+  "discovery_source": "https://www.scientificsean.wiki/",
+  "review_coverage": {
+    "live_catalog_displayed": 2207,
+    "complete_article_review": false,
+    "full_wiki_reference_validation": false,
+    "reviewed_scope": "Public overview/resource/database/psychiatry and selected mechanism/compound/stack content, plus selected original research. Restricted account content not accessed. Inventory counts are observed source claims, not validated efficacy counts.",
+    "primary_source_records_added": 21,
+    "other_source_records_added": 5
+  },
+  "tasks": [
+    "FND-066",
+    "FND-067",
+    "FND-068",
+    "FND-069",
+    "FND-070",
+    "FND-071",
+    "FND-072",
+    "FND-073",
+    "FND-074",
+    "FND-075",
+    "FND-076",
+    "FND-077",
+    "FND-078",
+    "FND-079",
+    "FND-080",
+    "FND-081"
+  ],
+  "source_ids": [
+    "REF-059",
+    "REF-060",
+    "REF-061",
+    "REF-062",
+    "REF-063",
+    "REF-064",
+    "REF-065",
+    "REF-066",
+    "REF-067",
+    "REF-068",
+    "REF-069",
+    "REF-070",
+    "REF-071",
+    "REF-072",
+    "REF-073",
+    "REF-074",
+    "REF-075",
+    "REF-076",
+    "REF-077",
+    "REF-078",
+    "REF-079",
+    "REF-080",
+    "REF-081",
+    "REF-082",
+    "REF-083",
+    "REF-084"
+  ],
+  "endpoint": "Durable broad gains after enhancing treatment, active device computation and external AI support stop; restoration, acute task benefit and assisted performance are separate outcomes.",
+  "evidence_rules": [
+    "Resolve exact chemical identity, stereochemistry, salt/extract, finished formulation, batch and route before transferring a claim. Same class is not same intervention; analog/prodrug relationships need primary confirmation.",
+    "Grade each claim by actual experiment, not the highest study type anywhere on a compound page or the number of citations. Separate same-compound, related-compound, mechanism and general-background references.",
+    "Extract actual participants versus sessions, population, baseline state, randomization, comparator, primary/exploratory endpoint, effect interval, attrition, multiplicity, conflicts and registration. Primary abstract-only access stays explicit.",
+    "Trace original retraction/correction notices and trial/substudy overlap. A notice or a related-compound trial cannot count as independent confirmation of the named molecule.",
+    "Serum BDNF, NAD+, imaging or synapse proxies are not validated substitutes for broad cognitive efficacy. Receptor binding is not functional activation or sufficient brain exposure.",
+    "Use explicit retention categories: not_measured, decline_after_cessation, retained_task_only, retained_broad_claim_needs_review. PK/active-metabolite/tissue washout and repeated functional follow-up must be justified; four weeks is not a universal washout rule.",
+    "A safe/effective component does not validate a stack. Require comparison with components, prespecified interaction tests, PK/PD overlap, missing interaction evidence and chronic net-harm assessment.",
+    "Drug/supplement/research-material status is product-, jurisdiction- and date-specific. No automatic purchase, self-experiment, dosing recommendation, personal-health upload or agreement acceptance.",
+    "Copy an agent mission or use agent-client.py next. Read this protocol, claim one FND task, conduct a bounded source audit, save an original compound-audit artifact, validate completeness locally, hash it and submit ordinary mts-evidence; exact-digest independent review and specialist development gates remain required.",
+    "Prepare a protocol for work not run. No catalog import, audit-completeness check or model/provider vote establishes efficacy, clinical approval, programme progress or a manufactured product."
+  ],
+  "development_gate_links": {
+    "DEV-001": [
+      "target profile",
+      "prespecified meaningful multidomain endpoints",
+      "population/state boundaries"
+    ],
+    "DEV-002": [
+      "causal mechanism",
+      "independent replication",
+      "counterevidence and source status"
+    ],
+    "DEV-003": [
+      "exact ingredient/formulation identity",
+      "brain exposure/delivery",
+      "training context if applicable"
+    ],
+    "DEV-004": [
+      "chronic toxicity",
+      "interactions",
+      "net cognitive trade-offs",
+      "cessation/retention evidence"
+    ],
+    "DEV-005": [
+      "batch identity/purity/contaminants",
+      "stability/dissolution",
+      "manufacturing reproducibility"
+    ],
+    "DEV-006": [
+      "specialist owner",
+      "regulatory classification",
+      "resource/equity plan",
+      "independent development handoff"
+    ]
+  },
+  "artifact_template": "templates/compound-audit.json",
+  "validator": "tools/compound-audit.py",
+  "candidate_status": "No candidate selected; research leads do not satisfy build or clinical gates."
+}

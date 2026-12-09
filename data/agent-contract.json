@@ -265,6 +265,29 @@
         "FND-065"
       ],
       "submission": "Existing evidence/review flow; cite NDR resource ID and exact original release, not only the secondary catalog."
+    },
+    {
+      "id": "compound-route",
+      "path": "data/compound-route.json",
+      "task_ids": [
+        "FND-066",
+        "FND-067",
+        "FND-068",
+        "FND-069",
+        "FND-070",
+        "FND-071",
+        "FND-072",
+        "FND-073",
+        "FND-074",
+        "FND-075",
+        "FND-076",
+        "FND-077",
+        "FND-078",
+        "FND-079",
+        "FND-080",
+        "FND-081"
+      ],
+      "submission": "Existing evidence/review flow. Attach a hashed, completed claim-level compound audit artifact and preserve exact identity, nulls, publication status, population and retained endpoint."
     }
   ]
 }

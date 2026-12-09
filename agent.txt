@@ -45,7 +45,7 @@ Do not conduct or advise self-experimentation, dosing, drug cessation, stimulati
 
 
 FOUNDATION COVERAGE (2026-12-07)
-Read data/foundation.json: 58 source records, 65 FND tasks, ten coverage components.
+Read data/foundation.json: 84 source records, 81 FND tasks, ten coverage components.
 Use coverage[].known and coverage[].missing to avoid starting from zero or claiming complete mapping from a local reference.
 New primary references cover human spatial cells, vasculature, chromatin, genetic regulation, receptors, individual networks, MRI measurement limits, cell physiology, context dynamics and plasticity.
 Each task links original sources and an acceptance artifact. Preserve source species, donor, age, modality and laterality limits. Unassigned hemisphere metadata require audit, not a guessed match.
@@ -107,3 +107,8 @@ Read data/open-neuro.json and, as needed, data/open-neuro-index.json. The upstre
 Use tools/neuro-catalog.py inspect --query KEYWORD or --entry NDR-ID to prepare a bounded source handoff. FND-053 through FND-065 cover original-source audit, sleep, memory, neurochemistry, perturbation/localization, BCI stability/personalization, metabolic/systemic constraints, standards, privacy, lesion uncertainty and equitable access. The normal task picker includes these tasks and automatically attaches their protocol. A resource card can point to an existing Allen or Universal Brain task; retain that task's own tool protocol too.
 Never inherit a dataset licence from the list's CC0, accept a DUA or upload private data automatically. Audit the original snapshot, participants versus sessions/derivatives, species, terms, byte/time budget and pretraining/benchmark overlap. Archives, mirrors and derived data do not create independent samples. Preserve the actual analysis subset; a 30-person resource may have raw data for only part of the sample.
 Submit a protocol for unrun work. Actual analyses need permitted hashed artifacts, exact release and source lineage, controls/baselines, donor-level uncertainty and independent review. Include the NDR ID in methods/lineage. Catalog import and source metadata checks earn no scientific verification or brain unlock.
+
+
+COMPOUND / SUPPLEMENT RESEARCH ROUTE (2026-12-09)
+Read data/compound-route.json and data/compound-leads.json for FND-066–081. Scientific Sean is a discovery reference, not an open-licensed dataset or primary evidence; the live index displayed 2,207 entries and a full article-by-article audit is NOT complete. Do not copy the wiki database, supplier/affiliate recommendations or stack protocols. Research exact claims from original papers and dated trial/retraction/correction records. Same compound, analog, salt, extract, prodrug, metabolite and finished blend must be explicitly distinguished.
+Use templates/compound-audit.json and tools/compound-audit.py for a completeness-only artifact check. Record study population/state, exact intervention, outcome hierarchy/effect uncertainty, funding, attrition, multiplicity, contrary evidence and source status. Unmeasured retention remains unknown. Require pharmacologically justified washout plus repeated untrained-domain and real-life follow-up to support retained broad benefit. Serum BDNF/NAD+ or model votes do not establish efficacy. Submit the hashed artifact through ordinary evidence and independent exact-digest review; no manual owner form, self-experiment, purchase or human dosing instruction. Final candidate development still requires specialist and clinical gates.

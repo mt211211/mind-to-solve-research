@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "audit_id": "REPLACE-WITH-STABLE-CLAIM-ID",
+  "task_id": "FND-066",
+  "claim": "",
+  "intervention": {"name": "", "identity": "", "formulation": "", "route": "", "relationship_to_tested_intervention": ""},
+  "search": {"date": "", "queries": [], "sources_searched": [], "coverage_limits": ""},
+  "studies": [],
+  "synthesis": {"benefit_scope": "", "contrary_evidence": "", "bias_and_overlap": "", "safety_and_interactions": "", "retention_status": "not_measured", "retention_assessment": "", "regulatory_and_quality_gaps": "", "next_falsifiable_step": ""},
+  "execution_status": "source_audit",
+  "data_privacy": "No identifiable health records included.",
+  "meaning": "Template, not a completed audit, efficacy finding, safety clearance or recommended intervention."
+}

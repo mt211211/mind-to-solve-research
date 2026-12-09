@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09",
+  "coverage": "16 selective evidence cases; not an exhaustive compound inventory, comparative efficacy ranking or recommended regimen.",
+  "leads": [
+    {
+      "id": "CMP-CREATINE",
+      "name": "Creatine",
+      "category": "Nutrient / metabolic",
+      "scope": "Human, context-dependent acute and short-term trials",
+      "assessment": "Compare sleep-loss rescue with rested/exercise null findings; baseline state matters.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-060",
+        "REF-061"
+      ],
+      "task_ids": [
+        "FND-068",
+        "FND-070",
+        "FND-071"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-MVM",
+      "name": "Multivitamin-mineral formulation",
+      "category": "Nutrient formulation",
+      "scope": "Older-adult cognitive maintenance",
+      "assessment": "Small pooled effects are not proof of universal above-baseline enhancement; preserve parent-trial overlap.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-062"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-071",
+        "FND-077"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-BACOPA",
+      "name": "Bacopa monnieri",
+      "category": "Botanical extract",
+      "scope": "Human memory-task trial",
+      "assessment": "Audit exact extract, attrition and the full set of outcomes. Different products need equivalence evidence.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-063"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-070",
+        "FND-075"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-HERICIUM",
+      "name": "Lion’s mane / Hericium erinaceus",
+      "category": "Botanical / fungal preparation",
+      "scope": "Small young-adult and MCI trials",
+      "assessment": "Separate task-specific signals, negative outcomes, population and preparation. The older MCI trial reports lower scores after stopping.",
+      "retention_status": "decline_after_cessation",
+      "source_ids": [
+        "REF-064",
+        "REF-065"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-070",
+        "FND-075"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-CITICOLINE",
+      "name": "Citicoline",
+      "category": "Nutrient-related compound",
+      "scope": "Age-associated memory-impairment trial and contrary regulatory assessment",
+      "assessment": "Compare the positive trial with EFSA’s unsubstantiated claim conclusion; do not rank from a single result.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-066",
+        "REF-067"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-071",
+        "FND-077"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-MAGTEIN",
+      "name": "Magnesium L-threonate",
+      "category": "Mineral formulation",
+      "scope": "Adults with dissatisfied sleep",
+      "assessment": "Inspect sponsor involvement and corrected statistical wording. A test-derived age score is not measured brain rejuvenation.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-068",
+        "REF-069"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-074",
+        "FND-077"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-CAFFEINE-THEANINE",
+      "name": "Caffeine / L-theanine",
+      "category": "Acute component-controlled comparison",
+      "scope": "Human acute task performance",
+      "assessment": "Useful comparator for a component/factorial design; withdrawal and tolerance controls matter.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-081",
+        "REF-079"
+      ],
+      "task_ids": [
+        "FND-068",
+        "FND-074",
+        "FND-076"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-TAK653",
+      "name": "TAK-653",
+      "category": "Investigational pharmacology",
+      "scope": "Small acute healthy-volunteer trial",
+      "assessment": "Selected pharmacodynamic task signals cannot establish sustained broad intelligence.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-070"
+      ],
+      "task_ids": [
+        "FND-068",
+        "FND-072",
+        "FND-073"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-DIHEXA",
+      "name": "Dihexa / HGF programme",
+      "category": "Research-chemical mechanism audit",
+      "scope": "Retracted mechanism paper and related clinical programme",
+      "assessment": "Exclude withdrawn support; do not equate fosgonimeton exposure or active-metabolite identity with retail Dihexa without primary verification.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-071",
+        "REF-072"
+      ],
+      "task_ids": [
+        "FND-066",
+        "FND-072",
+        "FND-073",
+        "FND-078"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-TRKB",
+      "name": "7,8-DHF / proposed TrkB agonists",
+      "category": "Preclinical mechanism dispute",
+      "scope": "Cellular and mouse pharmacology",
+      "assessment": "Independent assay failures require reevaluation of direct agonism; pathway claims and binding require different evidence.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-073",
+        "REF-074"
+      ],
+      "task_ids": [
+        "FND-067",
+        "FND-072",
+        "FND-080"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-NR",
+      "name": "Nicotinamide riboside",
+      "category": "NAD+ precursor",
+      "scope": "MCI pilot randomized trial",
+      "assessment": "Blood NAD+ increased without improvement in the primary cognitive outcome.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-076"
+      ],
+      "task_ids": [
+        "FND-068",
+        "FND-071",
+        "FND-077"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-GINKGO",
+      "name": "Ginkgo biloba",
+      "category": "Botanical extract",
+      "scope": "Large older-adult decline-prevention trial",
+      "assessment": "Preserve the long-term null finding and exact extract/population boundary.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-077"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-077",
+        "FND-081"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-OMEGA3",
+      "name": "Marine omega-3 formulation",
+      "category": "Nutrient formulation",
+      "scope": "Older-adult VITAL cognitive substudies",
+      "assessment": "No significant cognitive benefit in the observed trial setting; broader nutritional roles are separate claims.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-078"
+      ],
+      "task_ids": [
+        "FND-069",
+        "FND-071",
+        "FND-081"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-STIMULANTS",
+      "name": "Modafinil / methylphenidate comparator",
+      "category": "Prescription-drug research comparator",
+      "scope": "Timed chess crossover trial",
+      "assessment": "All-game results and time losses must remain visible alongside adjusted or excluded-game analyses.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-079"
+      ],
+      "task_ids": [
+        "FND-068",
+        "FND-074",
+        "FND-081"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-9MEBC",
+      "name": "9-Me-BC and related beta-carbolines",
+      "category": "Preclinical / hazard research",
+      "scope": "Cell-culture findings and separate derivative photochemistry",
+      "assessment": "Do not convert neuron-culture findings into human dopamine-repair claims or transfer derivative hazards without identity/exposure checks.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-082",
+        "REF-083"
+      ],
+      "task_ids": [
+        "FND-066",
+        "FND-072",
+        "FND-073"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    },
+    {
+      "id": "CMP-PLASTICITY",
+      "name": "Training-paired plasticity research",
+      "category": "Preclinical research hypothesis",
+      "scope": "Mouse social-reward learning",
+      "assessment": "An experience-dependent learning window is a mechanistic lead, not demonstrated human general intelligence or a supplement protocol.",
+      "retention_status": "not_measured",
+      "source_ids": [
+        "REF-084",
+        "REF-073",
+        "REF-075"
+      ],
+      "task_ids": [
+        "FND-067",
+        "FND-070",
+        "FND-080"
+      ],
+      "status": "research_lead_not_verified_candidate"
+    }
+  ],
+  "further_discovery": [
+    "Bromantane",
+    "Nefiracetam and other racetams",
+    "Semax and modified analogs",
+    "Selank and modified analogs",
+    "Cerebrolysin",
+    "Noopept",
+    "Alpha-GPC",
+    "N-acetylcysteine",
+    "Rhodiola",
+    "Ashwagandha",
+    "Methylene blue",
+    "Tropisetron",
+    "NSI-189",
+    "P21",
+    "PE-22-28"
+  ],
+  "further_discovery_status": "Names encountered in the wiki or discovery search. No new primary efficacy assessment completed for these leads. Agents must use FND-066 before advancing a claim."
+}
